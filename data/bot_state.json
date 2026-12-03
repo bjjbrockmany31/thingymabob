@@ -66,24 +66,1086 @@
     "steady": -0.14517191182927397,
     "breakout": 0.1753269117607032
   },
-  "active_strategy": null,
-  "allocation": {},
-  "entry_prices": {},
-  "round_market_date": null,
-  "round_started_at": null,
+  "active_strategy": "breakout",
+  "allocation": {
+    "CAT": 0.4588559139558523,
+    "TGT": 0.3903687361755941,
+    "GOOGL": 0.15077534986855362
+  },
+  "entry_prices": {
+    "GOOGL": 290.535,
+    "CAT": 597.43,
+    "TGT": 177.51
+  },
+  "round_market_date": "2026-12-03",
+  "round_started_at": "2026-12-03T15:47:23.019315+00:00",
   "rounds_completed": 52,
   "last_round_tickers": [
     "AVGO"
   ],
-  "last_reroll_market_date": "2026-11-13",
+  "last_reroll_market_date": "2026-12-03",
   "candidate_pool_size": 18,
   "refresh_seconds": 60,
   "auto_refresh": true,
   "news_enabled": true,
   "news_learning_score": -0.04110553486618973,
-  "news_last_checked_at": "2026-11-13T20:26:24.146764+00:00",
-  "news_signals": {},
-  "entry_news_signals": {},
-  "selection_scores": {},
+  "news_last_checked_at": "2026-12-03T15:47:23.019909+00:00",
+  "news_signals": {
+    "ABBV": {
+      "ticker": "ABBV",
+      "score": 0.1975921849537503,
+      "label": "Positive",
+      "headline_count": 4,
+      "top_headline": "AbbVie Plans Phase III Depression Drug Trial, Eyes Obesity Expansion and SKYRIZI Growth",
+      "publisher": "MarketBeat",
+      "published_at": "Dec 2, 11:14 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/abbvie-plans-phase-iii-depression-161458177.html",
+      "items": [
+        {
+          "ticker": "ABBV",
+          "title": "Oral Solid Dosage Pharmaceutical Formulation - Global Strategic Business Report 2026: Capitalize on $174M Growth by 2032 as AbbVie, Catalent, Lonza and Pfizer Accelerate Innovation",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 3, 10:03 AM",
+          "published_timestamp": 1796310180,
+          "link": "https://finance.yahoo.com/healthcare/articles/oral-solid-dosage-pharmaceutical-formulation-150300906.html",
+          "score": 0.24491866240370913
+        },
+        {
+          "ticker": "ABBV",
+          "title": "Contract Research and Manufacturing Services (CRAMS) Market Forecast to Grow from $128.8 Billion (2025) to $230.2 Billion by 2032, Profiling Thermo Fisher, Merck KGaA, Novartis, AbbVie & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 3, 10:02 AM",
+          "published_timestamp": 1796310120,
+          "link": "https://finance.yahoo.com/healthcare/articles/contract-research-manufacturing-services-crams-150200638.html",
+          "score": 0.22343882281432276
+        },
+        {
+          "ticker": "ABBV",
+          "title": "What's Going To Happen With AbbVie Stock Soon?",
+          "publisher": "Trefis",
+          "published_at": "Dec 3, 10:00 AM",
+          "published_timestamp": 1796310018,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/whats-going-happen-abbvie-stock-150018577.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ABBV",
+          "title": "AbbVie Plans Phase III Depression Drug Trial, Eyes Obesity Expansion and SKYRIZI Growth",
+          "publisher": "MarketBeat",
+          "published_at": "Dec 2, 11:14 AM",
+          "published_timestamp": 1796228098,
+          "link": "https://finance.yahoo.com/healthcare/articles/abbvie-plans-phase-iii-depression-161458177.html",
+          "score": 0.3078619874177537
+        }
+      ]
+    },
+    "GS": {
+      "ticker": "GS",
+      "score": 0.12828503850098183,
+      "label": "Positive",
+      "headline_count": 5,
+      "top_headline": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+      "publisher": "TIKR",
+      "published_at": "Dec 3, 10:18 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-soars-9-goldman-sachs-151817558.html",
+      "items": [
+        {
+          "ticker": "GS",
+          "title": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+          "publisher": "TIKR",
+          "published_at": "Dec 3, 10:18 AM",
+          "published_timestamp": 1796311097,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-soars-9-goldman-sachs-151817558.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "GS",
+          "title": "MU Stock Upgraded By Goldman Sachs After Pullback, Analyst Sees Tight DRAM Supply Supporting 2027 Outlook",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 3, 7:22 AM",
+          "published_timestamp": 1796300530,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mu-stock-upgraded-goldman-sachs-122210348.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "GS",
+          "title": "Goldman Sachs (GS) Closes $6.2 Billion AI Fund With Global Growth Equity Reach",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 3, 7:18 AM",
+          "published_timestamp": 1796300295,
+          "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-gs-closes-6-121815816.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "GS",
+          "title": "Market Chatter: Goldman Sachs, JPMorgan, UBS in Talks With Vietnam's VNG on Possible $300 Million IPO",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 3, 6:59 AM",
+          "published_timestamp": 1796299191,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-goldman-sachs-jpmorgan-115951545.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GS",
+          "title": "Goldman Sachs raises $6.2B growth fund as AI competition heats up",
+          "publisher": "Pitchbook",
+          "published_at": "Dec 2, 4:48 PM",
+          "published_timestamp": 1796248130,
+          "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-raises-6-2b-214850526.html",
+          "score": 0.1577621670251537
+        }
+      ]
+    },
+    "C": {
+      "ticker": "C",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 1,
+      "top_headline": "Baird Initiates Citigroup at Outperform With $145 Price Target",
+      "publisher": "MT Newswires",
+      "published_at": "Dec 3, 6:07 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/baird-initiates-citigroup-outperform-145-110744077.html",
+      "items": [
+        {
+          "ticker": "C",
+          "title": "Baird Initiates Citigroup at Outperform With $145 Price Target",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 3, 6:07 AM",
+          "published_timestamp": 1796296064,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/baird-initiates-citigroup-outperform-145-110744077.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "HD": {
+      "ticker": "HD",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Should You Be Worried About Home Depot Stock?",
+      "publisher": "Trefis",
+      "published_at": "Dec 2, 10:52 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/worried-home-depot-stock-155240163.html",
+      "items": [
+        {
+          "ticker": "HD",
+          "title": "Should You Be Worried About Home Depot Stock?",
+          "publisher": "Trefis",
+          "published_at": "Dec 2, 10:52 AM",
+          "published_timestamp": 1796226760,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/worried-home-depot-stock-155240163.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "HD",
+          "title": "Can Home Depot's Supply-Chain Investments Improve Efficiency?",
+          "publisher": "Zacks",
+          "published_at": "Dec 2, 9:24 AM",
+          "published_timestamp": 1796221440,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/home-depots-supply-chain-investments-142400883.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "QCOM": {
+      "ticker": "QCOM",
+      "score": 0.02854158251939899,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 2, 3:50 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-vs-taiwan-semiconductor-manufacturing-205002426.html",
+      "items": [
+        {
+          "ticker": "QCOM",
+          "title": "Qualcomm (QCOM) Stock Looks Near Fair Value On Fresh AI Rally Optimism",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 3, 4:14 AM",
+          "published_timestamp": 1796289280,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stock-looks-near-091440345.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "QCOM",
+          "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 2, 3:50 PM",
+          "published_timestamp": 1796244602,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-vs-taiwan-semiconductor-manufacturing-205002426.html",
+          "score": 0.0906594777770402
+        },
+        {
+          "ticker": "QCOM",
+          "title": "What Would It Take For Qualcomm Stock To Move Higher?",
+          "publisher": "Trefis",
+          "published_at": "Dec 2, 10:56 AM",
+          "published_timestamp": 1796227010,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-move-higher-155650336.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "MRK": {
+      "ticker": "MRK",
+      "score": 0.0467529814504833,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Merck & Co. Outlines Growth Plans for WINREVAIR, Cholesterol Drug and HIV Pipeline",
+      "publisher": "MarketBeat",
+      "published_at": "Dec 2, 11:12 PM",
+      "link": "https://finance.yahoo.com/healthcare/articles/merck-co-outlines-growth-plans-041209753.html",
+      "items": [
+        {
+          "ticker": "MRK",
+          "title": "Should Merck Stock Investors Worry About Its Biggest Drug?",
+          "publisher": "Trefis",
+          "published_at": "Dec 3, 7:19 AM",
+          "published_timestamp": 1796300375,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/merck-stock-investors-worry-biggest-121935607.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MRK",
+          "title": "U.S. FDA Accepts Merck\u2019s sBLAs for Review for KEYTRUDA\u00ae (pembrolizumab) and KEYTRUDA QLEX\u2122 (pembrolizumab and berahyaluronidase alfa-pmph), Each as Monotherapy, for Certain Patients With dMMR Advanced or Recurrent Endometrial Cancer",
+          "publisher": "Business Wire",
+          "published_at": "Dec 3, 6:45 AM",
+          "published_timestamp": 1796298300,
+          "link": "https://finance.yahoo.com/healthcare/articles/u-fda-accepts-merck-sblas-114500786.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MRK",
+          "title": "Merck & Co. Outlines Growth Plans for WINREVAIR, Cholesterol Drug and HIV Pipeline",
+          "publisher": "MarketBeat",
+          "published_at": "Dec 2, 11:12 PM",
+          "published_timestamp": 1796271129,
+          "link": "https://finance.yahoo.com/healthcare/articles/merck-co-outlines-growth-plans-041209753.html",
+          "score": 0.1577621670251537
+        }
+      ]
+    },
+    "SBUX": {
+      "ticker": "SBUX",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 7,
+      "top_headline": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who\u2019s Right?",
+      "publisher": "TIKR",
+      "published_at": "Dec 3, 8:27 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-big-funds-bought-starbucks-132733078.html",
+      "items": [
+        {
+          "ticker": "SBUX",
+          "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who\u2019s Right?",
+          "publisher": "TIKR",
+          "published_at": "Dec 3, 8:27 AM",
+          "published_timestamp": 1796304453,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/5-big-funds-bought-starbucks-132733078.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Why Did GTLB, SBUX, DIS Stocks Hit 52-Week Highs Today?",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 2, 10:01 PM",
+          "published_timestamp": 1796266869,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-gtlb-sbux-dis-030109306.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks Sees Room for 5,000 More U.S. Stores as $2 Billion Savings Plan Advances",
+          "publisher": "MarketBeat",
+          "published_at": "Dec 2, 9:12 PM",
+          "published_timestamp": 1796263978,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sees-room-5-000-021258016.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Smaller Stores and Afternoon Tea: How Starbucks Plans to Keep Its Stock Rally Going",
+          "publisher": "Barrons.com",
+          "published_at": "Dec 2, 7:27 PM",
+          "published_timestamp": 1796257620,
+          "link": "https://finance.yahoo.com/m/c0e1147f-2089-3d57-81cd-4e16f15d0b15/smaller-stores-and-afternoon.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks makes it clear what it\u2019s not doing",
+          "publisher": "TheStreet",
+          "published_at": "Dec 2, 4:38 PM",
+          "published_timestamp": 1796247526,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-rumored-plan-buy-popular-213846172.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Got $1,000? Here's How Much of Your Coffee Habit Starbucks' Dividend Could Cover.",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 2, 4:26 PM",
+          "published_timestamp": 1796246762,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/got-1-000-heres-much-212602133.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks Is Up 27% in a Year. Tigress Financial Sees Another 14%",
+          "publisher": "TIKR",
+          "published_at": "Dec 2, 3:05 PM",
+          "published_timestamp": 1796241957,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-27-tigress-financial-sees-200557199.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "GOOGL": {
+      "ticker": "GOOGL",
+      "score": 0.0,
+      "label": "No recent news",
+      "headline_count": 0,
+      "top_headline": "No company-specific headline found from today or yesterday.",
+      "publisher": "\u2014",
+      "published_at": "\u2014",
+      "link": "",
+      "items": []
+    },
+    "JNJ": {
+      "ticker": "JNJ",
+      "score": 0.030179933594191844,
+      "label": "Neutral",
+      "headline_count": 5,
+      "top_headline": "Johnson & Johnson Launches MONARCH\u2122 Platform for Urology in the U.S.; First Commercial Cases Completed",
+      "publisher": "Business Wire",
+      "published_at": "Dec 3, 8:00 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-launches-monarch-platform-130000473.html",
+      "items": [
+        {
+          "ticker": "JNJ",
+          "title": "Johnson & Johnson (JNJ) Reports Nearly 70% Response In Phase 2b Crohn's Trial",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 3, 9:18 AM",
+          "published_timestamp": 1796307530,
+          "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-reports-nearly-141850857.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "JNJ",
+          "title": "Johnson & Johnson reports statistically significant improvement in disease-free survival with erda-iDRS, the first locally delivered targeted therapy in intermediate-risk bladder cancer",
+          "publisher": "PR Newswire",
+          "published_at": "Dec 3, 8:30 AM",
+          "published_timestamp": 1796304600,
+          "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-reports-statistically-significant-133000134.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "JNJ",
+          "title": "Johnson & Johnson Launches MONARCH\u2122 Platform for Urology in the U.S.; First Commercial Cases Completed",
+          "publisher": "Business Wire",
+          "published_at": "Dec 3, 8:00 AM",
+          "published_timestamp": 1796302800,
+          "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-launches-monarch-platform-130000473.html",
+          "score": 0.13552464707668704
+        },
+        {
+          "ticker": "JNJ",
+          "title": "Why Johnson & Johnson's Dividend Has Less Slack",
+          "publisher": "Trefis",
+          "published_at": "Dec 3, 6:15 AM",
+          "published_timestamp": 1796296518,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-johnson-johnsons-dividend-less-111518464.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "JNJ",
+          "title": "Johnson & Johnson Says Potential Bladder Cancer Treatment System Shows Disease-Free Survival Among 60% in Trial",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 3, 6:08 AM",
+          "published_timestamp": 1796296094,
+          "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-says-potential-bladder-110814051.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "WMT": {
+      "ticker": "WMT",
+      "score": 0.05822446515379506,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Walmart's Sam's Club Expands Texas Footprint With Four New Locations",
+      "publisher": "MT Newswires",
+      "published_at": "Dec 3, 9:25 AM",
+      "link": "https://finance.yahoo.com/small-business/articles/walmart-apos-sam-apos-club-142503629.html",
+      "items": [
+        {
+          "ticker": "WMT",
+          "title": "Walmart makes a major leadership move ahead of potential IPO",
+          "publisher": "GuruFocus.com",
+          "published_at": "Dec 3, 10:08 AM",
+          "published_timestamp": 1796310480,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-makes-major-leadership-move-150800017.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "WMT",
+          "title": "Walmart's Sam's Club Expands Texas Footprint With Four New Locations",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 3, 9:25 AM",
+          "published_timestamp": 1796307903,
+          "link": "https://finance.yahoo.com/small-business/articles/walmart-apos-sam-apos-club-142503629.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "WMT",
+          "title": "Walmart stock flashes bullish signal for first time in four years",
+          "publisher": "GuruFocus.com",
+          "published_at": "Dec 3, 9:18 AM",
+          "published_timestamp": 1796307532,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-stock-flashes-bullish-signal-141852820.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "MS": {
+      "ticker": "MS",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 5,
+      "top_headline": "GE Vernova Soars 15% in a Week as Morgan Stanley Says \u201cthe Next Leg of the Bull Market Is Beginning\u201d",
+      "publisher": "TIKR",
+      "published_at": "Dec 3, 5:04 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-soars-15-week-100441400.html",
+      "items": [
+        {
+          "ticker": "MS",
+          "title": "GE Vernova Soars 15% in a Week as Morgan Stanley Says \u201cthe Next Leg of the Bull Market Is Beginning\u201d",
+          "publisher": "TIKR",
+          "published_at": "Dec 3, 5:04 AM",
+          "published_timestamp": 1796292281,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-soars-15-week-100441400.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MS",
+          "title": "Morgan Stanley just called out 5 software names to watch now",
+          "publisher": "TheStreet",
+          "published_at": "Dec 2, 11:17 PM",
+          "published_timestamp": 1796271420,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-just-called-5-041700241.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MS",
+          "title": "Morgan Stanley Sees Humanoid Deployments Rising \u201c5 to 10x\u201d in 2027. Tesla\u2019s Fremont Optimus Line Is the Test",
+          "publisher": "TIKR",
+          "published_at": "Dec 2, 7:31 PM",
+          "published_timestamp": 1796257901,
+          "link": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-sees-humanoid-deployments-003141846.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MS",
+          "title": "Morgan Stanley\u2019s top European alternative asset manager picks for 2027",
+          "publisher": "Investing.com",
+          "published_at": "Dec 2, 4:02 PM",
+          "published_timestamp": 1796245321,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-top-european-alternative-210201544.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MS",
+          "title": "Market Chatter: Morgan Stanley, MUFG Expanding Japanese Equities Collaboration to Grow Market Share",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 2, 10:21 AM",
+          "published_timestamp": 1796224910,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-morgan-stanley-mufg-152150519.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "UNH": {
+      "ticker": "UNH",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Raymond James bullish on UnitedHealth, Humana after pullback",
+      "publisher": "Investing.com",
+      "published_at": "Dec 3, 9:51 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/raymond-james-bullish-unitedhealth-humana-145129256.html",
+      "items": [
+        {
+          "ticker": "UNH",
+          "title": "Raymond James bullish on UnitedHealth, Humana after pullback",
+          "publisher": "Investing.com",
+          "published_at": "Dec 3, 9:51 AM",
+          "published_timestamp": 1796309489,
+          "link": "https://finance.yahoo.com/healthcare/articles/raymond-james-bullish-unitedhealth-humana-145129256.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "UNH",
+          "title": "UnitedHealth Group (UNH) Exits South America On A View The Stock Still Looks Undervalued",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 2, 10:14 PM",
+          "published_timestamp": 1796267694,
+          "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-exits-south-031454372.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "LLY": {
+      "ticker": "LLY",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad",
+      "publisher": "Investor's Business Daily",
+      "published_at": "Dec 3, 10:10 AM",
+      "link": "https://finance.yahoo.com/m/6888743f-8d93-3a27-85b8-d434c0b20a40/fda-signs-off-on-novo%27s-new.html",
+      "items": [
+        {
+          "ticker": "LLY",
+          "title": "FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad",
+          "publisher": "Investor's Business Daily",
+          "published_at": "Dec 3, 10:10 AM",
+          "published_timestamp": 1796310629,
+          "link": "https://finance.yahoo.com/m/6888743f-8d93-3a27-85b8-d434c0b20a40/fda-signs-off-on-novo%27s-new.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "LLY",
+          "title": "How Positive Cancer Trial Data Will Impact Eli Lilly (LLY) Investors",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 3, 9:12 AM",
+          "published_timestamp": 1796307133,
+          "link": "https://finance.yahoo.com/healthcare/articles/positive-cancer-trial-data-impact-141213216.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "LLY",
+          "title": "Eli Lilly's Neuroscience Portfolio Provides Growing Top-Line Support",
+          "publisher": "Zacks",
+          "published_at": "Dec 3, 5:11 AM",
+          "published_timestamp": 1796292660,
+          "link": "https://finance.yahoo.com/healthcare/articles/eli-lillys-neuroscience-portfolio-provides-101100802.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TGT": {
+      "ticker": "TGT",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 6,
+      "top_headline": "Prediction: Black Friday Will Help Send Target Stock to a New High",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 3, 9:05 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-black-friday-help-send-140502223.html",
+      "items": [
+        {
+          "ticker": "TGT",
+          "title": "Prediction: Black Friday Will Help Send Target Stock to a New High",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 3, 9:05 AM",
+          "published_timestamp": 1796306702,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-black-friday-help-send-140502223.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Can Target Stock Fall 30%?",
+          "publisher": "Trefis",
+          "published_at": "Dec 3, 6:30 AM",
+          "published_timestamp": 1796297414,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/target-stock-fall-30-113014936.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "How Investors May Respond To Target (TGT) Raised Sales Outlook",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 3, 12:17 AM",
+          "published_timestamp": 1796275040,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-target-tgt-051720240.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Why This Analyst Is Calling for Target Stock to Fall Nearly 20% from Here",
+          "publisher": "Barchart",
+          "published_at": "Dec 2, 5:30 PM",
+          "published_timestamp": 1796250612,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-analyst-calling-target-stock-223012628.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Should You Buy Target Stock Now Or Wait?",
+          "publisher": "Trefis",
+          "published_at": "Dec 2, 12:15 PM",
+          "published_timestamp": 1796231752,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/buy-target-stock-now-wait-171552734.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Target to pay $13M, reduce plastic packaging after violating NY bag law",
+          "publisher": "Packaging Dive",
+          "published_at": "Dec 2, 12:00 PM",
+          "published_timestamp": 1796230800,
+          "link": "https://finance.yahoo.com/economy/policy/articles/target-pay-13m-reduce-plastic-170000822.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TMO": {
+      "ticker": "TMO",
+      "score": 0.12821195008063485,
+      "label": "Positive",
+      "headline_count": 7,
+      "top_headline": "Contract Research and Manufacturing Services (CRAMS) Market Forecast to Grow from $128.8 Billion (2025) to $230.2 Billion by 2032, Profiling Thermo Fisher, Merck KGaA, Novartis, AbbVie & Other Key Players",
+      "publisher": "GlobeNewswire",
+      "published_at": "Dec 3, 10:02 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/contract-research-manufacturing-services-crams-150200638.html",
+      "items": [
+        {
+          "ticker": "TMO",
+          "title": "NGS-Based RNA-Sequencing - Global Strategic Business Report 2026-2032 Featuring Illumina, Agilent, Qiagen, Oxford Nanopore and Thermo Fisher",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 3, 10:16 AM",
+          "published_timestamp": 1796310960,
+          "link": "https://finance.yahoo.com/healthcare/articles/ngs-based-rna-sequencing-global-151600968.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Contract Research and Manufacturing Services (CRAMS) Market Forecast to Grow from $128.8 Billion (2025) to $230.2 Billion by 2032, Profiling Thermo Fisher, Merck KGaA, Novartis, AbbVie & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 3, 10:02 AM",
+          "published_timestamp": 1796310120,
+          "link": "https://finance.yahoo.com/healthcare/articles/contract-research-manufacturing-services-crams-150200638.html",
+          "score": 0.22343882281432276
+        },
+        {
+          "ticker": "TMO",
+          "title": "Biophotonics Market - Global Forecast 2026-2032: Growth from $73.54 Billion (2026) to $129.46 Billion by 2032, Profiling Thermo Fisher, Carl Zeiss, Nikon, Hamamatsu, Bruker, Danaher & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 3, 9:23 AM",
+          "published_timestamp": 1796307780,
+          "link": "https://finance.yahoo.com/healthcare/articles/biophotonics-market-global-forecast-2026-142300033.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "TMO",
+          "title": "Dual Fluorescence Cell Viability Analyzer Market - Global Forecast 2026-2032: Growth from $852.03 Million (2026) to $1.49 Billion by 2032, Profiling Thermo Fisher, Bio-Rad, ChemoMetec & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 3, 9:21 AM",
+          "published_timestamp": 1796307660,
+          "link": "https://finance.yahoo.com/healthcare/articles/dual-fluorescence-cell-viability-analyzer-142100299.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "TMO",
+          "title": "Automated Oligonucleotide Synthesizer Market - Global Forecast 2026-2032: Growth from $851.12 Million (2026) to $1.88 Billion by 2032, Profiling Thermo Fisher, Merck KGaA, Agilent, Danaher & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 3, 9:20 AM",
+          "published_timestamp": 1796307600,
+          "link": "https://finance.yahoo.com/healthcare/articles/automated-oligonucleotide-synthesizer-market-global-142000156.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "TMO",
+          "title": "Biological Information Analysis System Market - Global Forecast 2026-2032: Growth from $14.42 Billion (2026) to $30.22 Billion by 2032, Profiling Illumina, Thermo Fisher, Roche, QIAGEN & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 3, 9:19 AM",
+          "published_timestamp": 1796307540,
+          "link": "https://finance.yahoo.com/healthcare/articles/biological-information-analysis-system-market-141900587.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "TMO",
+          "title": "Jim Cramer Says Thermo Fisher Stock Is Going to $1,000",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 3, 8:53 AM",
+          "published_timestamp": 1796305997,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-thermo-fisher-135317580.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "CAT": {
+      "ticker": "CAT",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 3, 9:14 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-honeywell-technologies-stock-141405499.html",
+      "items": [
+        {
+          "ticker": "CAT",
+          "title": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 3, 9:14 AM",
+          "published_timestamp": 1796307245,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-honeywell-technologies-stock-141405499.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "From Highways to AI Data Centers: Why Caterpillar Made the Dec. 1 Cut",
+          "publisher": "Investing.com",
+          "published_at": "Dec 3, 6:45 AM",
+          "published_timestamp": 1796298315,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/highways-ai-data-centers-why-114515322.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Is Caterpillar Stock Paying You Enough For The Swings?",
+          "publisher": "Trefis",
+          "published_at": "Dec 2, 8:50 AM",
+          "published_timestamp": 1796219450,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stock-paying-enough-swings-135050185.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong?",
+          "publisher": "TIKR",
+          "published_at": "Dec 2, 2:47 AM",
+          "published_timestamp": 1796197639,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/could-caterpillar-actually-climb-69-074719969.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "XOM": {
+      "ticker": "XOM",
+      "score": 0.046535366626290056,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Exxon Dials Up Diesel Production",
+      "publisher": "The Wall Street Journal",
+      "published_at": "Dec 3, 6:58 AM",
+      "link": "https://finance.yahoo.com/m/fd3ddf6a-29ba-3b64-abd9-655509f57c6a/exxon-dials-up-diesel.html",
+      "items": [
+        {
+          "ticker": "XOM",
+          "title": "Exxon Dials Up Diesel Production",
+          "publisher": "The Wall Street Journal",
+          "published_at": "Dec 3, 6:58 AM",
+          "published_timestamp": 1796299080,
+          "link": "https://finance.yahoo.com/m/fd3ddf6a-29ba-3b64-abd9-655509f57c6a/exxon-dials-up-diesel.html",
+          "score": 0.0906594777770402
+        },
+        {
+          "ticker": "XOM",
+          "title": "Exxon called Venezuela 'uninvestable' \u2014 now it's touring a heavy crude project there, partly owned by Russia",
+          "publisher": "Moneywise",
+          "published_at": "Dec 2, 7:15 PM",
+          "published_timestamp": 1796256900,
+          "link": "https://finance.yahoo.com/energy/articles/exxon-called-venezuela-uninvestable-now-001500286.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "NFLX": {
+      "ticker": "NFLX",
+      "score": 0.0399312205045529,
+      "label": "Neutral",
+      "headline_count": 7,
+      "top_headline": "Disney Is Now \u201cJust 10% Away\u201d From Netflix\u2019s Market Cap as Streaming Profit Nearly Doubles",
+      "publisher": "TIKR",
+      "published_at": "Dec 2, 8:13 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/disney-now-just-10-away-011313675.html",
+      "items": [
+        {
+          "ticker": "NFLX",
+          "title": "Netflix Has Crashed Before. Here\u2019s What Buyers Got After the 2022 Collapse.",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 3, 10:20 AM",
+          "published_timestamp": 1796311225,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-crashed-buyers-got-2022-152025955.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NFLX",
+          "title": "Trump Says Legislation to Bring Back Film Production Is \u201cMoving Along Quickly.\u201d Netflix Just Bought an LA Lot",
+          "publisher": "TIKR",
+          "published_at": "Dec 3, 12:14 AM",
+          "published_timestamp": 1796274865,
+          "link": "https://finance.yahoo.com/media-advertising/articles/trump-says-legislation-bring-back-051425448.html",
+          "score": 0.0906594777770402
+        },
+        {
+          "ticker": "NFLX",
+          "title": "Is Netflix Stock a Buy With Disney Closing In on Its Market Value?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 2, 10:27 PM",
+          "published_timestamp": 1796268421,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-buy-disney-closing-032701142.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NFLX",
+          "title": "Disney Is Now \u201cJust 10% Away\u201d From Netflix\u2019s Market Cap as Streaming Profit Nearly Doubles",
+          "publisher": "TIKR",
+          "published_at": "Dec 2, 8:13 PM",
+          "published_timestamp": 1796260393,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/disney-now-just-10-away-011313675.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "NFLX",
+          "title": "Netflix Is One of Three Final Bidders for the World Cup. FIFA Wants $2 Billion for 2030",
+          "publisher": "TIKR",
+          "published_at": "Dec 2, 3:35 PM",
+          "published_timestamp": 1796243716,
+          "link": "https://finance.yahoo.com/media-advertising/articles/netflix-one-three-final-bidders-203516638.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NFLX",
+          "title": "Netflix Paid About $75 a Share for Its Own Stock Last Quarter. Should You Buy It Near $60?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 2, 3:28 PM",
+          "published_timestamp": 1796243292,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-paid-75-share-own-202812774.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NFLX",
+          "title": "Walt Disney vs. Netflix: Netflix Is Growing Faster, but Disney Is Cheaper. Which Stock Wins in 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 2, 12:35 PM",
+          "published_timestamp": 1796232902,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-vs-netflix-netflix-173502700.html",
+          "score": 0.0
+        }
+      ]
+    }
+  },
+  "entry_news_signals": {
+    "CAT": {
+      "ticker": "CAT",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 3, 9:14 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-honeywell-technologies-stock-141405499.html",
+      "items": [
+        {
+          "ticker": "CAT",
+          "title": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 3, 9:14 AM",
+          "published_timestamp": 1796307245,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-honeywell-technologies-stock-141405499.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "From Highways to AI Data Centers: Why Caterpillar Made the Dec. 1 Cut",
+          "publisher": "Investing.com",
+          "published_at": "Dec 3, 6:45 AM",
+          "published_timestamp": 1796298315,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/highways-ai-data-centers-why-114515322.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Is Caterpillar Stock Paying You Enough For The Swings?",
+          "publisher": "Trefis",
+          "published_at": "Dec 2, 8:50 AM",
+          "published_timestamp": 1796219450,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stock-paying-enough-swings-135050185.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong?",
+          "publisher": "TIKR",
+          "published_at": "Dec 2, 2:47 AM",
+          "published_timestamp": 1796197639,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/could-caterpillar-actually-climb-69-074719969.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TGT": {
+      "ticker": "TGT",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 6,
+      "top_headline": "Prediction: Black Friday Will Help Send Target Stock to a New High",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 3, 9:05 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-black-friday-help-send-140502223.html",
+      "items": [
+        {
+          "ticker": "TGT",
+          "title": "Prediction: Black Friday Will Help Send Target Stock to a New High",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 3, 9:05 AM",
+          "published_timestamp": 1796306702,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-black-friday-help-send-140502223.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Can Target Stock Fall 30%?",
+          "publisher": "Trefis",
+          "published_at": "Dec 3, 6:30 AM",
+          "published_timestamp": 1796297414,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/target-stock-fall-30-113014936.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "How Investors May Respond To Target (TGT) Raised Sales Outlook",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 3, 12:17 AM",
+          "published_timestamp": 1796275040,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-target-tgt-051720240.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Why This Analyst Is Calling for Target Stock to Fall Nearly 20% from Here",
+          "publisher": "Barchart",
+          "published_at": "Dec 2, 5:30 PM",
+          "published_timestamp": 1796250612,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-analyst-calling-target-stock-223012628.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Should You Buy Target Stock Now Or Wait?",
+          "publisher": "Trefis",
+          "published_at": "Dec 2, 12:15 PM",
+          "published_timestamp": 1796231752,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/buy-target-stock-now-wait-171552734.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Target to pay $13M, reduce plastic packaging after violating NY bag law",
+          "publisher": "Packaging Dive",
+          "published_at": "Dec 2, 12:00 PM",
+          "published_timestamp": 1796230800,
+          "link": "https://finance.yahoo.com/economy/policy/articles/target-pay-13m-reduce-plastic-170000822.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "GOOGL": {
+      "ticker": "GOOGL",
+      "score": 0.0,
+      "label": "No recent news",
+      "headline_count": 0,
+      "top_headline": "No company-specific headline found from today or yesterday.",
+      "publisher": "\u2014",
+      "published_at": "\u2014",
+      "link": "",
+      "items": []
+    }
+  },
+  "selection_scores": {
+    "ABBV": {
+      "price_score": -0.7860049994997957,
+      "news_score": 0.1975921849537503,
+      "combined_score": -0.6414658203860394
+    },
+    "C": {
+      "price_score": -0.08821785009429536,
+      "news_score": 0.0,
+      "combined_score": -0.08821785009429536
+    },
+    "HD": {
+      "price_score": -0.08799809521115166,
+      "news_score": 0.0,
+      "combined_score": -0.08799809521115166
+    },
+    "GS": {
+      "price_score": -0.19673436822277424,
+      "news_score": 0.12828503850098183,
+      "combined_score": -0.10289354065234853
+    },
+    "QCOM": {
+      "price_score": -0.27081021574968933,
+      "news_score": 0.02854158251939899,
+      "combined_score": -0.24993197651706442
+    },
+    "MRK": {
+      "price_score": -0.14572142179543737,
+      "news_score": 0.0467529814504833,
+      "combined_score": -0.11152149854667492
+    },
+    "GOOGL": {
+      "price_score": 1.1032741791047342,
+      "news_score": 0.0,
+      "combined_score": 1.1032741791047342
+    },
+    "SBUX": {
+      "price_score": 0.531845676804681,
+      "news_score": 0.0,
+      "combined_score": 0.531845676804681
+    },
+    "MS": {
+      "price_score": -0.6544705102922502,
+      "news_score": 0.0,
+      "combined_score": -0.6544705102922502
+    },
+    "TGT": {
+      "price_score": 1.911879850615368,
+      "news_score": 0.0,
+      "combined_score": 1.911879850615368
+    },
+    "JNJ": {
+      "price_score": -1.2255584122760768,
+      "news_score": 0.030179933594191844,
+      "combined_score": -1.2034817151211097
+    },
+    "WMT": {
+      "price_score": -0.7949082807545796,
+      "news_score": 0.05822446515379506,
+      "combined_score": -0.7523169383913334
+    },
+    "UNH": {
+      "price_score": -0.15304844929434058,
+      "news_score": 0.0,
+      "combined_score": -0.15304844929434058
+    },
+    "TMO": {
+      "price_score": 0.4488580347762751,
+      "news_score": 0.12821195008063485,
+      "combined_score": 0.5426453979838155
+    },
+    "LLY": {
+      "price_score": -0.2724212122112351,
+      "news_score": 0.0,
+      "combined_score": -0.2724212122112351
+    },
+    "CAT": {
+      "price_score": 2.0492776569277273,
+      "news_score": 0.0,
+      "combined_score": 2.0492776569277273
+    },
+    "NFLX": {
+      "price_score": -1.1567616338256717,
+      "news_score": 0.0399312205045529,
+      "combined_score": -1.1275518458267717
+    },
+    "XOM": {
+      "price_score": -0.21247994900148726,
+      "news_score": 0.046535366626290056,
+      "combined_score": -0.17843921154268527
+    }
+  },
   "data_version": 5
 }
