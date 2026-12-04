@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T15:47:23.037114+00:00",
-  "status": "Daily auto-reroll complete: new fake company picks for today.",
+  "updated_at": "2026-12-04T08:46:31.107048+00:00",
+  "status": "Previous trading day settled from its historical closing prices.",
   "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
@@ -8,61 +8,20 @@
   "auto_reroll": true,
   "last_reroll_market_date": "2026-12-03",
   "reroll_policy": "Every U.S. trading day, at the first successful scheduled market-data check after 9:35 a.m. Eastern. Previous day is settled first.",
-  "banked_points": -5.982018,
-  "display_points": -5.982018,
-  "completed_balance": 18.693624,
-  "display_balance": 18.693624,
-  "completed_rounds": 52,
-  "current_strategy": "breakout",
+  "banked_points": -6.36549,
+  "display_points": -6.36549,
+  "completed_balance": 18.621939,
+  "display_balance": 18.621939,
+  "completed_rounds": 53,
+  "current_strategy": null,
   "strategy_scores": {
     "trend": -0.16002,
     "dip": -1.38672,
     "steady": -0.14517,
-    "breakout": 0.17533
+    "breakout": 0.07474
   },
   "news_learning_score": -0.04111,
-  "live": {
-    "points": 0.0,
-    "money_change": 0.0,
-    "cash": 18.693624,
-    "market_date": "2026-12-03",
-    "quote_time": "2026-12-03T15:47:23.019921+00:00",
-    "holdings": [
-      {
-        "ticker": "CAT",
-        "weight": 0.458856,
-        "entry": 597.43,
-        "last_price": 597.43,
-        "points": 0.0,
-        "money_change": 0.0,
-        "headline": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
-        "publisher": "Motley Fool",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-honeywell-technologies-stock-141405499.html"
-      },
-      {
-        "ticker": "TGT",
-        "weight": 0.390369,
-        "entry": 177.51,
-        "last_price": 177.51,
-        "points": 0.0,
-        "money_change": 0.0,
-        "headline": "Prediction: Black Friday Will Help Send Target Stock to a New High",
-        "publisher": "Motley Fool",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-black-friday-help-send-140502223.html"
-      },
-      {
-        "ticker": "GOOGL",
-        "weight": 0.150775,
-        "entry": 290.535,
-        "last_price": 290.535,
-        "points": 0.0,
-        "money_change": 0.0,
-        "headline": "No company-specific headline found from today or yesterday.",
-        "publisher": "—",
-        "link": ""
-      }
-    ]
-  },
+  "live": null,
   "daily": [
     {
       "market_date": "2026-08-05",
@@ -973,6 +932,26 @@
       "news_summaries": [
         "AVGO Negative: Broadcom Shares Fall After Rothschild & Co Redburn Downgrade"
       ]
+    },
+    {
+      "market_date": "2026-12-03",
+      "point_change": -0.383473,
+      "banked_points": -6.36549,
+      "cash_before": 18.693624,
+      "cash_after": 18.621939,
+      "cash_change": -0.07168499999999867,
+      "rounds": 1,
+      "strategies": [
+        "breakout"
+      ],
+      "companies": [
+        "CAT",
+        "TGT",
+        "GOOGL"
+      ],
+      "news_summaries": [
+        "CAT Neutral: Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027? | TGT Neutral: Prediction: Black Friday Will Help Send Target Stock to a New High | GOOGL: no recent headline"
+      ]
     }
   ],
   "rounds": [
@@ -1599,6 +1578,18 @@
       "companies": "AVGO",
       "allocation": "{\"AVGO\": 1.0}",
       "news_summary": "AVGO Negative: Broadcom Shares Fall After Rothschild & Co Redburn Downgrade"
+    },
+    {
+      "market_date": "2026-12-03",
+      "timestamp": "2026-12-04T08:46:31+00:00",
+      "strategy": "breakout",
+      "cash_before": "18.693624",
+      "cash_after": "18.621939",
+      "point_change": "-0.383473",
+      "banked_points": "-6.365490",
+      "companies": "CAT, TGT, GOOGL",
+      "allocation": "{\"CAT\": 0.4588559139558523, \"GOOGL\": 0.15077534986855362, \"TGT\": 0.3903687361755941}",
+      "news_summary": "CAT Neutral: Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027? | TGT Neutral: Prediction: Black Friday Will Help Send Target Stock to a New High | GOOGL: no recent headline"
     }
   ],
   "import_note": "Imported completed desktop rounds; the September 17 open INTC holding was not carried over because its price was stale at migration."
