@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T08:46:31.107048+00:00",
-  "status": "Previous trading day settled from its historical closing prices.",
+  "updated_at": "2026-12-04T21:26:47.405003+00:00",
+  "status": "Market closed; cloud bot will check again on its next scheduled run.",
   "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
