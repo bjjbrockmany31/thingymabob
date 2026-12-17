@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:18:47.464592+00:00",
-  "status": "Daily auto-reroll complete: new fake company picks for today.",
+  "updated_at": "2026-12-17T22:15:29.904940+00:00",
+  "status": "Today’s company picks are complete. The next automatic reroll is on the next trading day.",
   "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
@@ -8,39 +8,20 @@
   "auto_reroll": true,
   "last_reroll_market_date": "2026-12-17",
   "reroll_policy": "Every U.S. trading day, at the first successful scheduled market-data check after 9:35 a.m. Eastern. Previous day is settled first.",
-  "banked_points": -6.36549,
-  "display_points": -6.36549,
-  "completed_balance": 18.621939,
-  "display_balance": 18.621939,
-  "completed_rounds": 53,
-  "current_strategy": "breakout",
+  "banked_points": -5.968617,
+  "display_points": -5.968617,
+  "completed_balance": 18.695845,
+  "display_balance": 18.695845,
+  "completed_rounds": 54,
+  "current_strategy": null,
   "strategy_scores": {
     "trend": -0.16002,
     "dip": -1.38672,
     "steady": -0.14517,
-    "breakout": 0.07474
+    "breakout": 0.13273
   },
   "news_learning_score": -0.04111,
-  "live": {
-    "points": 0.0,
-    "money_change": 0.0,
-    "cash": 18.621939,
-    "market_date": "2026-12-17",
-    "quote_time": "2026-12-17T18:18:47.455147+00:00",
-    "holdings": [
-      {
-        "ticker": "CSCO",
-        "weight": 1.0,
-        "entry": 124.725,
-        "last_price": 124.725,
-        "points": 0.0,
-        "money_change": 0.0,
-        "headline": "Self-Organizing Networks (SON) - Global Strategic Business Report 2026-2032 Featuring Nokia, Ericsson, Huawei, Cisco, Amdocs and More",
-        "publisher": "GlobeNewswire",
-        "link": "https://finance.yahoo.com/technology/articles/self-organizing-networks-son-global-142100284.html"
-      }
-    ]
-  },
+  "live": null,
   "daily": [
     {
       "market_date": "2026-08-05",
@@ -971,6 +952,24 @@
       "news_summaries": [
         "CAT Neutral: Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027? | TGT Neutral: Prediction: Black Friday Will Help Send Target Stock to a New High | GOOGL: no recent headline"
       ]
+    },
+    {
+      "market_date": "2026-12-17",
+      "point_change": 0.396873,
+      "banked_points": -5.968617,
+      "cash_before": 18.621939,
+      "cash_after": 18.695845,
+      "cash_change": 0.07390599999999736,
+      "rounds": 1,
+      "strategies": [
+        "breakout"
+      ],
+      "companies": [
+        "CSCO"
+      ],
+      "news_summaries": [
+        "CSCO Neutral: Self-Organizing Networks (SON) - Global Strategic Business Report 2026-2032 Featuring Nokia, Ericsson, Huawei, Cisco, Amdocs and More"
+      ]
     }
   ],
   "rounds": [
@@ -1609,6 +1608,18 @@
       "companies": "CAT, TGT, GOOGL",
       "allocation": "{\"CAT\": 0.4588559139558523, \"GOOGL\": 0.15077534986855362, \"TGT\": 0.3903687361755941}",
       "news_summary": "CAT Neutral: Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027? | TGT Neutral: Prediction: Black Friday Will Help Send Target Stock to a New High | GOOGL: no recent headline"
+    },
+    {
+      "market_date": "2026-12-17",
+      "timestamp": "2026-12-17T22:15:29+00:00",
+      "strategy": "breakout",
+      "cash_before": "18.621939",
+      "cash_after": "18.695845",
+      "point_change": "0.396873",
+      "banked_points": "-5.968617",
+      "companies": "CSCO",
+      "allocation": "{\"CSCO\": 1.0}",
+      "news_summary": "CSCO Neutral: Self-Organizing Networks (SON) - Global Strategic Business Report 2026-2032 Featuring Nokia, Ericsson, Huawei, Cisco, Amdocs and More"
     }
   ],
   "import_note": "Imported completed desktop rounds; the September 17 open INTC holding was not carried over because its price was stale at migration."
