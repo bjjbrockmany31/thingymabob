@@ -66,26 +66,945 @@
     "steady": -0.14517191182927397,
     "breakout": 0.07474300240277691
   },
-  "active_strategy": null,
-  "allocation": {},
-  "entry_prices": {},
-  "round_market_date": null,
-  "round_started_at": null,
+  "active_strategy": "breakout",
+  "allocation": {
+    "CSCO": 1.0
+  },
+  "entry_prices": {
+    "CSCO": 124.725
+  },
+  "round_market_date": "2026-12-17",
+  "round_started_at": "2026-12-17T18:18:47.454679+00:00",
   "rounds_completed": 53,
   "last_round_tickers": [
     "CAT",
     "TGT",
     "GOOGL"
   ],
-  "last_reroll_market_date": "2026-12-03",
+  "last_reroll_market_date": "2026-12-17",
   "candidate_pool_size": 18,
   "refresh_seconds": 60,
   "auto_refresh": true,
   "news_enabled": true,
   "news_learning_score": -0.04110553486618973,
-  "news_last_checked_at": "2026-12-03T15:47:23.019909+00:00",
-  "news_signals": {},
-  "entry_news_signals": {},
-  "selection_scores": {},
+  "news_last_checked_at": "2026-12-17T18:18:47.455139+00:00",
+  "news_signals": {
+    "AMZN": {
+      "ticker": "AMZN",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "New York City due to pass safety bill regulating Amazon package deliveries",
+      "publisher": "Reuters",
+      "published_at": "Dec 17, 12:39 PM",
+      "link": "https://finance.yahoo.com/news/york-city-due-pass-safety-171327520.html",
+      "items": [
+        {
+          "ticker": "AMZN",
+          "title": "New York City due to pass safety bill regulating Amazon package deliveries",
+          "publisher": "Reuters",
+          "published_at": "Dec 17, 12:39 PM",
+          "published_timestamp": 1797529176,
+          "link": "https://finance.yahoo.com/news/york-city-due-pass-safety-171327520.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "AMZN",
+          "title": "Amazon Is Building Its Own AI Models. Is It Too Late for the Tech Giant to Catch Up?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 17, 11:55 AM",
+          "published_timestamp": 1797526501,
+          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-building-own-ai-models-165501148.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "AMZN",
+          "title": "Amazon Shares Rise as CEO Sees Potential for Two $1 Trillion Revenue Businesses",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 17, 11:19 AM",
+          "published_timestamp": 1797524394,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-shares-rise-ceo-sees-161954398.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "UNH": {
+      "ticker": "UNH",
+      "score": 0.05941103486455839,
+      "label": "Neutral",
+      "headline_count": 8,
+      "top_headline": "UnitedHealth's Earnings Growth Set to Accelerate in 2028, RBC Says",
+      "publisher": "MT Newswires",
+      "published_at": "Dec 17, 11:54 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-earnings-growth-set-165418660.html",
+      "items": [
+        {
+          "ticker": "UNH",
+          "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 17, 12:50 PM",
+          "published_timestamp": 1797529802,
+          "link": "https://finance.yahoo.com/healthcare/articles/warren-buffetts-berkshire-once-owned-175002067.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "UNH",
+          "title": "UnitedHealth's Earnings Growth Set to Accelerate in 2028, RBC Says",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 17, 11:54 AM",
+          "published_timestamp": 1797526458,
+          "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-earnings-growth-set-165418660.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "UNH",
+          "title": "Piper Sandler Adjusts UnitedHealth Price Target to $507 From $504",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 17, 11:44 AM",
+          "published_timestamp": 1797525871,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-adjusts-unitedhealth-price-164431322.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "UNH",
+          "title": "UnitedHealth Expects \u201cAbout $8 Billion of Returns\u201d From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?",
+          "publisher": "TIKR",
+          "published_at": "Dec 17, 9:46 AM",
+          "published_timestamp": 1797518812,
+          "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-expects-8-billion-returns-144652262.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "UNH",
+          "title": "UBS Adjusts UnitedHealth Price Target to $500 From $490, Maintains Buy Rating",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 17, 9:41 AM",
+          "published_timestamp": 1797518515,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-unitedhealth-price-target-144155126.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "UNH",
+          "title": "\u201cI Would Be Disappointed\u201d if UnitedHealth Can\u2019t Beat 13% to 16% Growth, Says Its CEO. Time to Buy?",
+          "publisher": "TIKR",
+          "published_at": "Dec 17, 9:37 AM",
+          "published_timestamp": 1797518222,
+          "link": "https://finance.yahoo.com/healthcare/articles/disappointed-unitedhealth-t-beat-13-143702054.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "UNH",
+          "title": "UnitedHealth's 13% Profit Gain Comes From Cutting Costs, Not Cheaper Care. Buy At $340?",
+          "publisher": "Trefis",
+          "published_at": "Dec 17, 8:54 AM",
+          "published_timestamp": 1797515696,
+          "link": "https://finance.yahoo.com/healthcare/articles/unitedhealths-13-profit-gain-comes-135456524.html",
+          "score": 0.1187551504159055
+        },
+        {
+          "ticker": "UNH",
+          "title": "How Low Can UnitedHealth Stock Go?",
+          "publisher": "Trefis",
+          "published_at": "Dec 17, 8:52 AM",
+          "published_timestamp": 1797515569,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/low-unitedhealth-stock-135249410.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "GE": {
+      "ticker": "GE",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "The Zacks Analyst Blog Highlights GE Aerospace, Oracle, American Express, Catalyst Bancorp and Hour Loop",
+      "publisher": "Zacks",
+      "published_at": "Dec 17, 4:20 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-ge-092000660.html",
+      "items": [
+        {
+          "ticker": "GE",
+          "title": "The Zacks Analyst Blog Highlights GE Aerospace, Oracle, American Express, Catalyst Bancorp and Hour Loop",
+          "publisher": "Zacks",
+          "published_at": "Dec 17, 4:20 AM",
+          "published_timestamp": 1797499200,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-ge-092000660.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GE",
+          "title": "GE Aerospace (GE) Stock Sinks As Market Gains: What You Should Know",
+          "publisher": "Zacks",
+          "published_at": "Dec 16, 4:45 PM",
+          "published_timestamp": 1797457504,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-ge-stock-sinks-214504649.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GE",
+          "title": "Top Stock Reports for GE Aerospace, Oracle & American Express",
+          "publisher": "Zacks",
+          "published_at": "Dec 16, 3:17 PM",
+          "published_timestamp": 1797452220,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-ge-aerospace-201700882.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GE",
+          "title": "General Electric (GE) Stock Dropped, What Is Driving Attention Today?",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 16, 3:08 PM",
+          "published_timestamp": 1797451713,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-stock-dropped-200833856.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "INTC": {
+      "ticker": "INTC",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here\u2019s Why Wall Street Isn\u2019t Convinced",
+      "publisher": "24/7 Wall St.",
+      "published_at": "Dec 17, 12:47 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-47-only-14-buy-174748883.html",
+      "items": [
+        {
+          "ticker": "INTC",
+          "title": "Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here\u2019s Why Wall Street Isn\u2019t Convinced",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 12:47 PM",
+          "published_timestamp": 1797529668,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/intel-47-only-14-buy-174748883.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "INTC",
+          "title": "Intel Soars 8% as Chip Rally Rolls on Days After Nikkei Reported Toray Packaging Push",
+          "publisher": "TIKR",
+          "published_at": "Dec 17, 12:36 PM",
+          "published_timestamp": 1797528990,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/intel-soars-8-chip-rally-173630426.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "INTC",
+          "title": "Intel Climbs 6% on a Nikkei Report of a Toray Chip Packaging Deal, Despite Wells Fargo Cutting Its Price Target to $50",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 11:02 AM",
+          "published_timestamp": 1797523366,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/intel-climbs-6-nikkei-report-160246456.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "PEP": {
+      "ticker": "PEP",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "PepsiCo Stock: 3 Things to Know Before You Buy in 2027",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 17, 11:35 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-stock-3-things-know-163501328.html",
+      "items": [
+        {
+          "ticker": "PEP",
+          "title": "PepsiCo Stock: 3 Things to Know Before You Buy in 2027",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 17, 11:35 AM",
+          "published_timestamp": 1797525301,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-stock-3-things-know-163501328.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PEP",
+          "title": "A $400,000 Portfolio in Spire, PepsiCo and STAG Industrial Pays $17,427 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "publisher": "TIKR",
+          "published_at": "Dec 16, 7:06 PM",
+          "published_timestamp": 1797466019,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/400-000-portfolio-spire-pepsico-000659066.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PEP",
+          "title": "PepsiCo CEO faces leadership threat as shares rally",
+          "publisher": "TheStreet",
+          "published_at": "Dec 16, 10:37 AM",
+          "published_timestamp": 1797435420,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-ceo-faces-leadership-threat-153700755.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PEP",
+          "title": "PepsiCo Is Down 3.4% in 2026 While Coca-Cola Gained 35%. Now Its Board Is Weighing a New CEO",
+          "publisher": "TIKR",
+          "published_at": "Dec 16, 10:36 AM",
+          "published_timestamp": 1797435417,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-down-3-4-2026-153657542.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "BA": {
+      "ticker": "BA",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Boeing Lands UPS Freighter Order, Boosting 777-8F Firm Orders Past 100",
+      "publisher": "Stocktwits",
+      "published_at": "Dec 17, 12:01 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-lands-ups-freighter-order-170140904.html",
+      "items": [
+        {
+          "ticker": "BA",
+          "title": "Boeing Lands UPS Freighter Order, Boosting 777-8F Firm Orders Past 100",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 17, 12:01 PM",
+          "published_timestamp": 1797526900,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-lands-ups-freighter-order-170140904.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "BA",
+          "title": "UPS orders Boeing 777 freighter aircraft for first time",
+          "publisher": "FreightWaves",
+          "published_at": "Dec 17, 10:49 AM",
+          "published_timestamp": 1797522586,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ups-orders-boeing-777-freighter-154946428.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "BA",
+          "title": "UPS to Expand Global Air Fleet With At Least 20 Boeing 777 Aircraft",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 17, 9:58 AM",
+          "published_timestamp": 1797519510,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ups-expand-global-air-fleet-145830881.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "BA",
+          "title": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
+          "publisher": "PR Newswire",
+          "published_at": "Dec 17, 9:43 AM",
+          "published_timestamp": 1797518580,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ups-orders-20-boeing-777-144300318.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "NKE": {
+      "ticker": "NKE",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 5,
+      "top_headline": "Nike has a China problem, a discount problem, and a much bigger turnaround problem",
+      "publisher": "Yahoo Finance",
+      "published_at": "Dec 17, 11:51 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/article/nike-has-a-china-problem-a-discount-problem-and-a-much-bigger-turnaround-problem-165148119.html",
+      "items": [
+        {
+          "ticker": "NKE",
+          "title": "Nike has a China problem, a discount problem, and a much bigger turnaround problem",
+          "publisher": "Yahoo Finance",
+          "published_at": "Dec 17, 11:51 AM",
+          "published_timestamp": 1797526308,
+          "link": "https://finance.yahoo.com/markets/stocks/article/nike-has-a-china-problem-a-discount-problem-and-a-much-bigger-turnaround-problem-165148119.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "How big of a rebound could Nike stock see after earnings tonight?",
+          "publisher": "Investing.com",
+          "published_at": "Dec 17, 10:59 AM",
+          "published_timestamp": 1797523183,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/big-rebound-could-nike-stock-155943606.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Nike Earnings Prediction Market Preview: Traders Bet on Caitlin Clark, Kardashian Talk",
+          "publisher": "Benzinga Prediction Markets",
+          "published_at": "Dec 17, 10:21 AM",
+          "published_timestamp": 1797520864,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-earnings-prediction-market-preview-152104719.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Can Thursday\u2019s Earnings Turn Nike Stock Around?",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 7:01 AM",
+          "published_timestamp": 1797508907,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/thursday-earnings-turn-nike-stock-120147019.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Nike and Micron Earnings, Lutnick Testimony: What to Watch",
+          "publisher": "The Wall Street Journal",
+          "published_at": "Dec 17, 4:56 AM",
+          "published_timestamp": 1797501389,
+          "link": "https://finance.yahoo.com/m/70c2b524-5eae-33a5-a989-bcba2ef1970f/nike-and-micron-earnings%2C.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TSLA": {
+      "ticker": "TSLA",
+      "score": 0.04426142119283993,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Cathie Wood\u2019s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
+      "publisher": "24/7 Wall St.",
+      "published_at": "Dec 17, 12:17 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-sees-46-171704356.html",
+      "items": [
+        {
+          "ticker": "TSLA",
+          "title": "Cathie Wood\u2019s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 12:17 PM",
+          "published_timestamp": 1797527824,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-sees-46-171704356.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "TSLA",
+          "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here\u2019s How Much His Gain Has Grown",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 12:04 PM",
+          "published_timestamp": 1797527040,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/65-old-bought-1-000-170400841.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TSLA",
+          "title": "Musk: \u201cThe Only Solution to Not Going Bankrupt Is Superintelligence Robots.\u201d Tesla\u2019s Optimus Has to Deliver",
+          "publisher": "TIKR",
+          "published_at": "Dec 17, 11:39 AM",
+          "published_timestamp": 1797525543,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/musk-only-solution-not-going-163903429.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TSLA",
+          "title": "Tesla\u2019s Energy Business Could Become a Much Bigger Part of Its Valuation",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 10:47 AM",
+          "published_timestamp": 1797522462,
+          "link": "https://finance.yahoo.com/energy/articles/tesla-energy-business-could-become-154742541.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "DIS": {
+      "ticker": "DIS",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Disney (DIS) Up 3.2% Since Last Earnings Report: Can It Continue?",
+      "publisher": "Zacks",
+      "published_at": "Dec 17, 10:30 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-3-2-since-153002888.html",
+      "items": [
+        {
+          "ticker": "DIS",
+          "title": "Disney (DIS) Up 3.2% Since Last Earnings Report: Can It Continue?",
+          "publisher": "Zacks",
+          "published_at": "Dec 17, 10:30 AM",
+          "published_timestamp": 1797521402,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-3-2-since-153002888.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "DIS",
+          "title": "Steve Jobs Owned Just 3 Disney Shares Before the Pixar Deal Closed. Afterward He Held 138,000,007 Shares Worth $4 Billion",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 10:17 AM",
+          "published_timestamp": 1797520656,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/steve-jobs-owned-just-3-151736188.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "DIS",
+          "title": "Netflix Could Be \u201cNext Year\u2019s Disney,\u201d per Josh Brown. Here\u2019s What a Disney-Style Rebound Would Take",
+          "publisher": "TIKR",
+          "published_at": "Dec 17, 8:51 AM",
+          "published_timestamp": 1797515497,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-could-next-disney-per-135137584.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "GS": {
+      "ticker": "GS",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Why Goldman Sachs Remains Bullish on SanDisk Corporation (SNDK)",
+      "publisher": "Insider Monkey",
+      "published_at": "Dec 17, 12:23 PM",
+      "link": "https://finance.yahoo.com/technology/ai/articles/why-goldman-sachs-remains-bullish-172311493.html",
+      "items": [
+        {
+          "ticker": "GS",
+          "title": "Why Goldman Sachs Remains Bullish on SanDisk Corporation (SNDK)",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 17, 12:23 PM",
+          "published_timestamp": 1797528191,
+          "link": "https://finance.yahoo.com/technology/ai/articles/why-goldman-sachs-remains-bullish-172311493.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GS",
+          "title": "Why Goldman Sachs Remains Bullish on Oracle Corporation (ORCL) Despite Lowering Its Price Target",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 17, 12:23 PM",
+          "published_timestamp": 1797528181,
+          "link": "https://finance.yahoo.com/technology/ai/articles/why-goldman-sachs-remains-bullish-172301964.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GS",
+          "title": "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 17, 12:22 PM",
+          "published_timestamp": 1797528160,
+          "link": "https://finance.yahoo.com/technology/ai/articles/5-unstoppable-ai-chip-stocks-172240471.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GS",
+          "title": "Wall Street\u2019s Share Glut Is \u201ca Huge, Huge Shift.\u201d Goldman Sachs Is Collecting the Fees",
+          "publisher": "TIKR",
+          "published_at": "Dec 17, 8:36 AM",
+          "published_timestamp": 1797514610,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-share-glut-huge-133650059.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "JPM": {
+      "ticker": "JPM",
+      "score": 0.04936646690865443,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "J.P. Morgan Asset Management Launches JPMorgan U.S. Analyst ETF (JUSE) on Nasdaq",
+      "publisher": "PR Newswire",
+      "published_at": "Dec 17, 9:30 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-asset-management-143000856.html",
+      "items": [
+        {
+          "ticker": "JPM",
+          "title": "DOJ blasts JPMorgan, other banks in debanking report",
+          "publisher": "Banking Dive",
+          "published_at": "Dec 17, 12:21 PM",
+          "published_timestamp": 1797528096,
+          "link": "https://finance.yahoo.com/economy/policy/articles/doj-blasts-jpmorgan-other-banks-172136947.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "JPM",
+          "title": "JPMorgan Chase and Mercury Now Hold 74% of Startup Deposits Tracked by Kruze Consulting",
+          "publisher": "PR Newswire",
+          "published_at": "Dec 17, 10:25 AM",
+          "published_timestamp": 1797521100,
+          "link": "https://finance.yahoo.com/small-business/articles/jpmorgan-chase-mercury-now-hold-152500276.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "JPM",
+          "title": "J.P. Morgan Asset Management Launches JPMorgan U.S. Analyst ETF (JUSE) on Nasdaq",
+          "publisher": "PR Newswire",
+          "published_at": "Dec 17, 9:30 AM",
+          "published_timestamp": 1797517800,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-asset-management-143000856.html",
+          "score": 0.13552464707668704
+        }
+      ]
+    },
+    "CSCO": {
+      "ticker": "CSCO",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 1,
+      "top_headline": "Self-Organizing Networks (SON) - Global Strategic Business Report 2026-2032 Featuring Nokia, Ericsson, Huawei, Cisco, Amdocs and More",
+      "publisher": "GlobeNewswire",
+      "published_at": "Dec 17, 9:21 AM",
+      "link": "https://finance.yahoo.com/technology/articles/self-organizing-networks-son-global-142100284.html",
+      "items": [
+        {
+          "ticker": "CSCO",
+          "title": "Self-Organizing Networks (SON) - Global Strategic Business Report 2026-2032 Featuring Nokia, Ericsson, Huawei, Cisco, Amdocs and More",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 17, 9:21 AM",
+          "published_timestamp": 1797517260,
+          "link": "https://finance.yahoo.com/technology/articles/self-organizing-networks-son-global-142100284.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "GM": {
+      "ticker": "GM",
+      "score": 0.04426142119283992,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "HSBC Just Upgraded General Motors With a $105 Target. Here\u2019s What Changed",
+      "publisher": "TIKR",
+      "published_at": "Dec 17, 9:36 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hsbc-just-upgraded-general-motors-143630681.html",
+      "items": [
+        {
+          "ticker": "GM",
+          "title": "GM Joins the Nasdaq-100 on Monday. Here\u2019s Why I\u2019m Still Buying in 2027.",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 17, 10:37 AM",
+          "published_timestamp": 1797521822,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/gm-joins-nasdaq-100-monday-153702998.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GM",
+          "title": "TSLA vs. GM: Which Auto Stock Offers Better Value Going Into 2027?",
+          "publisher": "Zacks",
+          "published_at": "Dec 17, 10:11 AM",
+          "published_timestamp": 1797520260,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/tsla-vs-gm-auto-stock-151100082.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GM",
+          "title": "Ford, GM and Tesla Stock Could Get a 16-Year Shield From Chinese Cars",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 10:08 AM",
+          "published_timestamp": 1797520096,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ford-gm-tesla-stock-could-150816498.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GM",
+          "title": "HSBC Just Upgraded General Motors With a $105 Target. Here\u2019s What Changed",
+          "publisher": "TIKR",
+          "published_at": "Dec 17, 9:36 AM",
+          "published_timestamp": 1797518190,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/hsbc-just-upgraded-general-motors-143630681.html",
+          "score": 0.1577621670251537
+        }
+      ]
+    },
+    "C": {
+      "ticker": "C",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 1,
+      "top_headline": "JPMorgan Adjusts Price Target on Citigroup to $135.50 From $148.50",
+      "publisher": "MT Newswires",
+      "published_at": "Dec 17, 9:16 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-adjusts-price-target-citigroup-141635171.html",
+      "items": [
+        {
+          "ticker": "C",
+          "title": "JPMorgan Adjusts Price Target on Citigroup to $135.50 From $148.50",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 17, 9:16 AM",
+          "published_timestamp": 1797516995,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-adjusts-price-target-citigroup-141635171.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "ABBV": {
+      "ticker": "ABBV",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 17, 12:50 PM",
+      "link": "https://finance.yahoo.com/healthcare/articles/warren-buffetts-berkshire-once-owned-175002067.html",
+      "items": [
+        {
+          "ticker": "ABBV",
+          "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 17, 12:50 PM",
+          "published_timestamp": 1797529802,
+          "link": "https://finance.yahoo.com/healthcare/articles/warren-buffetts-berkshire-once-owned-175002067.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ABBV",
+          "title": "AbbVie vs. Amgen: Which Pharma Giant Is a Steady Revenue Wiinner?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 17, 11:40 AM",
+          "published_timestamp": 1797525602,
+          "link": "https://finance.yahoo.com/healthcare/articles/abbvie-vs-amgen-pharma-giant-164002678.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ABBV",
+          "title": "AbbVie Is Up 26% in a Year. Wells Fargo Sees Another 23%",
+          "publisher": "TIKR",
+          "published_at": "Dec 16, 8:08 AM",
+          "published_timestamp": 1797426496,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/abbvie-26-wells-fargo-sees-130816393.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TXN": {
+      "ticker": "TXN",
+      "score": 0.03570004849181549,
+      "label": "Neutral",
+      "headline_count": 5,
+      "top_headline": "Can TXN's Robotics & Energy Exposure Fuel Industrial Revenue Growth?",
+      "publisher": "Zacks",
+      "published_at": "Dec 17, 10:48 AM",
+      "link": "https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html",
+      "items": [
+        {
+          "ticker": "TXN",
+          "title": "One Analog Recovery Clue Points to $385 for Texas Instruments in 2027",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 12:47 PM",
+          "published_timestamp": 1797529650,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/one-analog-recovery-clue-points-174730641.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TXN",
+          "title": "TXN vs. CBRS: Which Semiconductor Stock Is a Better Buy Now?",
+          "publisher": "Zacks",
+          "published_at": "Dec 17, 11:00 AM",
+          "published_timestamp": 1797523200,
+          "link": "https://finance.yahoo.com/technology/articles/txn-vs-cbrs-semiconductor-stock-160000761.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TXN",
+          "title": "Can TXN's Robotics & Energy Exposure Fuel Industrial Revenue Growth?",
+          "publisher": "Zacks",
+          "published_at": "Dec 17, 10:48 AM",
+          "published_timestamp": 1797522480,
+          "link": "https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "TXN",
+          "title": "Wall Street Sold Texas Instruments Down 12% While Missing a 249% Free Cash Flow Explosion That I Keep Buying",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 10:42 AM",
+          "published_timestamp": 1797522160,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sold-texas-instruments-154240562.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TXN",
+          "title": "Texas Instruments\u2019 10% Drop This Month Exposes and Opportunity for 40% Gains According to This Acclaimed Ratings Agency",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 8:37 AM",
+          "published_timestamp": 1797514668,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-10-drop-month-133748571.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "HD": {
+      "ticker": "HD",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 1,
+      "top_headline": "Home Depot Is Down 5% in 2026 as the Fed Hikes Again. Its Own Debt Bill Is Shrinking",
+      "publisher": "TIKR",
+      "published_at": "Dec 16, 7:28 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-down-5-2026-002825629.html",
+      "items": [
+        {
+          "ticker": "HD",
+          "title": "Home Depot Is Down 5% in 2026 as the Fed Hikes Again. Its Own Debt Bill Is Shrinking",
+          "publisher": "TIKR",
+          "published_at": "Dec 16, 7:28 PM",
+          "published_timestamp": 1797467305,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-down-5-2026-002825629.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "ADBE": {
+      "ticker": "ADBE",
+      "score": 0.030179933594191844,
+      "label": "Neutral",
+      "headline_count": 5,
+      "top_headline": "Adobe Launches AI Shopping Agent as Online Commerce Evolves",
+      "publisher": "GuruFocus.com",
+      "published_at": "Dec 16, 12:36 PM",
+      "link": "https://finance.yahoo.com/technology/ai/articles/adobe-launches-ai-shopping-agent-173631594.html",
+      "items": [
+        {
+          "ticker": "ADBE",
+          "title": "Meta shares early holiday shopping data from Adobe Analytics",
+          "publisher": "Social Media Today",
+          "published_at": "Dec 16, 9:21 PM",
+          "published_timestamp": 1797474068,
+          "link": "https://finance.yahoo.com/media-advertising/articles/meta-shares-early-holiday-shopping-022108635.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ADBE",
+          "title": "Adobe (ADBE) Unveils Personal AI Agent Tools For Brands",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 16, 7:17 PM",
+          "published_timestamp": 1797466670,
+          "link": "https://finance.yahoo.com/technology/ai/articles/adobe-adbe-unveils-personal-ai-001750185.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ADBE",
+          "title": "Adobe\u2019s (ADBE) Q4 Print Makes it Hard to Justify a Bullish Stance",
+          "publisher": "TipRanks",
+          "published_at": "Dec 16, 4:24 PM",
+          "published_timestamp": 1797456240,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-q4-print-makes-212400510.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ADBE",
+          "title": "Is Adobe Stock a Buy Under $200?",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 16, 1:06 PM",
+          "published_timestamp": 1797444411,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-stock-buy-under-200-180651541.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ADBE",
+          "title": "Adobe Launches AI Shopping Agent as Online Commerce Evolves",
+          "publisher": "GuruFocus.com",
+          "published_at": "Dec 16, 12:36 PM",
+          "published_timestamp": 1797442591,
+          "link": "https://finance.yahoo.com/technology/ai/articles/adobe-launches-ai-shopping-agent-173631594.html",
+          "score": 0.13552464707668704
+        }
+      ]
+    }
+  },
+  "entry_news_signals": {
+    "CSCO": {
+      "ticker": "CSCO",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 1,
+      "top_headline": "Self-Organizing Networks (SON) - Global Strategic Business Report 2026-2032 Featuring Nokia, Ericsson, Huawei, Cisco, Amdocs and More",
+      "publisher": "GlobeNewswire",
+      "published_at": "Dec 17, 9:21 AM",
+      "link": "https://finance.yahoo.com/technology/articles/self-organizing-networks-son-global-142100284.html",
+      "items": [
+        {
+          "ticker": "CSCO",
+          "title": "Self-Organizing Networks (SON) - Global Strategic Business Report 2026-2032 Featuring Nokia, Ericsson, Huawei, Cisco, Amdocs and More",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 17, 9:21 AM",
+          "published_timestamp": 1797517260,
+          "link": "https://finance.yahoo.com/technology/articles/self-organizing-networks-son-global-142100284.html",
+          "score": 0.0
+        }
+      ]
+    }
+  },
+  "selection_scores": {
+    "AMZN": {
+      "price_score": 0.34966370360464516,
+      "news_score": 0.0,
+      "combined_score": 0.34966370360464516
+    },
+    "NKE": {
+      "price_score": -0.4436128928902782,
+      "news_score": 0.0,
+      "combined_score": -0.4436128928902782
+    },
+    "UNH": {
+      "price_score": -0.14472467094544944,
+      "news_score": 0.05941103486455839,
+      "combined_score": -0.10126534986130833
+    },
+    "PEP": {
+      "price_score": -0.27841969958868185,
+      "news_score": 0.0,
+      "combined_score": -0.27841969958868185
+    },
+    "GE": {
+      "price_score": -0.15971582513206004,
+      "news_score": 0.0,
+      "combined_score": -0.15971582513206004
+    },
+    "DIS": {
+      "price_score": -0.5289653277536476,
+      "news_score": 0.0,
+      "combined_score": -0.5289653277536476
+    },
+    "BA": {
+      "price_score": -1.0394517740508782,
+      "news_score": 0.0,
+      "combined_score": -1.0394517740508782
+    },
+    "INTC": {
+      "price_score": 1.346270545559244,
+      "news_score": 0.0,
+      "combined_score": 1.346270545559244
+    },
+    "C": {
+      "price_score": -0.6997345049221962,
+      "news_score": 0.0,
+      "combined_score": -0.6997345049221962
+    },
+    "GS": {
+      "price_score": 0.1017075442449922,
+      "news_score": 0.0,
+      "combined_score": 0.1017075442449922
+    },
+    "ABBV": {
+      "price_score": -0.5493321050879721,
+      "news_score": 0.0,
+      "combined_score": -0.5493321050879721
+    },
+    "GM": {
+      "price_score": 0.23606356719516106,
+      "news_score": 0.04426142119283992,
+      "combined_score": 0.2684409078633598
+    },
+    "TSLA": {
+      "price_score": 0.6729111342751235,
+      "news_score": 0.04426142119283993,
+      "combined_score": 0.7052884749433223
+    },
+    "CSCO": {
+      "price_score": 2.982445494972261,
+      "news_score": 0.0,
+      "combined_score": 2.982445494972261
+    },
+    "JPM": {
+      "price_score": -0.7053887526118192,
+      "news_score": 0.04936646690865443,
+      "combined_score": -0.6692770581923588
+    },
+    "TXN": {
+      "price_score": 1.0401715627211903,
+      "news_score": 0.03570004849181549,
+      "combined_score": 1.0662862377754496
+    },
+    "HD": {
+      "price_score": -1.1383920364238111,
+      "news_score": 0.0,
+      "combined_score": -1.1383920364238111
+    },
+    "ADBE": {
+      "price_score": -1.0414959631658238,
+      "news_score": 0.030179933594191844,
+      "combined_score": -1.0194192660108568
+    }
+  },
   "data_version": 5
 }
