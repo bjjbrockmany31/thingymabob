@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-18T01:32:20.915246+00:00",
-  "status": "Today’s company picks are complete. The next automatic reroll is on the next trading day.",
+  "updated_at": "2026-12-18T18:02:50.898673+00:00",
+  "status": "Daily auto-reroll complete: new fake company picks for today.",
   "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
   "goal_points": 100.0,
   "auto_reroll": true,
-  "last_reroll_market_date": "2026-12-17",
+  "last_reroll_market_date": "2026-12-18",
   "reroll_policy": "Every U.S. trading day, at the first successful scheduled market-data check after 9:35 a.m. Eastern. Previous day is settled first.",
   "banked_points": -5.968617,
   "display_points": -5.968617,
   "completed_balance": 18.695845,
   "display_balance": 18.695845,
   "completed_rounds": 54,
-  "current_strategy": null,
+  "current_strategy": "breakout",
   "strategy_scores": {
     "trend": -0.16002,
     "dip": -1.38672,
@@ -21,7 +21,26 @@
     "breakout": 0.13273
   },
   "news_learning_score": -0.04111,
-  "live": null,
+  "live": {
+    "points": 0.0,
+    "money_change": 0.0,
+    "cash": 18.695845,
+    "market_date": "2026-12-18",
+    "quote_time": "2026-12-18T18:02:50.886895+00:00",
+    "holdings": [
+      {
+        "ticker": "ORCL",
+        "weight": 1.0,
+        "entry": 119.78,
+        "last_price": 119.78,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "Why Did Oracle Stock Jump?",
+        "publisher": "Trefis",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-oracle-stock-jump-155442302.html"
+      }
+    ]
+  },
   "daily": [
     {
       "market_date": "2026-08-05",

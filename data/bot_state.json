@@ -66,24 +66,951 @@
     "steady": -0.14517191182927397,
     "breakout": 0.13272642372614174
   },
-  "active_strategy": null,
-  "allocation": {},
-  "entry_prices": {},
-  "round_market_date": null,
-  "round_started_at": null,
+  "active_strategy": "breakout",
+  "allocation": {
+    "ORCL": 1.0
+  },
+  "entry_prices": {
+    "ORCL": 119.78
+  },
+  "round_market_date": "2026-12-18",
+  "round_started_at": "2026-12-18T18:02:50.886500+00:00",
   "rounds_completed": 54,
   "last_round_tickers": [
     "CSCO"
   ],
-  "last_reroll_market_date": "2026-12-17",
+  "last_reroll_market_date": "2026-12-18",
   "candidate_pool_size": 18,
   "refresh_seconds": 60,
   "auto_refresh": true,
   "news_enabled": true,
   "news_learning_score": -0.04110553486618973,
-  "news_last_checked_at": "2026-12-17T18:18:47.455139+00:00",
-  "news_signals": {},
-  "entry_news_signals": {},
-  "selection_scores": {},
+  "news_last_checked_at": "2026-12-18T18:02:50.886888+00:00",
+  "news_signals": {
+    "GOOGL": {
+      "ticker": "GOOGL",
+      "score": 0.0,
+      "label": "No recent news",
+      "headline_count": 0,
+      "top_headline": "No company-specific headline found from today or yesterday.",
+      "publisher": "\u2014",
+      "published_at": "\u2014",
+      "link": "",
+      "items": []
+    },
+    "BAC": {
+      "ticker": "BAC",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Bank of America Targets $800 for Western Digital\u2014One Clue Explains Why",
+      "publisher": "24/7 Wall St.",
+      "published_at": "Dec 18, 12:37 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-targets-800-western-173738405.html",
+      "items": [
+        {
+          "ticker": "BAC",
+          "title": "Bank of America Targets $800 for Western Digital\u2014One Clue Explains Why",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 18, 12:37 PM",
+          "published_timestamp": 1797615458,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-targets-800-western-173738405.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "BAC",
+          "title": "Bank of America confirms 9 dividend payouts for early 2027",
+          "publisher": "TheStreet",
+          "published_at": "Dec 18, 12:17 PM",
+          "published_timestamp": 1797614220,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-confirms-9-dividend-171700549.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "BAC",
+          "title": "Could Bank of America Actually Climb 23%? Or Is J.P. Morgan Totally Wrong?",
+          "publisher": "TIKR",
+          "published_at": "Dec 18, 11:07 AM",
+          "published_timestamp": 1797610051,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/could-bank-america-actually-climb-160731375.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "BAC",
+          "title": "GE Vernova Has Tumbled Since June: Why Bank of America Still Sees 63% Upside",
+          "publisher": "TIKR",
+          "published_at": "Dec 18, 8:08 AM",
+          "published_timestamp": 1797599320,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-tumbled-since-june-130840189.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "ORCL": {
+      "ticker": "ORCL",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 1,
+      "top_headline": "Why Did Oracle Stock Jump?",
+      "publisher": "Trefis",
+      "published_at": "Dec 18, 10:54 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-oracle-stock-jump-155442302.html",
+      "items": [
+        {
+          "ticker": "ORCL",
+          "title": "Why Did Oracle Stock Jump?",
+          "publisher": "Trefis",
+          "published_at": "Dec 18, 10:54 AM",
+          "published_timestamp": 1797609282,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-oracle-stock-jump-155442302.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TMO": {
+      "ticker": "TMO",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Life Sciences Demand Recovery and Biotech R&D Spending Optimism Lifted Thermo Fisher (TMO)",
+      "publisher": "Insider Monkey",
+      "published_at": "Dec 18, 9:10 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/life-sciences-demand-recovery-biotech-141044514.html",
+      "items": [
+        {
+          "ticker": "TMO",
+          "title": "Life Sciences Demand Recovery and Biotech R&D Spending Optimism Lifted Thermo Fisher (TMO)",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 18, 9:10 AM",
+          "published_timestamp": 1797603044,
+          "link": "https://finance.yahoo.com/healthcare/articles/life-sciences-demand-recovery-biotech-141044514.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Thermo Fisher Scientific (TMO) Doubles Oregon NanoPort Capacity For Chip And Lab Research",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 17, 9:19 PM",
+          "published_timestamp": 1797560387,
+          "link": "https://finance.yahoo.com/technology/articles/thermo-fisher-scientific-tmo-doubles-021947207.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova",
+          "publisher": "Zacks",
+          "published_at": "Dec 17, 3:37 PM",
+          "published_timestamp": 1797539820,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-thermo-fisher-203700899.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Digital PCR and Real-Time PCR Market Forecast to Grow from $10.53 Billion (2026) to $15.42 Billion by 2031, Profiling Danaher, Roche, Thermo Fisher Scientific & 26 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 17, 11:14 AM",
+          "published_timestamp": 1797524040,
+          "link": "https://finance.yahoo.com/healthcare/articles/digital-pcr-real-time-pcr-161400383.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "COST": {
+      "ticker": "COST",
+      "score": 0.18432061933566166,
+      "label": "Positive",
+      "headline_count": 7,
+      "top_headline": "Earnings Beat Tests The Costco Stock Case",
+      "publisher": "Simply Wall St.",
+      "published_at": "Dec 18, 12:09 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-tests-costco-stock-170943889.html",
+      "items": [
+        {
+          "ticker": "COST",
+          "title": "Earnings Beat Tests The Costco Stock Case",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 18, 12:09 PM",
+          "published_timestamp": 1797613783,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-tests-costco-stock-170943889.html",
+          "score": 0.7206956331664799
+        },
+        {
+          "ticker": "COST",
+          "title": "Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3.",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 18, 12:05 PM",
+          "published_timestamp": 1797613513,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/costco-just-paid-biggest-special-170513967.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "COST",
+          "title": "What Could Stall Costco Stock's Run?",
+          "publisher": "Trefis",
+          "published_at": "Dec 18, 11:47 AM",
+          "published_timestamp": 1797612472,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/could-stall-costco-stocks-run-164752131.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "COST",
+          "title": "Costco Stock Has One Thing Left To Prove",
+          "publisher": "Trefis",
+          "published_at": "Dec 18, 8:29 AM",
+          "published_timestamp": 1797600597,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-one-thing-left-132957262.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "COST",
+          "title": "Walmart, Target and Costco Bet on AI to Drive Retail Growth in 2027",
+          "publisher": "Zacks",
+          "published_at": "Dec 18, 8:04 AM",
+          "published_timestamp": 1797599040,
+          "link": "https://finance.yahoo.com/technology/ai/articles/walmart-target-costco-bet-ai-130400471.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "COST",
+          "title": "Costco adds new feature that could change how members shop",
+          "publisher": "TheStreet",
+          "published_at": "Dec 18, 7:03 AM",
+          "published_timestamp": 1797595380,
+          "link": "https://finance.yahoo.com/media-advertising/articles/costco-adds-feature-could-change-120300872.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "COST",
+          "title": "Is Costco Stock a Buy If You Missed the Special Dividend?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 18, 5:26 AM",
+          "published_timestamp": 1797589562,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-buy-missed-special-102602612.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TSLA": {
+      "ticker": "TSLA",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 6,
+      "top_headline": "DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares Head For 3-Week Losing Streak Over Tesla Rivalry Concerns",
+      "publisher": "Stocktwits",
+      "published_at": "Dec 18, 12:40 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dri-stock-jumps-exclusive-uber-174000955.html",
+      "items": [
+        {
+          "ticker": "TSLA",
+          "title": "DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares Head For 3-Week Losing Streak Over Tesla Rivalry Concerns",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 18, 12:40 PM",
+          "published_timestamp": 1797615600,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/dri-stock-jumps-exclusive-uber-174000955.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TSLA",
+          "title": "Elon Musk Says \u2018Yeah, That's Real\u2019 After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
+          "publisher": "Benzinga",
+          "published_at": "Dec 18, 11:00 AM",
+          "published_timestamp": 1797609608,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-yeah-thats-160008959.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TSLA",
+          "title": "Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",
+          "publisher": "Investor's Business Daily",
+          "published_at": "Dec 18, 10:49 AM",
+          "published_timestamp": 1797608983,
+          "link": "https://finance.yahoo.com/m/e59a8876-2c8b-3a89-9a89-6b9aafa56101/stock-market-stages-powerful.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TSLA",
+          "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 18, 10:38 AM",
+          "published_timestamp": 1797608317,
+          "link": "https://finance.yahoo.com/technology/ai/articles/another-threat-future-tesla-robotaxi-153837571.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TSLA",
+          "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+          "publisher": "Barrons.com",
+          "published_at": "Dec 18, 10:12 AM",
+          "published_timestamp": 1797606720,
+          "link": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TSLA",
+          "title": "Cathie Wood\u2019s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship\u2019s Double-Catch Attempt",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 18, 9:47 AM",
+          "published_timestamp": 1797605255,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-flagship-fund-holds-144735278.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "GS": {
+      "ticker": "GS",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Exclusive: JPMorgan Trumps Goldman Sachs for Top Deal Fee",
+      "publisher": "The Wall Street Journal",
+      "published_at": "Dec 18, 10:31 AM",
+      "link": "https://finance.yahoo.com/m/5674d90f-50a3-30eb-9582-d1f24d78cdb4/exclusive%3A-jpmorgan-trumps.html",
+      "items": [
+        {
+          "ticker": "GS",
+          "title": "Exclusive: JPMorgan Trumps Goldman Sachs for Top Deal Fee",
+          "publisher": "The Wall Street Journal",
+          "published_at": "Dec 18, 10:31 AM",
+          "published_timestamp": 1797607892,
+          "link": "https://finance.yahoo.com/m/5674d90f-50a3-30eb-9582-d1f24d78cdb4/exclusive%3A-jpmorgan-trumps.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GS",
+          "title": "Goldman Sachs Clears Major Elon Musk SpaceX Stock Move",
+          "publisher": "GuruFocus.com",
+          "published_at": "Dec 18, 8:49 AM",
+          "published_timestamp": 1797601740,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-clears-major-elon-134900325.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GS",
+          "title": "BMO Capital Adjusts Price Target on Goldman Sachs to $880 From $950",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 18, 8:14 AM",
+          "published_timestamp": 1797599699,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bmo-capital-adjusts-price-target-131459504.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "PFE": {
+      "ticker": "PFE",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 5,
+      "top_headline": "Rothschild & co Redburn Adjusts Pfizer Price Target to $23 From $27",
+      "publisher": "MT Newswires",
+      "published_at": "Dec 18, 8:14 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rothschild-co-redburn-adjusts-pfizer-131429467.html",
+      "items": [
+        {
+          "ticker": "PFE",
+          "title": "Rothschild & co Redburn Adjusts Pfizer Price Target to $23 From $27",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 18, 8:14 AM",
+          "published_timestamp": 1797599669,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/rothschild-co-redburn-adjusts-pfizer-131429467.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PFE",
+          "title": "31% Upside for Pfizer? Argus Thinks So, and Here\u2019s How",
+          "publisher": "TIKR",
+          "published_at": "Dec 18, 6:28 AM",
+          "published_timestamp": 1797593329,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/31-upside-pfizer-argus-thinks-112849376.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PFE",
+          "title": "Pfizer Guides 2027 Sales Below $61 Billion. The $7.5 Billion Patent Hit in 2028 Is the Bigger Problem",
+          "publisher": "TIKR",
+          "published_at": "Dec 17, 10:17 PM",
+          "published_timestamp": 1797563844,
+          "link": "https://finance.yahoo.com/healthcare/articles/pfizer-guides-2027-sales-below-031724168.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PFE",
+          "title": "Pfizer Stock Dropped Nearly 5% as 2027 Outlook Exposed a $5 Billion Patent Problem. Here's What ChatGPT Thinks",
+          "publisher": "Benzinga",
+          "published_at": "Dec 17, 7:00 PM",
+          "published_timestamp": 1797552005,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pfizer-stock-dropped-nearly-5-000005613.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PFE",
+          "title": "Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 17, 1:20 PM",
+          "published_timestamp": 1797531602,
+          "link": "https://finance.yahoo.com/healthcare/articles/eli-lilly-vs-pfizer-pharma-182002607.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "CAT": {
+      "ticker": "CAT",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
+      "publisher": "MT Newswires",
+      "published_at": "Dec 18, 8:00 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bernstein-adjusts-caterpillar-price-target-130013591.html",
+      "items": [
+        {
+          "ticker": "CAT",
+          "title": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 18, 8:00 AM",
+          "published_timestamp": 1797598813,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bernstein-adjusts-caterpillar-price-target-130013591.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Caterpillar vs. Eaton: Which Industrial Giant Is Enjoying the Better Revenue Trend?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 18, 7:30 AM",
+          "published_timestamp": 1797597002,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-eaton-industrial-giant-123002673.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Direct Diesel Injection System Market Forecast to Grow from $18.85 Billion (2026) to $24.82 Billion by 2030, Profiling Bosch, Caterpillar, Volvo Group & 15 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 17, 12:33 PM",
+          "published_timestamp": 1797528780,
+          "link": "https://finance.yahoo.com/energy/articles/direct-diesel-injection-system-market-173300098.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "CVX": {
+      "ticker": "CVX",
+      "score": 0.08473800452117893,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
+      "publisher": "Simply Wall St.",
+      "published_at": "Dec 17, 2:22 PM",
+      "link": "https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html",
+      "items": [
+        {
+          "ticker": "CVX",
+          "title": "Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX)",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 18, 9:06 AM",
+          "published_timestamp": 1797602762,
+          "link": "https://finance.yahoo.com/energy/articles/rising-crude-oil-prices-geopolitical-140602778.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CVX",
+          "title": "Here's Why Chevron (CVX) Gained But Lagged the Market Today",
+          "publisher": "Zacks",
+          "published_at": "Dec 17, 4:45 PM",
+          "published_timestamp": 1797543904,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-chevron-cvx-gained-214504055.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CVX",
+          "title": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 17, 2:22 PM",
+          "published_timestamp": 1797535377,
+          "link": "https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html",
+          "score": 0.24491866240370913
+        }
+      ]
+    },
+    "V": {
+      "ticker": "V",
+      "score": 0.05822446515379507,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "How Investors Are Reacting To Visa (V) AI Payments Expansion",
+      "publisher": "Simply Wall St.",
+      "published_at": "Dec 17, 10:19 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-visa-v-ai-031952731.html",
+      "items": [
+        {
+          "ticker": "V",
+          "title": "Visa (V) Reaches 1 Billion Tap To Phone Payments As AI Commerce Scales",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 17, 11:23 PM",
+          "published_timestamp": 1797567799,
+          "link": "https://finance.yahoo.com/technology/ai/articles/visa-v-reaches-1-billion-042319707.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "V",
+          "title": "How Investors Are Reacting To Visa (V) AI Payments Expansion",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 17, 10:19 PM",
+          "published_timestamp": 1797563992,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-visa-v-ai-031952731.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "V",
+          "title": "Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?",
+          "publisher": "Zacks",
+          "published_at": "Dec 17, 11:15 AM",
+          "published_timestamp": 1797524100,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "NOW": {
+      "ticker": "NOW",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 5,
+      "top_headline": "Are There Signs ServiceNow Stock Could Swing Big?",
+      "publisher": "Trefis",
+      "published_at": "Dec 18, 10:56 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/signs-servicenow-stock-could-swing-155650234.html",
+      "items": [
+        {
+          "ticker": "NOW",
+          "title": "Are There Signs ServiceNow Stock Could Swing Big?",
+          "publisher": "Trefis",
+          "published_at": "Dec 18, 10:56 AM",
+          "published_timestamp": 1797609410,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/signs-servicenow-stock-could-swing-155650234.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NOW",
+          "title": "ServiceNow Hit 52-Week Low This Week After a 15% Crash In a Month. Is the Re-Rating \u201cOverdone\u201d?",
+          "publisher": "TIKR",
+          "published_at": "Dec 18, 10:37 AM",
+          "published_timestamp": 1797608262,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-hit-52-week-low-153742860.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NOW",
+          "title": "Business Continuity Planning Software Market Forecast to Grow from $1.52 Billion (2026) to $2.45 Billion by 2030, Profiling ServiceNow, IBM, Fusion Risk Management & 15 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 18, 9:28 AM",
+          "published_timestamp": 1797604080,
+          "link": "https://finance.yahoo.com/technology/articles/business-continuity-planning-software-market-142800792.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NOW",
+          "title": "Wells Fargo Cut Its ServiceNow Target to $150. It Still Sees 90% Upside",
+          "publisher": "TIKR",
+          "published_at": "Dec 18, 8:34 AM",
+          "published_timestamp": 1797600874,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-cut-servicenow-target-133434448.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NOW",
+          "title": "Wells Fargo Adjusts Price Target on ServiceNow to $150 From $175",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 18, 8:14 AM",
+          "published_timestamp": 1797599654,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-price-target-131414584.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "CRM": {
+      "ticker": "CRM",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "If Anthropic Keeps Growing, Some Software Stocks Will Be \u201cBasically Zero,\u201d per Josh Brown. Is Salesforce One?",
+      "publisher": "TIKR",
+      "published_at": "Dec 18, 11:22 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-keeps-growing-software-stocks-162214134.html",
+      "items": [
+        {
+          "ticker": "CRM",
+          "title": "If Anthropic Keeps Growing, Some Software Stocks Will Be \u201cBasically Zero,\u201d per Josh Brown. Is Salesforce One?",
+          "publisher": "TIKR",
+          "published_at": "Dec 18, 11:22 AM",
+          "published_timestamp": 1797610934,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-keeps-growing-software-stocks-162214134.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CRM",
+          "title": "Salesforce\u2019s \u201cMost Popular Beta Ever\u201d Runs Inside Anthropic\u2019s Claude. So Where Does That Leave Salesforce?",
+          "publisher": "TIKR",
+          "published_at": "Dec 18, 11:07 AM",
+          "published_timestamp": 1797610045,
+          "link": "https://finance.yahoo.com/technology/ai/articles/salesforce-most-popular-beta-ever-160725121.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CRM",
+          "title": "Jim Cramer: Slack and Salesforce\u2019s Anthropic Stake \u201cAre Worth More Than the Common Stock.\u201d Is the Core Business Free?",
+          "publisher": "TIKR",
+          "published_at": "Dec 18, 10:20 AM",
+          "published_timestamp": 1797607244,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-slack-salesforce-anthropic-152044538.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "MRK": {
+      "ticker": "MRK",
+      "score": 0.0620518347877296,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Former FDA Commissioner Scott Gottlieb Says Merck and Moderna\u2019s Cancer Vaccine Could Be Approved in 2027",
+      "publisher": "24/7 Wall St.",
+      "published_at": "Dec 18, 11:47 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/former-fda-commissioner-scott-gottlieb-164701321.html",
+      "items": [
+        {
+          "ticker": "MRK",
+          "title": "Former FDA Commissioner Scott Gottlieb Says Merck and Moderna\u2019s Cancer Vaccine Could Be Approved in 2027",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 18, 11:47 AM",
+          "published_timestamp": 1797612421,
+          "link": "https://finance.yahoo.com/healthcare/articles/former-fda-commissioner-scott-gottlieb-164701321.html",
+          "score": 0.1366399669564962
+        },
+        {
+          "ticker": "MRK",
+          "title": "Jefferies Adjusts Price Target on Merck to $181 From $178",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 18, 10:13 AM",
+          "published_timestamp": 1797606813,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jefferies-adjusts-price-target-merck-151333594.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TXN": {
+      "ticker": "TXN",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Why Texas Instruments Stock Is Up 5.4% And What's Next",
+      "publisher": "Simply Wall St.",
+      "published_at": "Dec 17, 1:08 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-texas-instruments-stock-5-180812150.html",
+      "items": [
+        {
+          "ticker": "TXN",
+          "title": "Why Texas Instruments Stock Is Up 5.4% And What's Next",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 17, 1:08 PM",
+          "published_timestamp": 1797530892,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-texas-instruments-stock-5-180812150.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TXN",
+          "title": "One Analog Recovery Clue Points to $385 for Texas Instruments in 2027",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 17, 12:47 PM",
+          "published_timestamp": 1797529650,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/one-analog-recovery-clue-points-174730641.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TXN",
+          "title": "TXN vs. CBRS: Which Semiconductor Stock Is a Better Buy Now?",
+          "publisher": "Zacks",
+          "published_at": "Dec 17, 11:00 AM",
+          "published_timestamp": 1797523200,
+          "link": "https://finance.yahoo.com/technology/articles/txn-vs-cbrs-semiconductor-stock-160000761.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "PG": {
+      "ticker": "PG",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says",
+      "publisher": "MT Newswires",
+      "published_at": "Dec 18, 12:06 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-procter-gamble-lead-170635877.html",
+      "items": [
+        {
+          "ticker": "PG",
+          "title": "Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 18, 12:06 PM",
+          "published_timestamp": 1797613595,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-procter-gamble-lead-170635877.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PG",
+          "title": "BofA Securities Adjusts Procter & Gamble Price Target to $205 From $190, Maintains Buy Rating",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 18, 9:19 AM",
+          "published_timestamp": 1797603581,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-procter-gamble-141941059.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PG",
+          "title": "Procter & Gamble vs. Starbucks: Which Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 17, 8:10 PM",
+          "published_timestamp": 1797556201,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-vs-starbucks-stock-011001490.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TGT": {
+      "ticker": "TGT",
+      "score": 0.037744265805447236,
+      "label": "Neutral",
+      "headline_count": 5,
+      "top_headline": "Walmart, Target and Costco Bet on AI to Drive Retail Growth in 2027",
+      "publisher": "Zacks",
+      "published_at": "Dec 18, 8:04 AM",
+      "link": "https://finance.yahoo.com/technology/ai/articles/walmart-target-costco-bet-ai-130400471.html",
+      "items": [
+        {
+          "ticker": "TGT",
+          "title": "Target (TGT) Extends Same Day Delivery Through Christmas Eve With Shipt",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 18, 10:11 AM",
+          "published_timestamp": 1797606684,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-extends-same-day-151124301.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Should You Buy Cheap Target Stock At This Price?",
+          "publisher": "Trefis",
+          "published_at": "Dec 18, 9:43 AM",
+          "published_timestamp": 1797605035,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/buy-cheap-target-stock-price-144355021.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Walmart, Target and Costco Bet on AI to Drive Retail Growth in 2027",
+          "publisher": "Zacks",
+          "published_at": "Dec 18, 8:04 AM",
+          "published_timestamp": 1797599040,
+          "link": "https://finance.yahoo.com/technology/ai/articles/walmart-target-costco-bet-ai-130400471.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "TGT",
+          "title": "Target Hospitality Announces Appointment of Chief Accounting Officer",
+          "publisher": "PR Newswire",
+          "published_at": "Dec 18, 6:45 AM",
+          "published_timestamp": 1797594300,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/target-hospitality-announces-appointment-chief-114500563.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Home Depot vs. Target: Which Retail Giant Show the Superior Revenue Trend?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 17, 4:11 PM",
+          "published_timestamp": 1797541916,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-target-retail-211156494.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "NKE": {
+      "ticker": "NKE",
+      "score": 0.27640877703222794,
+      "label": "Positive",
+      "headline_count": 6,
+      "top_headline": "NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs",
+      "publisher": "Zacks",
+      "published_at": "Dec 18, 11:47 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nike-q2-earnings-beat-estimates-164700039.html",
+      "items": [
+        {
+          "ticker": "NKE",
+          "title": "Nike Reportedly Freezes Hiring, Tightens Spending Amid Sales Slump \u2013 NKE Stock Hits Over 13-Year Lows",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 18, 12:53 PM",
+          "published_timestamp": 1797616401,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-reportedly-freezes-hiring-tightens-175321777.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Nike to freeze hiring and cut travel as sales decline persists, Bloomberg reports",
+          "publisher": "Investing.com",
+          "published_at": "Dec 18, 12:46 PM",
+          "published_timestamp": 1797615979,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-freeze-hiring-cut-travel-174619043.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Nike's earnings disaster shows its turnaround is going nowhere",
+          "publisher": "Yahoo Finance",
+          "published_at": "Dec 18, 12:46 PM",
+          "published_timestamp": 1797615974,
+          "link": "https://finance.yahoo.com/markets/article/nikes-earnings-disaster-shows-its-turnaround-is-going-nowhere-103407545.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "NIKE (NKE) Q2 2027 Earnings Call Transcript",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 18, 12:44 PM",
+          "published_timestamp": 1797615897,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-q2-2027-earnings-174457826.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Market Chatter: Nike Plans to Freeze Hiring for H2 of Fiscal Year Ending in May, Cut Back on Travel",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 18, 12:13 PM",
+          "published_timestamp": 1797614009,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nike-plans-freeze-171329840.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs",
+          "publisher": "Zacks",
+          "published_at": "Dec 18, 11:47 AM",
+          "published_timestamp": 1797612420,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-q2-earnings-beat-estimates-164700039.html",
+          "score": 0.9570090018249321
+        }
+      ]
+    }
+  },
+  "entry_news_signals": {
+    "ORCL": {
+      "ticker": "ORCL",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 1,
+      "top_headline": "Why Did Oracle Stock Jump?",
+      "publisher": "Trefis",
+      "published_at": "Dec 18, 10:54 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-oracle-stock-jump-155442302.html",
+      "items": [
+        {
+          "ticker": "ORCL",
+          "title": "Why Did Oracle Stock Jump?",
+          "publisher": "Trefis",
+          "published_at": "Dec 18, 10:54 AM",
+          "published_timestamp": 1797609282,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-oracle-stock-jump-155442302.html",
+          "score": 0.0
+        }
+      ]
+    }
+  },
+  "selection_scores": {
+    "TSLA": {
+      "price_score": 1.0172489729931582,
+      "news_score": 0.0,
+      "combined_score": 1.0172489729931582
+    },
+    "GOOGL": {
+      "price_score": 0.42827282678467976,
+      "news_score": 0.0,
+      "combined_score": 0.42827282678467976
+    },
+    "TMO": {
+      "price_score": 0.5947679592302457,
+      "news_score": 0.0,
+      "combined_score": 0.5947679592302457
+    },
+    "ORCL": {
+      "price_score": 2.7178250385503953,
+      "news_score": 0.0,
+      "combined_score": 2.7178250385503953
+    },
+    "BAC": {
+      "price_score": -0.20126283050341245,
+      "news_score": 0.0,
+      "combined_score": -0.20126283050341245
+    },
+    "COST": {
+      "price_score": -0.7142288777291663,
+      "news_score": 0.18432061933566166,
+      "combined_score": -0.579397882167517
+    },
+    "CVX": {
+      "price_score": -0.5365886362696483,
+      "news_score": 0.08473800452117893,
+      "combined_score": -0.47460257332846556
+    },
+    "PFE": {
+      "price_score": -1.3124340898069518,
+      "news_score": 0.0,
+      "combined_score": -1.3124340898069518
+    },
+    "NOW": {
+      "price_score": -0.9758334159589999,
+      "news_score": 0.0,
+      "combined_score": -0.9758334159589999
+    },
+    "V": {
+      "price_score": 0.14453206547526182,
+      "news_score": 0.05822446515379507,
+      "combined_score": 0.18712340783850806
+    },
+    "GS": {
+      "price_score": 0.1935091117142292,
+      "news_score": 0.0,
+      "combined_score": 0.1935091117142292
+    },
+    "CAT": {
+      "price_score": 0.9217942948015976,
+      "news_score": 0.0,
+      "combined_score": 0.9217942948015976
+    },
+    "TGT": {
+      "price_score": -0.1578751054398769,
+      "news_score": 0.037744265805447236,
+      "combined_score": -0.13026508029112052
+    },
+    "CRM": {
+      "price_score": -1.8989415211083982,
+      "news_score": 0.0,
+      "combined_score": -1.8989415211083982
+    },
+    "TXN": {
+      "price_score": 1.1289290103956853,
+      "news_score": 0.0,
+      "combined_score": 1.1289290103956853
+    },
+    "MRK": {
+      "price_score": -0.27336016904856303,
+      "news_score": 0.0620518347877296,
+      "combined_score": -0.22796909619403596
+    },
+    "NKE": {
+      "price_score": -1.0609691498507088,
+      "news_score": 0.27640877703222794,
+      "combined_score": -0.8587754358562665
+    },
+    "PG": {
+      "price_score": -0.01538548422952743,
+      "news_score": 0.0,
+      "combined_score": -0.01538548422952743
+    }
+  },
   "data_version": 5
 }
