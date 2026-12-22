@@ -66,24 +66,1245 @@
     "steady": -0.14517191182927397,
     "breakout": 0.21102301091845183
   },
-  "active_strategy": null,
-  "allocation": {},
-  "entry_prices": {},
-  "round_market_date": null,
-  "round_started_at": null,
+  "active_strategy": "breakout",
+  "allocation": {
+    "GM": 0.34612280153144603,
+    "IBM": 0.3214592900524821,
+    "CAT": 0.17038243457893368,
+    "TMO": 0.16203547383713818
+  },
+  "entry_prices": {
+    "TMO": 717.31,
+    "GM": 89.1,
+    "CAT": 573.68,
+    "IBM": 280.51
+  },
+  "round_market_date": "2026-12-22",
+  "round_started_at": "2026-12-22T19:52:24.081646+00:00",
   "rounds_completed": 55,
   "last_round_tickers": [
     "ORCL"
   ],
-  "last_reroll_market_date": "2026-12-18",
+  "last_reroll_market_date": "2026-12-22",
   "candidate_pool_size": 18,
   "refresh_seconds": 60,
   "auto_refresh": true,
   "news_enabled": true,
   "news_learning_score": -0.04110553486618973,
-  "news_last_checked_at": "2026-12-18T18:02:50.886888+00:00",
-  "news_signals": {},
-  "entry_news_signals": {},
-  "selection_scores": {},
+  "news_last_checked_at": "2026-12-22T19:52:24.082302+00:00",
+  "news_signals": {
+    "NOW": {
+      "ticker": "NOW",
+      "score": 0.031335959989209995,
+      "label": "Neutral",
+      "headline_count": 6,
+      "top_headline": "ServiceNow (NOW): Core Growth Intact Beyond Margin Scrutiny and Temporary Retracement",
+      "publisher": "Insider Monkey",
+      "published_at": "Dec 22, 9:35 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-core-growth-intact-143539794.html",
+      "items": [
+        {
+          "ticker": "NOW",
+          "title": "ServiceNow (NOW) Draws Securities Class Action Over AI Subscription Disclosures",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 22, 11:10 AM",
+          "published_timestamp": 1797955829,
+          "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-draws-securities-class-161029359.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NOW",
+          "title": "ServiceNow (NOW): Core Growth Intact Beyond Margin Scrutiny and Temporary Retracement",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 22, 9:35 AM",
+          "published_timestamp": 1797950139,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-core-growth-intact-143539794.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "NOW",
+          "title": "Down 49%, ServiceNow Stock Is on Pace for Its Worst Year Ever. Time to Buy the Dip?",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 22, 9:22 AM",
+          "published_timestamp": 1797949349,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/down-49-servicenow-stock-pace-142229719.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NOW",
+          "title": "Anthropic Is Working \u201cto Replace as Many Third-Party Dependencies\u201d as It Can, Says Its CEO. That\u2019s Bad News for Salesforce and ServiceNow",
+          "publisher": "TIKR",
+          "published_at": "Dec 22, 8:53 AM",
+          "published_timestamp": 1797947590,
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-working-replace-many-third-135310105.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NOW",
+          "title": "Can ServiceNow (NOW) Stock Rally 40% From Here?",
+          "publisher": "Trefis",
+          "published_at": "Dec 22, 6:40 AM",
+          "published_timestamp": 1797939631,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-stock-rally-40-114031081.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NOW",
+          "title": "AI in Workplace Automation Market Forecast to Grow from $332.50 Billion (2026) to $932.86 Billion by 2030, Profiling Microsoft, ServiceNow, UiPath & 27 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 9:50 AM",
+          "published_timestamp": 1797864600,
+          "link": "https://finance.yahoo.com/technology/ai/articles/ai-workplace-automation-market-forecast-145000744.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "CRM": {
+      "ticker": "CRM",
+      "score": 0.04426142119283993,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Salesforce (CRM): Strongest Net New Order Value Growth in 4 Years Validates AI Agent Strategy",
+      "publisher": "Insider Monkey",
+      "published_at": "Dec 22, 9:38 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-strongest-net-order-143818676.html",
+      "items": [
+        {
+          "ticker": "CRM",
+          "title": "Salesforce Is Down by 36% in 5 Years. This Is Getting Ridiculous.",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 22, 11:47 AM",
+          "published_timestamp": 1797958022,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-down-36-5-years-164702895.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CRM",
+          "title": "Salesforce CEO dismissed the 'SaaSpocalypse.' Now it's back",
+          "publisher": "TheStreet",
+          "published_at": "Dec 22, 11:07 AM",
+          "published_timestamp": 1797955620,
+          "link": "https://finance.yahoo.com/technology/articles/salesforce-ceo-dismissed-saaspocalypse-now-160700871.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CRM",
+          "title": "Salesforce (CRM): Strongest Net New Order Value Growth in 4 Years Validates AI Agent Strategy",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 22, 9:38 AM",
+          "published_timestamp": 1797950298,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-strongest-net-order-143818676.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "CRM",
+          "title": "Anthropic Is Working \u201cto Replace as Many Third-Party Dependencies\u201d as It Can, Says Its CEO. That\u2019s Bad News for Salesforce and ServiceNow",
+          "publisher": "TIKR",
+          "published_at": "Dec 22, 8:53 AM",
+          "published_timestamp": 1797947590,
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-working-replace-many-third-135310105.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "GM": {
+      "ticker": "GM",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Is GM Stock Riskier Than Its Price Suggests?",
+      "publisher": "Trefis",
+      "published_at": "Dec 22, 12:40 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-riskier-price-suggests-174006122.html",
+      "items": [
+        {
+          "ticker": "GM",
+          "title": "Is GM Stock Riskier Than Its Price Suggests?",
+          "publisher": "Trefis",
+          "published_at": "Dec 22, 12:40 PM",
+          "published_timestamp": 1797961206,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-riskier-price-suggests-174006122.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GM",
+          "title": "Why Did General Motors Stock Move?",
+          "publisher": "Trefis",
+          "published_at": "Dec 22, 11:50 AM",
+          "published_timestamp": 1797958231,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-general-motors-stock-165031414.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GM",
+          "title": "General Motors Teams Up With Google Cloud to Build Gemini-Powered In-Car Assistant",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 22, 11:38 AM",
+          "published_timestamp": 1797957516,
+          "link": "https://finance.yahoo.com/technology/ai/articles/general-motors-teams-google-cloud-163836411.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GM",
+          "title": "MP Materials' Magnet Push: Can GM Qualification Drive Profits?",
+          "publisher": "Zacks",
+          "published_at": "Dec 22, 11:00 AM",
+          "published_timestamp": 1797955200,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-magnet-push-gm-160000931.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "MA": {
+      "ticker": "MA",
+      "score": 0.03570004849181549,
+      "label": "Neutral",
+      "headline_count": 5,
+      "top_headline": "Holiday Retail Spending Growth Hits 4-Year High, Mastercard Says",
+      "publisher": "MT Newswires",
+      "published_at": "Dec 22, 11:44 AM",
+      "link": "https://finance.yahoo.com/economy/articles/holiday-retail-spending-growth-hits-164456732.html",
+      "items": [
+        {
+          "ticker": "MA",
+          "title": "Mastercard, Adobe Bullish on Holiday Sales Trends",
+          "publisher": "WWD",
+          "published_at": "Dec 22, 12:44 PM",
+          "published_timestamp": 1797961472,
+          "link": "https://finance.yahoo.com/economy/articles/mastercard-adobe-bullish-holiday-sales-174432719.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MA",
+          "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 22, 12:36 PM",
+          "published_timestamp": 1797960976,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amzn-cost-wmt-tgt-focus-173616412.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MA",
+          "title": "Holiday Retail Spending Growth Hits 4-Year High, Mastercard Says",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 22, 11:44 AM",
+          "published_timestamp": 1797957896,
+          "link": "https://finance.yahoo.com/economy/articles/holiday-retail-spending-growth-hits-164456732.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "MA",
+          "title": "What Could Mastercard Stock Be Worth In Three Years?",
+          "publisher": "Trefis",
+          "published_at": "Dec 22, 11:15 AM",
+          "published_timestamp": 1797956119,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/could-mastercard-stock-worth-three-161519404.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MA",
+          "title": "Mastercard SpendingPulse: U.S. Holiday Retail Sales Rise 5.7%, Fueled by Strong Tech Spending",
+          "publisher": "Business Wire",
+          "published_at": "Dec 22, 8:11 AM",
+          "published_timestamp": 1797945060,
+          "link": "https://finance.yahoo.com/economy/articles/mastercard-spendingpulse-u-holiday-retail-131100405.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TGT": {
+      "ticker": "TGT",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?",
+      "publisher": "24/7 Wall St.",
+      "published_at": "Dec 22, 1:32 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/target-stock-just-fell-4-183217267.html",
+      "items": [
+        {
+          "ticker": "TGT",
+          "title": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 22, 1:32 PM",
+          "published_timestamp": 1797964337,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/target-stock-just-fell-4-183217267.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Target (TGT) Dropped, So What Is Drawing Fresh Attention?",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 22, 1:11 PM",
+          "published_timestamp": 1797963101,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-dropped-drawing-fresh-181141422.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 22, 12:36 PM",
+          "published_timestamp": 1797960976,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amzn-cost-wmt-tgt-focus-173616412.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "NKE": {
+      "ticker": "NKE",
+      "score": 0.04793301716911993,
+      "label": "Neutral",
+      "headline_count": 8,
+      "top_headline": "Nike Ended Kevin Durant\u2019s Lifetime Deal Over His Stake in a Youth Basketball League. LeBron James Is Expected to Exit the Same League to Stay With Nike. The Stock Is Down 82% From Its 2021 Record",
+      "publisher": "24/7 Wall St.",
+      "published_at": "Dec 22, 12:53 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nike-ended-kevin-durant-lifetime-175344687.html",
+      "items": [
+        {
+          "ticker": "NKE",
+          "title": "Nike just discarded a superstar it signed for life",
+          "publisher": "TheStreet",
+          "published_at": "Dec 22, 2:33 PM",
+          "published_timestamp": 1797967980,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-just-discarded-superstar-signed-193300723.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Nike Ended Kevin Durant\u2019s Lifetime Deal Over His Stake in a Youth Basketball League. LeBron James Is Expected to Exit the Same League to Stay With Nike. The Stock Is Down 82% From Its 2021 Record",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 22, 12:53 PM",
+          "published_timestamp": 1797962024,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-ended-kevin-durant-lifetime-175344687.html",
+          "score": 0.20173975176639067
+        },
+        {
+          "ticker": "NKE",
+          "title": "Nike Ends Kevin Durant Deal After Nearly 20 Years",
+          "publisher": "GuruFocus.com",
+          "published_at": "Dec 22, 12:47 PM",
+          "published_timestamp": 1797961671,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-ends-kevin-durant-deal-174751181.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Nike ends partnership with Kevin Durant, 3 years after signing lifetime deal",
+          "publisher": "Retail Dive",
+          "published_at": "Dec 22, 11:55 AM",
+          "published_timestamp": 1797958500,
+          "link": "https://finance.yahoo.com/media-advertising/articles/nike-ends-partnership-kevin-durant-165500189.html",
+          "score": 0.13552464707668704
+        },
+        {
+          "ticker": "NKE",
+          "title": "Nike Stock Yields 4.9%. Is This a Generational Buying Opportunity for Dividend Investors Before 2027 Hits?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 22, 11:50 AM",
+          "published_timestamp": 1797958202,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-stock-yields-4-9-165002060.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Down 50% This Year, Is Nike the Best Value Stock to Buy Now?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 22, 10:43 AM",
+          "published_timestamp": 1797954182,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/down-50-nike-best-value-154302653.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Nike Abruptly Ends 19-Year Deal With NBA Superstar",
+          "publisher": "GuruFocus.com",
+          "published_at": "Dec 22, 10:41 AM",
+          "published_timestamp": 1797954103,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-abruptly-ends-19-deal-154143639.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NKE",
+          "title": "Nike ends lifetime deal with Kevin Durant over rival basketball league investment",
+          "publisher": "Proactive",
+          "published_at": "Dec 22, 10:14 AM",
+          "published_timestamp": 1797952440,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-ends-lifetime-deal-kevin-151400805.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "PG": {
+      "ticker": "PG",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 1,
+      "top_headline": "What Procter & Gamble Stock's AI Marketing Push Means For Shareholders",
+      "publisher": "Simply Wall St.",
+      "published_at": "Dec 22, 9:11 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-stocks-ai-marketing-141116513.html",
+      "items": [
+        {
+          "ticker": "PG",
+          "title": "What Procter & Gamble Stock's AI Marketing Push Means For Shareholders",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 22, 9:11 AM",
+          "published_timestamp": 1797948676,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-stocks-ai-marketing-141116513.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "MRK": {
+      "ticker": "MRK",
+      "score": 0.0,
+      "label": "No recent news",
+      "headline_count": 0,
+      "top_headline": "No company-specific headline found from today or yesterday.",
+      "publisher": "\u2014",
+      "published_at": "\u2014",
+      "link": "",
+      "items": []
+    },
+    "ABBV": {
+      "ticker": "ABBV",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 6,
+      "top_headline": "VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA",
+      "publisher": "Stocktwits",
+      "published_at": "Dec 22, 10:10 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/vktx-abbv-stocks-focus-analysts-151048892.html",
+      "items": [
+        {
+          "ticker": "ABBV",
+          "title": "VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 22, 10:10 AM",
+          "published_timestamp": 1797952248,
+          "link": "https://finance.yahoo.com/healthcare/articles/vktx-abbv-stocks-focus-analysts-151048892.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ABBV",
+          "title": "AbbVie to Strengthen Obesity Pipeline With Raynovent Deal",
+          "publisher": "Zacks",
+          "published_at": "Dec 22, 9:54 AM",
+          "published_timestamp": 1797951240,
+          "link": "https://finance.yahoo.com/healthcare/articles/abbvie-strengthen-obesity-pipeline-raynovent-145400813.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ABBV",
+          "title": "Viking Therapeutics Crashes on AbbVie\u2019s Raynovent Deal -- Time to Buy",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 22, 9:53 AM",
+          "published_timestamp": 1797951183,
+          "link": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-crashes-abbvie-raynovent-145303190.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ABBV",
+          "title": "AbbVie Refiles Biologics License Application for TrenibotulinumtoxinE to US FDA",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 22, 8:47 AM",
+          "published_timestamp": 1797947265,
+          "link": "https://finance.yahoo.com/healthcare/articles/abbvie-refiles-biologics-license-application-134745931.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ABBV",
+          "title": "Wall Street Analysts Think AbbVie (ABBV) Is a Good Investment: Is It?",
+          "publisher": "Zacks",
+          "published_at": "Dec 22, 8:30 AM",
+          "published_timestamp": 1797946203,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-abbvie-133003552.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ABBV",
+          "title": "AbbVie Announces Resubmission of TrenibotulinumtoxinE (trenibotE) Biologics License Application to U.S. Food and Drug Administration",
+          "publisher": "PR Newswire",
+          "published_at": "Dec 22, 8:00 AM",
+          "published_timestamp": 1797944400,
+          "link": "https://finance.yahoo.com/healthcare/articles/abbvie-announces-resubmission-trenibotulinumtoxine-trenibote-130000683.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TSLA": {
+      "ticker": "TSLA",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Morgan Stanley\u2019s 2027 Outlook: What\u2019s Next for SpaceX and Tesla?",
+      "publisher": "TipRanks",
+      "published_at": "Dec 22, 2:32 PM",
+      "link": "https://finance.yahoo.com/technology/articles/morgan-stanley-2027-outlook-next-193244986.html",
+      "items": [
+        {
+          "ticker": "TSLA",
+          "title": "Morgan Stanley\u2019s 2027 Outlook: What\u2019s Next for SpaceX and Tesla?",
+          "publisher": "TipRanks",
+          "published_at": "Dec 22, 2:32 PM",
+          "published_timestamp": 1797967964,
+          "link": "https://finance.yahoo.com/technology/articles/morgan-stanley-2027-outlook-next-193244986.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TSLA",
+          "title": "Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks",
+          "publisher": "GuruFocus.com",
+          "published_at": "Dec 22, 12:10 PM",
+          "published_timestamp": 1797959450,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-2027-twist-171050744.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "WMT": {
+      "ticker": "WMT",
+      "score": 0.029913883125454968,
+      "label": "Neutral",
+      "headline_count": 6,
+      "top_headline": "AXIL Brands Expands Walmart Distribution of MX LT Passive, MX LT Pro, and GS All-in-One Ear Buds to Approximately 424 Additional Stores",
+      "publisher": "GlobeNewswire",
+      "published_at": "Dec 22, 8:00 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/axil-brands-expands-walmart-distribution-130000667.html",
+      "items": [
+        {
+          "ticker": "WMT",
+          "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 22, 12:36 PM",
+          "published_timestamp": 1797960976,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amzn-cost-wmt-tgt-focus-173616412.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "WMT",
+          "title": "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here\u2019s How Much",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 22, 10:17 AM",
+          "published_timestamp": 1797952669,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/retirees-put-1-000-walmart-151749687.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "WMT",
+          "title": "Walmart makes big change to take business from Amazon",
+          "publisher": "TheStreet",
+          "published_at": "Dec 22, 9:03 AM",
+          "published_timestamp": 1797948180,
+          "link": "https://finance.yahoo.com/small-business/articles/walmart-makes-big-change-business-140300527.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "WMT",
+          "title": "Here is What to Know Beyond Why Walmart Inc. (WMT) is a Trending Stock",
+          "publisher": "Zacks",
+          "published_at": "Dec 22, 8:00 AM",
+          "published_timestamp": 1797944406,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-walmart-inc-130006315.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "WMT",
+          "title": "AXIL Brands Expands Walmart Distribution of MX LT Passive, MX LT Pro, and GS All-in-One Ear Buds to Approximately 424 Additional Stores",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 22, 8:00 AM",
+          "published_timestamp": 1797944400,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/axil-brands-expands-walmart-distribution-130000667.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "WMT",
+          "title": "Best Buy vs. Walmart: Which Retail Stock Has Greater Upside Potential?",
+          "publisher": "Zacks",
+          "published_at": "Dec 22, 7:53 AM",
+          "published_timestamp": 1797943980,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/best-buy-vs-walmart-retail-125300244.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "CAT": {
+      "ticker": "CAT",
+      "score": 0.018902961691669218,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Malaysia Construction Equipment Market Report 2026-2031: Infrastructure, Data Centre and Manufacturing Investment Drive Demand, Profiling Caterpillar, Komatsu, Volvo CE & Other Key Players",
+      "publisher": "GlobeNewswire",
+      "published_at": "Dec 21, 3:14 PM",
+      "link": "https://finance.yahoo.com/real-estate/articles/malaysia-construction-equipment-market-report-201400338.html",
+      "items": [
+        {
+          "ticker": "CAT",
+          "title": "Caterpillar (CAT) Has The Market Asking A Bigger Question",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 22, 1:11 PM",
+          "published_timestamp": 1797963112,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-market-asking-bigger-181152462.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Can Caterpillar Stock Jump 50% From Here?",
+          "publisher": "Trefis",
+          "published_at": "Dec 22, 12:20 PM",
+          "published_timestamp": 1797960008,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stock-jump-50-172008063.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Collapse at Anthropic\u2019s $45B Site Adds to Caterpillar\u2019s 2 GW Generator Problem",
+          "publisher": "TIKR",
+          "published_at": "Dec 22, 8:24 AM",
+          "published_timestamp": 1797945855,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/collapse-anthropic-45b-adds-caterpillar-132415597.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Malaysia Construction Equipment Market Report 2026-2031: Infrastructure, Data Centre and Manufacturing Investment Drive Demand, Profiling Caterpillar, Komatsu, Volvo CE & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 3:14 PM",
+          "published_timestamp": 1797884040,
+          "link": "https://finance.yahoo.com/real-estate/articles/malaysia-construction-equipment-market-report-201400338.html",
+          "score": 0.0906594777770402
+        }
+      ]
+    },
+    "LLY": {
+      "ticker": "LLY",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Truist Sees 30% Upside in Eli Lilly, and the Reason Has Nothing to Do With Next Year",
+      "publisher": "TIKR",
+      "published_at": "Dec 22, 2:04 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/truist-sees-30-upside-eli-070437833.html",
+      "items": [
+        {
+          "ticker": "LLY",
+          "title": "Truist Sees 30% Upside in Eli Lilly, and the Reason Has Nothing to Do With Next Year",
+          "publisher": "TIKR",
+          "published_at": "Dec 22, 2:04 AM",
+          "published_timestamp": 1797923077,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/truist-sees-30-upside-eli-070437833.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "LLY",
+          "title": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 21, 4:53 PM",
+          "published_timestamp": 1797890007,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-stock-11-times-215327884.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TMO": {
+      "ticker": "TMO",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 8,
+      "top_headline": "PEGylated Proteins Market Forecast to Grow from $2.22 Billion (2026) to $4.58 Billion by 2033, Profiling Merck KGaA, Thermo Fisher Scientific, NOF & 7 Other Key Players",
+      "publisher": "GlobeNewswire",
+      "published_at": "Dec 22, 10:44 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/pegylated-proteins-market-forecast-grow-154400410.html",
+      "items": [
+        {
+          "ticker": "TMO",
+          "title": "PEGylated Proteins Market Forecast to Grow from $2.22 Billion (2026) to $4.58 Billion by 2033, Profiling Merck KGaA, Thermo Fisher Scientific, NOF & 7 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 22, 10:44 AM",
+          "published_timestamp": 1797954240,
+          "link": "https://finance.yahoo.com/healthcare/articles/pegylated-proteins-market-forecast-grow-154400410.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Sequencing Reagents Market Forecast to Grow from $6.3 Billion (2025) to $14.1 Billion by 2032, Profiling Illumina, Thermo Fisher Scientific, Roche & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 22, 9:38 AM",
+          "published_timestamp": 1797950280,
+          "link": "https://finance.yahoo.com/healthcare/articles/sequencing-reagents-market-forecast-grow-143800135.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Primary Hepatocytes Market Report 2026-2033: 3D Liver Models, Organ-on-Chip Platforms and Toxicology Testing Drive Demand, Profiling Thermo Fisher Scientific, Corning, Lonza & 7 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 3:32 PM",
+          "published_timestamp": 1797885120,
+          "link": "https://finance.yahoo.com/healthcare/articles/primary-hepatocytes-market-report-2026-203200762.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Softgel Capsules Market Forecast to Grow from $3.80 Billion (2026) to $6.12 Billion by 2032, Profiling Catalent, Thermo Fisher Scientific, Sirio Pharma & 29 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 3:22 PM",
+          "published_timestamp": 1797884520,
+          "link": "https://finance.yahoo.com/healthcare/articles/softgel-capsules-market-forecast-grow-202200000.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Reduced Serum Cell Culture Media Market Forecast to Grow from $378.07 Million (2026) to $585.90 Million by 2032, Profiling Thermo Fisher Scientific, Lonza, Sartorius & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 3:16 PM",
+          "published_timestamp": 1797884160,
+          "link": "https://finance.yahoo.com/healthcare/articles/reduced-serum-cell-culture-media-201600339.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Biological Reagents Market Forecast to Grow from $26.60 Billion (2026) to $41.23 Billion by 2032, Profiling Thermo Fisher Scientific, Merck KGaA, Danaher & 21 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 3:15 PM",
+          "published_timestamp": 1797884100,
+          "link": "https://finance.yahoo.com/healthcare/articles/biological-reagents-market-forecast-grow-201500975.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Transfection Reagents and Equipment Market Forecast to Grow from $1.2 Billion (2025) to $1.7 Billion by 2032, Profiling Thermo Fisher Scientific, Lonza, Bio-Rad Laboratories & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 10:17 AM",
+          "published_timestamp": 1797866220,
+          "link": "https://finance.yahoo.com/healthcare/articles/transfection-reagents-equipment-market-forecast-151700852.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Truist Initiates Thermo Fisher Scientific at Buy With $825 Price Target",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 21, 6:18 AM",
+          "published_timestamp": 1797851886,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/truist-initiates-thermo-fisher-scientific-111806685.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "DIS": {
+      "ticker": "DIS",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 6,
+      "top_headline": "Walt Disney (DIS): Irreplaceable IP Library Drives Multi-Channel Monetization Flywheel",
+      "publisher": "Insider Monkey",
+      "published_at": "Dec 22, 11:51 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-irreplaceable-ip-165139833.html",
+      "items": [
+        {
+          "ticker": "DIS",
+          "title": "Walt Disney (DIS): Irreplaceable IP Library Drives Multi-Channel Monetization Flywheel",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 22, 11:51 AM",
+          "published_timestamp": 1797958299,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-irreplaceable-ip-165139833.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "DIS",
+          "title": "Walt Disney (DIS) Crossed Above the 20-Day Moving Average: What That Means for Investors",
+          "publisher": "Zacks",
+          "published_at": "Dec 22, 8:35 AM",
+          "published_timestamp": 1797946502,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-crossed-above-133502256.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "DIS",
+          "title": "Get Paid to Wait: Buy Disney at a Discount or Earn Options Income",
+          "publisher": "Barchart",
+          "published_at": "Dec 22, 7:00 AM",
+          "published_timestamp": 1797940803,
+          "link": "https://finance.yahoo.com/markets/options/articles/paid-wait-buy-disney-discount-120003315.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "DIS",
+          "title": "DIS, NFLX, TKO, CMCSA, SKYD Stocks In Focus \u2014 Morgan Stanley Lists IP Power, Live Events, Streaming Consolidation As Themes To Watch In 2027",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 22, 1:38 AM",
+          "published_timestamp": 1797921526,
+          "link": "https://finance.yahoo.com/media-advertising/articles/dis-nflx-tko-cmcsa-skyd-063846569.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "DIS",
+          "title": "Walt Disney (DIS) Uses UK Loophole To Keep Avengers Budget Private After 15 Years",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 22, 1:09 AM",
+          "published_timestamp": 1797919776,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-uses-uk-060936751.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "DIS",
+          "title": "Buy Disney (DIS) Stock for Higher Highs?",
+          "publisher": "Zacks",
+          "published_at": "Dec 21, 5:08 PM",
+          "published_timestamp": 1797890880,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/buy-disney-dis-stock-higher-220800651.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "IBM": {
+      "ticker": "IBM",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "What Must Be True To Buy IBM Stock Now?",
+      "publisher": "Trefis",
+      "published_at": "Dec 22, 12:30 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/must-true-buy-ibm-stock-173004298.html",
+      "items": [
+        {
+          "ticker": "IBM",
+          "title": "What Must Be True To Buy IBM Stock Now?",
+          "publisher": "Trefis",
+          "published_at": "Dec 22, 12:30 PM",
+          "published_timestamp": 1797960604,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/must-true-buy-ibm-stock-173004298.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "IBM",
+          "title": "Managed AI-SOC Operations Services Market Forecast to Grow from $8.52 Billion (2026) to $26.38 Billion by 2032, Profiling IBM, Microsoft, CrowdStrike & 16 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 22, 12:16 PM",
+          "published_timestamp": 1797959760,
+          "link": "https://finance.yahoo.com/technology/ai/articles/managed-ai-soc-operations-services-171600633.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "IBM",
+          "title": "Is International Business Machines (IBM) Fully Valued After Its New Shelf Registration?",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 22, 12:09 PM",
+          "published_timestamp": 1797959358,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-ibm-fully-170918753.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "IBM",
+          "title": "System Integration Market Forecast to Grow from $521.1 Billion (2026) to $1.09 Trillion by 2033, Profiling Accenture, IBM, Capgemini & 12 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 22, 10:42 AM",
+          "published_timestamp": 1797954120,
+          "link": "https://finance.yahoo.com/technology/articles/system-integration-market-forecast-grow-154200065.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "CVX": {
+      "ticker": "CVX",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects $600 Million a Year From",
+      "publisher": "24/7 Wall St.",
+      "published_at": "Dec 22, 9:17 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/build-1-000-month-dividend-141700059.html",
+      "items": [
+        {
+          "ticker": "CVX",
+          "title": "How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects $600 Million a Year From",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 22, 9:17 AM",
+          "published_timestamp": 1797949020,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/build-1-000-month-dividend-141700059.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CVX",
+          "title": "Exxon vs. Chevron: Which Oil Stock Offers Better Value in 2027?",
+          "publisher": "Zacks",
+          "published_at": "Dec 22, 8:10 AM",
+          "published_timestamp": 1797945000,
+          "link": "https://finance.yahoo.com/energy/articles/exxon-vs-chevron-oil-stock-131000894.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "HD": {
+      "ticker": "HD",
+      "score": 0.04426142119283993,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Home Depot vs. Floor & Decor: Which Stock Has More Growth Potential?",
+      "publisher": "Zacks",
+      "published_at": "Dec 22, 9:39 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-floor-decor-143900687.html",
+      "items": [
+        {
+          "ticker": "HD",
+          "title": "Here\u2019s What $100,000 in Home Depot Pays Retirees Every Year, Even as the Stock Goes Nowhere",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 22, 9:47 AM",
+          "published_timestamp": 1797950850,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/100-000-home-depot-pays-144730945.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "HD",
+          "title": "Home Depot vs. Floor & Decor: Which Stock Has More Growth Potential?",
+          "publisher": "Zacks",
+          "published_at": "Dec 22, 9:39 AM",
+          "published_timestamp": 1797950340,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-floor-decor-143900687.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "HD",
+          "title": "Retirees Can Lock In 2.8% Above Inflation With TIPS. Here\u2019s How That Compares With Dividend Growers Like Home Depot",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 22, 8:47 AM",
+          "published_timestamp": 1797947223,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/retirees-lock-2-8-above-134703213.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "HD",
+          "title": "Loyalty And AI Focus Might Change The Case For Investing In Home Depot Stock",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 22, 5:07 AM",
+          "published_timestamp": 1797934071,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/loyalty-ai-focus-might-change-100751458.html",
+          "score": 0.0
+        }
+      ]
+    }
+  },
+  "entry_news_signals": {
+    "GM": {
+      "ticker": "GM",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Is GM Stock Riskier Than Its Price Suggests?",
+      "publisher": "Trefis",
+      "published_at": "Dec 22, 12:40 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-riskier-price-suggests-174006122.html",
+      "items": [
+        {
+          "ticker": "GM",
+          "title": "Is GM Stock Riskier Than Its Price Suggests?",
+          "publisher": "Trefis",
+          "published_at": "Dec 22, 12:40 PM",
+          "published_timestamp": 1797961206,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-riskier-price-suggests-174006122.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GM",
+          "title": "Why Did General Motors Stock Move?",
+          "publisher": "Trefis",
+          "published_at": "Dec 22, 11:50 AM",
+          "published_timestamp": 1797958231,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-general-motors-stock-165031414.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GM",
+          "title": "General Motors Teams Up With Google Cloud to Build Gemini-Powered In-Car Assistant",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 22, 11:38 AM",
+          "published_timestamp": 1797957516,
+          "link": "https://finance.yahoo.com/technology/ai/articles/general-motors-teams-google-cloud-163836411.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GM",
+          "title": "MP Materials' Magnet Push: Can GM Qualification Drive Profits?",
+          "publisher": "Zacks",
+          "published_at": "Dec 22, 11:00 AM",
+          "published_timestamp": 1797955200,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-magnet-push-gm-160000931.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "IBM": {
+      "ticker": "IBM",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "What Must Be True To Buy IBM Stock Now?",
+      "publisher": "Trefis",
+      "published_at": "Dec 22, 12:30 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/must-true-buy-ibm-stock-173004298.html",
+      "items": [
+        {
+          "ticker": "IBM",
+          "title": "What Must Be True To Buy IBM Stock Now?",
+          "publisher": "Trefis",
+          "published_at": "Dec 22, 12:30 PM",
+          "published_timestamp": 1797960604,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/must-true-buy-ibm-stock-173004298.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "IBM",
+          "title": "Managed AI-SOC Operations Services Market Forecast to Grow from $8.52 Billion (2026) to $26.38 Billion by 2032, Profiling IBM, Microsoft, CrowdStrike & 16 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 22, 12:16 PM",
+          "published_timestamp": 1797959760,
+          "link": "https://finance.yahoo.com/technology/ai/articles/managed-ai-soc-operations-services-171600633.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "IBM",
+          "title": "Is International Business Machines (IBM) Fully Valued After Its New Shelf Registration?",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 22, 12:09 PM",
+          "published_timestamp": 1797959358,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-ibm-fully-170918753.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "IBM",
+          "title": "System Integration Market Forecast to Grow from $521.1 Billion (2026) to $1.09 Trillion by 2033, Profiling Accenture, IBM, Capgemini & 12 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 22, 10:42 AM",
+          "published_timestamp": 1797954120,
+          "link": "https://finance.yahoo.com/technology/articles/system-integration-market-forecast-grow-154200065.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "CAT": {
+      "ticker": "CAT",
+      "score": 0.018902961691669218,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Malaysia Construction Equipment Market Report 2026-2031: Infrastructure, Data Centre and Manufacturing Investment Drive Demand, Profiling Caterpillar, Komatsu, Volvo CE & Other Key Players",
+      "publisher": "GlobeNewswire",
+      "published_at": "Dec 21, 3:14 PM",
+      "link": "https://finance.yahoo.com/real-estate/articles/malaysia-construction-equipment-market-report-201400338.html",
+      "items": [
+        {
+          "ticker": "CAT",
+          "title": "Caterpillar (CAT) Has The Market Asking A Bigger Question",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 22, 1:11 PM",
+          "published_timestamp": 1797963112,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-market-asking-bigger-181152462.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Can Caterpillar Stock Jump 50% From Here?",
+          "publisher": "Trefis",
+          "published_at": "Dec 22, 12:20 PM",
+          "published_timestamp": 1797960008,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stock-jump-50-172008063.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Collapse at Anthropic\u2019s $45B Site Adds to Caterpillar\u2019s 2 GW Generator Problem",
+          "publisher": "TIKR",
+          "published_at": "Dec 22, 8:24 AM",
+          "published_timestamp": 1797945855,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/collapse-anthropic-45b-adds-caterpillar-132415597.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CAT",
+          "title": "Malaysia Construction Equipment Market Report 2026-2031: Infrastructure, Data Centre and Manufacturing Investment Drive Demand, Profiling Caterpillar, Komatsu, Volvo CE & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 3:14 PM",
+          "published_timestamp": 1797884040,
+          "link": "https://finance.yahoo.com/real-estate/articles/malaysia-construction-equipment-market-report-201400338.html",
+          "score": 0.0906594777770402
+        }
+      ]
+    },
+    "TMO": {
+      "ticker": "TMO",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 8,
+      "top_headline": "PEGylated Proteins Market Forecast to Grow from $2.22 Billion (2026) to $4.58 Billion by 2033, Profiling Merck KGaA, Thermo Fisher Scientific, NOF & 7 Other Key Players",
+      "publisher": "GlobeNewswire",
+      "published_at": "Dec 22, 10:44 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/pegylated-proteins-market-forecast-grow-154400410.html",
+      "items": [
+        {
+          "ticker": "TMO",
+          "title": "PEGylated Proteins Market Forecast to Grow from $2.22 Billion (2026) to $4.58 Billion by 2033, Profiling Merck KGaA, Thermo Fisher Scientific, NOF & 7 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 22, 10:44 AM",
+          "published_timestamp": 1797954240,
+          "link": "https://finance.yahoo.com/healthcare/articles/pegylated-proteins-market-forecast-grow-154400410.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Sequencing Reagents Market Forecast to Grow from $6.3 Billion (2025) to $14.1 Billion by 2032, Profiling Illumina, Thermo Fisher Scientific, Roche & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 22, 9:38 AM",
+          "published_timestamp": 1797950280,
+          "link": "https://finance.yahoo.com/healthcare/articles/sequencing-reagents-market-forecast-grow-143800135.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Primary Hepatocytes Market Report 2026-2033: 3D Liver Models, Organ-on-Chip Platforms and Toxicology Testing Drive Demand, Profiling Thermo Fisher Scientific, Corning, Lonza & 7 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 3:32 PM",
+          "published_timestamp": 1797885120,
+          "link": "https://finance.yahoo.com/healthcare/articles/primary-hepatocytes-market-report-2026-203200762.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Softgel Capsules Market Forecast to Grow from $3.80 Billion (2026) to $6.12 Billion by 2032, Profiling Catalent, Thermo Fisher Scientific, Sirio Pharma & 29 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 3:22 PM",
+          "published_timestamp": 1797884520,
+          "link": "https://finance.yahoo.com/healthcare/articles/softgel-capsules-market-forecast-grow-202200000.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Reduced Serum Cell Culture Media Market Forecast to Grow from $378.07 Million (2026) to $585.90 Million by 2032, Profiling Thermo Fisher Scientific, Lonza, Sartorius & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 3:16 PM",
+          "published_timestamp": 1797884160,
+          "link": "https://finance.yahoo.com/healthcare/articles/reduced-serum-cell-culture-media-201600339.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Biological Reagents Market Forecast to Grow from $26.60 Billion (2026) to $41.23 Billion by 2032, Profiling Thermo Fisher Scientific, Merck KGaA, Danaher & 21 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 3:15 PM",
+          "published_timestamp": 1797884100,
+          "link": "https://finance.yahoo.com/healthcare/articles/biological-reagents-market-forecast-grow-201500975.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Transfection Reagents and Equipment Market Forecast to Grow from $1.2 Billion (2025) to $1.7 Billion by 2032, Profiling Thermo Fisher Scientific, Lonza, Bio-Rad Laboratories & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 21, 10:17 AM",
+          "published_timestamp": 1797866220,
+          "link": "https://finance.yahoo.com/healthcare/articles/transfection-reagents-equipment-market-forecast-151700852.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TMO",
+          "title": "Truist Initiates Thermo Fisher Scientific at Buy With $825 Price Target",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 21, 6:18 AM",
+          "published_timestamp": 1797851886,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/truist-initiates-thermo-fisher-scientific-111806685.html",
+          "score": 0.0
+        }
+      ]
+    }
+  },
+  "selection_scores": {
+    "NOW": {
+      "price_score": -1.1230625926870763,
+      "news_score": 0.031335959989209995,
+      "combined_score": -1.1001402593233247
+    },
+    "CRM": {
+      "price_score": -2.113072422473202,
+      "news_score": 0.04426142119283993,
+      "combined_score": -2.080695081805003
+    },
+    "GM": {
+      "price_score": 1.6505084454627257,
+      "news_score": 0.0,
+      "combined_score": 1.6505084454627257
+    },
+    "TGT": {
+      "price_score": -0.6691031055567976,
+      "news_score": 0.0,
+      "combined_score": -0.6691031055567976
+    },
+    "NKE": {
+      "price_score": -1.10243680231944,
+      "news_score": 0.04793301716911993,
+      "combined_score": -1.067373679981419
+    },
+    "MA": {
+      "price_score": 0.36926710357939807,
+      "news_score": 0.03570004849181549,
+      "combined_score": 0.3953817786336574
+    },
+    "PG": {
+      "price_score": -0.07802555985800161,
+      "news_score": 0.0,
+      "combined_score": -0.07802555985800161
+    },
+    "MRK": {
+      "price_score": -0.32494667771491265,
+      "news_score": 0.0,
+      "combined_score": -0.32494667771491265
+    },
+    "TSLA": {
+      "price_score": 0.9072016988707474,
+      "news_score": 0.0,
+      "combined_score": 0.9072016988707474
+    },
+    "ABBV": {
+      "price_score": 0.000273767317940557,
+      "news_score": 0.0,
+      "combined_score": 0.000273767317940557
+    },
+    "WMT": {
+      "price_score": -0.5044783074184402,
+      "news_score": 0.029913883125454968,
+      "combined_score": -0.4825962268489574
+    },
+    "CVX": {
+      "price_score": 0.6881118272472727,
+      "news_score": 0.0,
+      "combined_score": 0.6881118272472727
+    },
+    "CAT": {
+      "price_score": 1.034244992994215,
+      "news_score": 0.018902961691669218,
+      "combined_score": 1.048072556905066
+    },
+    "LLY": {
+      "price_score": -0.8716945266654181,
+      "news_score": 0.0,
+      "combined_score": -0.8716945266654181
+    },
+    "TMO": {
+      "price_score": 1.0053768528536784,
+      "news_score": 0.0,
+      "combined_score": 1.0053768528536784
+    },
+    "DIS": {
+      "price_score": 0.38239416148198946,
+      "news_score": 0.0,
+      "combined_score": 0.38239416148198946
+    },
+    "IBM": {
+      "price_score": 1.5876741341585505,
+      "news_score": 0.0,
+      "combined_score": 1.5876741341585505
+    },
+    "HD": {
+      "price_score": -0.8382329892732292,
+      "news_score": 0.04426142119283993,
+      "combined_score": -0.8058556486050305
+    }
+  },
   "data_version": 5
 }

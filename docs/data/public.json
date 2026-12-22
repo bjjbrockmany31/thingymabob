@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22T02:53:41.261474+00:00",
-  "status": "Market closed; cloud bot will check again on its next scheduled run.",
+  "updated_at": "2026-12-22T19:52:24.101465+00:00",
+  "status": "Daily auto-reroll complete: new fake company picks for today.",
   "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
   "goal_points": 100.0,
   "auto_reroll": true,
-  "last_reroll_market_date": "2026-12-18",
+  "last_reroll_market_date": "2026-12-22",
   "reroll_policy": "Every U.S. trading day, at the first successful scheduled market-data check after 9:35 a.m. Eastern. Previous day is settled first.",
   "banked_points": -5.40091,
   "display_points": -5.40091,
   "completed_balance": 18.801982,
   "display_balance": 18.801982,
   "completed_rounds": 55,
-  "current_strategy": null,
+  "current_strategy": "breakout",
   "strategy_scores": {
     "trend": -0.16002,
     "dip": -1.38672,
@@ -21,7 +21,59 @@
     "breakout": 0.21102
   },
   "news_learning_score": -0.04111,
-  "live": null,
+  "live": {
+    "points": 0.0,
+    "money_change": 0.0,
+    "cash": 18.801982,
+    "market_date": "2026-12-22",
+    "quote_time": "2026-12-22T19:52:24.082312+00:00",
+    "holdings": [
+      {
+        "ticker": "GM",
+        "weight": 0.346123,
+        "entry": 89.1,
+        "last_price": 89.1,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "Is GM Stock Riskier Than Its Price Suggests?",
+        "publisher": "Trefis",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-riskier-price-suggests-174006122.html"
+      },
+      {
+        "ticker": "IBM",
+        "weight": 0.321459,
+        "entry": 280.51,
+        "last_price": 280.51,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "What Must Be True To Buy IBM Stock Now?",
+        "publisher": "Trefis",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/must-true-buy-ibm-stock-173004298.html"
+      },
+      {
+        "ticker": "CAT",
+        "weight": 0.170382,
+        "entry": 573.68,
+        "last_price": 573.68,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "Malaysia Construction Equipment Market Report 2026-2031: Infrastructure, Data Centre and Manufacturing Investment Drive Demand, Profiling Caterpillar, Komatsu, Volvo CE & Other Key Players",
+        "publisher": "GlobeNewswire",
+        "link": "https://finance.yahoo.com/real-estate/articles/malaysia-construction-equipment-market-report-201400338.html"
+      },
+      {
+        "ticker": "TMO",
+        "weight": 0.162035,
+        "entry": 717.31,
+        "last_price": 717.31,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "PEGylated Proteins Market Forecast to Grow from $2.22 Billion (2026) to $4.58 Billion by 2033, Profiling Merck KGaA, Thermo Fisher Scientific, NOF & 7 Other Key Players",
+        "publisher": "GlobeNewswire",
+        "link": "https://finance.yahoo.com/healthcare/articles/pegylated-proteins-market-forecast-grow-154400410.html"
+      }
+    ]
+  },
   "daily": [
     {
       "market_date": "2026-08-05",
