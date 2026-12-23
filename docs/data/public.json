@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-23T00:20:35.627118+00:00",
-  "status": "Today’s company picks are complete. The next automatic reroll is on the next trading day.",
+  "updated_at": "2026-12-23T19:31:46.317297+00:00",
+  "status": "Daily auto-reroll complete: new fake company picks for today.",
   "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
   "goal_points": 100.0,
   "auto_reroll": true,
-  "last_reroll_market_date": "2026-12-22",
+  "last_reroll_market_date": "2026-12-23",
   "reroll_policy": "Every U.S. trading day, at the first successful scheduled market-data check after 9:35 a.m. Eastern. Previous day is settled first.",
   "banked_points": -5.258843,
   "display_points": -5.258843,
   "completed_balance": 18.828694,
   "display_balance": 18.828694,
   "completed_rounds": 56,
-  "current_strategy": null,
+  "current_strategy": "breakout",
   "strategy_scores": {
     "trend": -0.16002,
     "dip": -1.38672,
@@ -21,7 +21,48 @@
     "breakout": 0.19861
   },
   "news_learning_score": -0.04111,
-  "live": null,
+  "live": {
+    "points": 0.0,
+    "money_change": 0.0,
+    "cash": 18.828694,
+    "market_date": "2026-12-23",
+    "quote_time": "2026-12-23T19:31:46.307377+00:00",
+    "holdings": [
+      {
+        "ticker": "ORCL",
+        "weight": 0.468823,
+        "entry": 118.28,
+        "last_price": 118.28,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’",
+        "publisher": "24/7 Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-could-fail-yes-says-175154082.html"
+      },
+      {
+        "ticker": "GE",
+        "weight": 0.277832,
+        "entry": 354.745,
+        "last_price": 354.745,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "General Electric (GE) Stock Could Be 15% Overvalued As Ohio Engine Expansion Looms",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-stock-could-141140379.html"
+      },
+      {
+        "ticker": "TXN",
+        "weight": 0.253345,
+        "entry": 291.19,
+        "last_price": 291.19,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "High Switching Costs and Decade-Long Product Lifespans Strengthen Texas Instruments’ (TXN) Long-Term Thesis",
+        "publisher": "Insider Monkey",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/high-switching-costs-decade-long-182528258.html"
+      }
+    ]
+  },
   "daily": [
     {
       "market_date": "2026-08-05",
