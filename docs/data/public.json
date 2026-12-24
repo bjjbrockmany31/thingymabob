@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T19:28:39.716572+00:00",
-  "status": "Daily auto-reroll complete: new fake company picks for today.",
+  "updated_at": "2026-12-24T23:43:26.359378+00:00",
+  "status": "Today’s company picks are complete. The next automatic reroll is on the next trading day.",
   "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
@@ -12,35 +12,16 @@
   "display_points": -5.119021,
   "completed_balance": 18.85502,
   "display_balance": 18.85502,
-  "completed_rounds": 57,
-  "current_strategy": "breakout",
+  "completed_rounds": 58,
+  "current_strategy": null,
   "strategy_scores": {
     "trend": -0.16002,
     "dip": -1.38672,
     "steady": -0.14517,
-    "breakout": 0.18803
+    "breakout": 0.15418
   },
   "news_learning_score": -0.04111,
-  "live": {
-    "points": 0.0,
-    "money_change": 0.0,
-    "cash": 18.85502,
-    "market_date": "2026-12-24",
-    "quote_time": "2026-12-24T19:28:39.698030+00:00",
-    "holdings": [
-      {
-        "ticker": "CSCO",
-        "weight": 1.0,
-        "entry": 133.23,
-        "last_price": 133.23,
-        "points": 0.0,
-        "money_change": 0.0,
-        "headline": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-        "publisher": "24/7 Wall St.",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-surged-73-2026-174739107.html"
-      }
-    ]
-  },
+  "live": null,
   "daily": [
     {
       "market_date": "2026-08-05",
@@ -1048,6 +1029,24 @@
       "news_summaries": [
         "ORCL Neutral: ‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’ | GE Neutral: General Electric (GE) Stock Could Be 15% Overvalued As Ohio Engine Expansion Looms | TXN Neutral: High Switching Costs and Decade-Long Product Lifespans Strengthen Texas Instruments’ (TXN) Long-Term Thesis"
       ]
+    },
+    {
+      "market_date": "2026-12-24",
+      "point_change": 0.0,
+      "banked_points": -5.119021,
+      "cash_before": 18.85502,
+      "cash_after": 18.85502,
+      "cash_change": 0.0,
+      "rounds": 1,
+      "strategies": [
+        "breakout"
+      ],
+      "companies": [
+        "CSCO"
+      ],
+      "news_summaries": [
+        "CSCO Neutral: Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%"
+      ]
     }
   ],
   "rounds": [
@@ -1734,6 +1733,18 @@
       "companies": "ORCL, GE, TXN",
       "allocation": "{\"GE\": 0.2778317920355381, \"ORCL\": 0.468823060629868, \"TXN\": 0.25334514733459385}",
       "news_summary": "ORCL Neutral: ‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’ | GE Neutral: General Electric (GE) Stock Could Be 15% Overvalued As Ohio Engine Expansion Looms | TXN Neutral: High Switching Costs and Decade-Long Product Lifespans Strengthen Texas Instruments’ (TXN) Long-Term Thesis"
+    },
+    {
+      "market_date": "2026-12-24",
+      "timestamp": "2026-12-24T23:43:26+00:00",
+      "strategy": "breakout",
+      "cash_before": "18.855020",
+      "cash_after": "18.855020",
+      "point_change": "0.000000",
+      "banked_points": "-5.119021",
+      "companies": "CSCO",
+      "allocation": "{\"CSCO\": 1.0}",
+      "news_summary": "CSCO Neutral: Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%"
     }
   ],
   "import_note": "Imported completed desktop rounds; the September 17 open INTC holding was not carried over because its price was stale at migration."
