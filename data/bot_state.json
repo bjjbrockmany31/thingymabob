@@ -66,26 +66,809 @@
     "steady": -0.14517191182927397,
     "breakout": 0.18802886199511584
   },
-  "active_strategy": null,
-  "allocation": {},
-  "entry_prices": {},
-  "round_market_date": null,
-  "round_started_at": null,
+  "active_strategy": "breakout",
+  "allocation": {
+    "CSCO": 1.0
+  },
+  "entry_prices": {
+    "CSCO": 133.23
+  },
+  "round_market_date": "2026-12-24",
+  "round_started_at": "2026-12-24T19:28:39.697629+00:00",
   "rounds_completed": 57,
   "last_round_tickers": [
     "ORCL",
     "GE",
     "TXN"
   ],
-  "last_reroll_market_date": "2026-12-23",
+  "last_reroll_market_date": "2026-12-24",
   "candidate_pool_size": 18,
   "refresh_seconds": 60,
   "auto_refresh": true,
   "news_enabled": true,
   "news_learning_score": -0.04110553486618973,
-  "news_last_checked_at": "2026-12-23T19:31:46.307368+00:00",
-  "news_signals": {},
-  "entry_news_signals": {},
-  "selection_scores": {},
+  "news_last_checked_at": "2026-12-24T19:28:39.698021+00:00",
+  "news_signals": {
+    "BAC": {
+      "ticker": "BAC",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Better Dividend Stock for Retirees: Bank of America vs. Cohen & Steers",
+      "publisher": "TIKR",
+      "published_at": "Dec 24, 12:06 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-bank-170658572.html",
+      "items": [
+        {
+          "ticker": "BAC",
+          "title": "Better Dividend Stock for Retirees: Bank of America vs. Cohen & Steers",
+          "publisher": "TIKR",
+          "published_at": "Dec 24, 12:06 PM",
+          "published_timestamp": 1798132018,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-bank-170658572.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "BAC",
+          "title": "BAC's Cybersecurity Costs Rise $200M: Will Profitability Suffer?",
+          "publisher": "Zacks",
+          "published_at": "Dec 24, 9:27 AM",
+          "published_timestamp": 1798122420,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bacs-cybersecurity-costs-rise-200m-142700479.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "BAC",
+          "title": "24% Upside for Coherent After the Chip-Curb Selloff? Bank of America Thinks So, and Here\u2019s How",
+          "publisher": "TIKR",
+          "published_at": "Dec 23, 8:50 PM",
+          "published_timestamp": 1798077023,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/24-upside-coherent-chip-curb-015023841.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "BAC",
+          "title": "Why Bank of America Calls Quantinuum (QNT) \u201cCurrent Performance Leader\u201d",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 23, 3:15 PM",
+          "published_timestamp": 1798056946,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-bank-america-calls-quantinuum-201546931.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "ABNB": {
+      "ticker": "ABNB",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 1,
+      "top_headline": "Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 23, 2:20 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/airbnb-vs-five-below-stock-192002828.html",
+      "items": [
+        {
+          "ticker": "ABNB",
+          "title": "Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 23, 2:20 PM",
+          "published_timestamp": 1798053602,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/airbnb-vs-five-below-stock-192002828.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "CSCO": {
+      "ticker": "CSCO",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
+      "publisher": "24/7 Wall St.",
+      "published_at": "Dec 24, 12:47 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-surged-73-2026-174739107.html",
+      "items": [
+        {
+          "ticker": "CSCO",
+          "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 24, 12:47 PM",
+          "published_timestamp": 1798134459,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-surged-73-2026-174739107.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CSCO",
+          "title": "Are You Looking for a Top Momentum Pick? Why Cisco Systems (CSCO) is a Great Choice",
+          "publisher": "Zacks",
+          "published_at": "Dec 24, 11:00 AM",
+          "published_timestamp": 1798128004,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/looking-top-momentum-pick-why-160004768.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "SBUX": {
+      "ticker": "SBUX",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 6,
+      "top_headline": "SBUX's Store Closures and Portfolio Reset: Will Efficiency Improve?",
+      "publisher": "Zacks",
+      "published_at": "Dec 24, 7:43 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sbuxs-store-closures-portfolio-reset-124300279.html",
+      "items": [
+        {
+          "ticker": "SBUX",
+          "title": "SBUX's Store Closures and Portfolio Reset: Will Efficiency Improve?",
+          "publisher": "Zacks",
+          "published_at": "Dec 24, 7:43 AM",
+          "published_timestamp": 1798116180,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sbuxs-store-closures-portfolio-reset-124300279.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Shoppers are pulling back, but blind boxes are a $7 billion exception. Now Starbucks and Taco Bell want in",
+          "publisher": "Fortune",
+          "published_at": "Dec 24, 5:10 AM",
+          "published_timestamp": 1798107000,
+          "link": "https://finance.yahoo.com/small-business/articles/shoppers-pulling-back-blind-boxes-101000347.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks makes a Christmas decision that could affect holiday plans",
+          "publisher": "TheStreet",
+          "published_at": "Dec 24, 3:30 AM",
+          "published_timestamp": 1798101000,
+          "link": "https://finance.yahoo.com/small-business/articles/starbucks-makes-christmas-decision-could-083000576.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "PepsiCo vs. Starbucks: Which Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 23, 10:50 PM",
+          "published_timestamp": 1798084203,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-vs-starbucks-stock-better-035003053.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks reveals a major holiday shopping trend ahead of Christmas Eve",
+          "publisher": "TheStreet",
+          "published_at": "Dec 23, 11:55 AM",
+          "published_timestamp": 1798044900,
+          "link": "https://finance.yahoo.com/media-advertising/articles/starbucks-reveals-major-holiday-shopping-165500806.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Luckin Coffee Is Awful, No US Challenge For Starbucks",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 23, 10:07 AM",
+          "published_timestamp": 1798038467,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/luckin-coffee-awful-no-us-150747681.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "ADBE": {
+      "ticker": "ADBE",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
+      "publisher": "Simply Wall St.",
+      "published_at": "Dec 24, 1:09 PM",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
+      "items": [
+        {
+          "ticker": "ADBE",
+          "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 24, 1:09 PM",
+          "published_timestamp": 1798135751,
+          "link": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ADBE",
+          "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 23, 3:50 PM",
+          "published_timestamp": 1798059001,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-vs-okta-stock-better-205001912.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "CRM": {
+      "ticker": "CRM",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Is Salesforce Stock Still Worth Holding?",
+      "publisher": "Trefis",
+      "published_at": "Dec 24, 11:50 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-stock-still-worth-holding-165012718.html",
+      "items": [
+        {
+          "ticker": "CRM",
+          "title": "Is Salesforce Stock Still Worth Holding?",
+          "publisher": "Trefis",
+          "published_at": "Dec 24, 11:50 AM",
+          "published_timestamp": 1798131012,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-stock-still-worth-holding-165012718.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CRM",
+          "title": "Salesforce (CRM) Raises Full-Year Revenue Forecast Driven by AI Business Outperformance",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 24, 11:06 AM",
+          "published_timestamp": 1798128373,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-raises-full-revenue-160613728.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CRM",
+          "title": "Salesforce (CRM): Soros Bought Near $229, and the Stock Is Now Near $154",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 24, 7:41 AM",
+          "published_timestamp": 1798116091,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-soros-bought-near-124131084.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "PG": {
+      "ticker": "PG",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Procter & Gamble Gains 20% in 3 Months: Is It Still Worth Buying?",
+      "publisher": "Zacks",
+      "published_at": "Dec 24, 9:39 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-gains-20-3-143900198.html",
+      "items": [
+        {
+          "ticker": "PG",
+          "title": "Procter & Gamble Gains 20% in 3 Months: Is It Still Worth Buying?",
+          "publisher": "Zacks",
+          "published_at": "Dec 24, 9:39 AM",
+          "published_timestamp": 1798123140,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-gains-20-3-143900198.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PG",
+          "title": "Procter & Gamble Is Up Nearly 26% This Year and Has Raised Its Dividend for 70 Straight Years",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 24, 7:47 AM",
+          "published_timestamp": 1798116442,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-nearly-26-raised-124722671.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PG",
+          "title": "Postbiotic Ferment Lysates Market Forecast to Grow from $1.31 Billion (2026) to $2.19 Billion by 2030, Profiling DSM-Firmenich, IFF, Procter & Gamble & 17 Other Key Players",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 23, 9:59 AM",
+          "published_timestamp": 1798037940,
+          "link": "https://finance.yahoo.com/healthcare/articles/postbiotic-ferment-lysates-market-forecast-145900081.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "GOOGL": {
+      "ticker": "GOOGL",
+      "score": 0.0,
+      "label": "No recent news",
+      "headline_count": 0,
+      "top_headline": "No company-specific headline found from today or yesterday.",
+      "publisher": "\u2014",
+      "published_at": "\u2014",
+      "link": "",
+      "items": []
+    },
+    "MSFT": {
+      "ticker": "MSFT",
+      "score": 0.07229868856506722,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+      "publisher": "Insider Monkey",
+      "published_at": "Dec 24, 11:08 AM",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html",
+      "items": [
+        {
+          "ticker": "MSFT",
+          "title": "Microsoft Has More Demand Than It Can Supply",
+          "publisher": "Trefis",
+          "published_at": "Dec 24, 11:35 AM",
+          "published_timestamp": 1798130128,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-more-demand-supply-163528576.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MSFT",
+          "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 24, 11:08 AM",
+          "published_timestamp": 1798128490,
+          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html",
+          "score": 0.1577621670251537
+        }
+      ]
+    },
+    "WMT": {
+      "ticker": "WMT",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 24, 5:50 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-vs-walmart-holiday-shopping-105002927.html",
+      "items": [
+        {
+          "ticker": "WMT",
+          "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 24, 5:50 AM",
+          "published_timestamp": 1798109402,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-vs-walmart-holiday-shopping-105002927.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "WMT",
+          "title": "She\u2019ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old\u2019s Federal Tax by About $5,600",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 23, 2:22 PM",
+          "published_timestamp": 1798053738,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/she-ll-sell-half-her-192218032.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "WMT",
+          "title": "Is Walmart (WMT) Stock a Buy Before 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 23, 12:22 PM",
+          "published_timestamp": 1798046521,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-buy-2027-172201094.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "TGT": {
+      "ticker": "TGT",
+      "score": -0.03531717944628361,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Target Stock Is Up 64% This Year \u2014 Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
+      "publisher": "Stocktwits",
+      "published_at": "Dec 24, 4:37 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/target-stock-64-store-makeover-093713664.html",
+      "items": [
+        {
+          "ticker": "TGT",
+          "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
+          "publisher": "Zacks",
+          "published_at": "Dec 24, 6:14 AM",
+          "published_timestamp": 1798110840,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/costco-vs-target-retail-stock-111400598.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "TGT",
+          "title": "Target Stock Is Up 64% This Year \u2014 Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 24, 4:37 AM",
+          "published_timestamp": 1798105033,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/target-stock-64-store-makeover-093713664.html",
+          "score": -0.0906594777770402
+        },
+        {
+          "ticker": "TGT",
+          "title": "Alibaba vs. Target: Which Shopping Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 23, 12:34 PM",
+          "published_timestamp": 1798047261,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alibaba-vs-target-shopping-stock-173421451.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 24, 2:05 PM",
+      "link": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-alphabet-why-190502578.html",
+      "items": [
+        {
+          "ticker": "NVDA",
+          "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 24, 2:05 PM",
+          "published_timestamp": 1798139102,
+          "link": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-alphabet-why-190502578.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NVDA",
+          "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 24, 1:20 PM",
+          "published_timestamp": 1798136402,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-may-big-problem-no-182002653.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "MRK": {
+      "ticker": "MRK",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Jefferies Raises Its Merck Target to $181. Is It Still Too Low?",
+      "publisher": "TIKR",
+      "published_at": "Dec 24, 11:22 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jefferies-raises-merck-target-181-162227992.html",
+      "items": [
+        {
+          "ticker": "MRK",
+          "title": "Jefferies Raises Its Merck Target to $181. Is It Still Too Low?",
+          "publisher": "TIKR",
+          "published_at": "Dec 24, 11:22 AM",
+          "published_timestamp": 1798129347,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jefferies-raises-merck-target-181-162227992.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "MRK",
+          "title": "How Many Shares of Merck, Gilead Sciences or Amgen Pay $1,000 a Month in Dividends?",
+          "publisher": "TIKR",
+          "published_at": "Dec 24, 7:20 AM",
+          "published_timestamp": 1798114856,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-merck-gilead-sciences-122056098.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "LLY": {
+      "ticker": "LLY",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Beyond Obesity: How Eli Lilly\u2019s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
+      "publisher": "Stocktwits",
+      "published_at": "Dec 24, 1:03 PM",
+      "link": "https://finance.yahoo.com/healthcare/articles/beyond-obesity-eli-lilly-30b-180319887.html",
+      "items": [
+        {
+          "ticker": "LLY",
+          "title": "Beyond Obesity: How Eli Lilly\u2019s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 24, 1:03 PM",
+          "published_timestamp": 1798135399,
+          "link": "https://finance.yahoo.com/healthcare/articles/beyond-obesity-eli-lilly-30b-180319887.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "LLY",
+          "title": "What Could Still Lift Eli Lilly Stock?",
+          "publisher": "Trefis",
+          "published_at": "Dec 24, 7:40 AM",
+          "published_timestamp": 1798116017,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/could-still-lift-eli-lilly-124017853.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "COST": {
+      "ticker": "COST",
+      "score": -0.032124803416233846,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Costco says it\u2019s slashing prices after tariff refunds to help strapped consumers. Which items can you snag on the cheap?",
+      "publisher": "Moneywise",
+      "published_at": "Dec 24, 6:00 AM",
+      "link": "https://finance.yahoo.com/economy/policy/articles/costco-says-slashing-prices-tariff-110000188.html",
+      "items": [
+        {
+          "ticker": "COST",
+          "title": "Costco gives members a whole new way to shop",
+          "publisher": "TheStreet",
+          "published_at": "Dec 24, 2:07 PM",
+          "published_timestamp": 1798139220,
+          "link": "https://finance.yahoo.com/small-business/articles/costco-gives-members-whole-way-190700060.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "COST",
+          "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
+          "publisher": "Zacks",
+          "published_at": "Dec 24, 6:14 AM",
+          "published_timestamp": 1798110840,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/costco-vs-target-retail-stock-111400598.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "COST",
+          "title": "Costco says it\u2019s slashing prices after tariff refunds to help strapped consumers. Which items can you snag on the cheap?",
+          "publisher": "Moneywise",
+          "published_at": "Dec 24, 6:00 AM",
+          "published_timestamp": 1798110000,
+          "link": "https://finance.yahoo.com/economy/policy/articles/costco-says-slashing-prices-tariff-110000188.html",
+          "score": -0.0906594777770402
+        }
+      ]
+    },
+    "QCOM": {
+      "ticker": "QCOM",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
+      "publisher": "Simply Wall St.",
+      "published_at": "Dec 24, 12:08 PM",
+      "link": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html",
+      "items": [
+        {
+          "ticker": "QCOM",
+          "title": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 24, 12:08 PM",
+          "published_timestamp": 1798132119,
+          "link": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "QCOM",
+          "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
+          "publisher": "Trefis",
+          "published_at": "Dec 24, 9:30 AM",
+          "published_timestamp": 1798122630,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-holders-sell-over-143030623.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "QCOM",
+          "title": "Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees?",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 24, 7:55 AM",
+          "published_timestamp": 1798116954,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-pays-more-earns-more-125554400.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "QCOM",
+          "title": "Qualcomm or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
+          "publisher": "TIKR",
+          "published_at": "Dec 23, 4:36 PM",
+          "published_timestamp": 1798061812,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-energy-transfer-only-one-213652349.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "NFLX": {
+      "ticker": "NFLX",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
+      "publisher": "TheStreet",
+      "published_at": "Dec 24, 12:33 PM",
+      "link": "https://finance.yahoo.com/media-advertising/articles/netflix-world-cup-deal-sparks-173300815.html",
+      "items": [
+        {
+          "ticker": "NFLX",
+          "title": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
+          "publisher": "TheStreet",
+          "published_at": "Dec 24, 12:33 PM",
+          "published_timestamp": 1798133580,
+          "link": "https://finance.yahoo.com/media-advertising/articles/netflix-world-cup-deal-sparks-173300815.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NFLX",
+          "title": "Everything that's gone wrong for Netflix this year",
+          "publisher": "Yahoo Finance",
+          "published_at": "Dec 24, 11:51 AM",
+          "published_timestamp": 1798131063,
+          "link": "https://finance.yahoo.com/markets/stocks/article/everything-thats-gone-wrong-for-netflix-this-year-165103693.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NFLX",
+          "title": "What Can Make Netflix Stock A Buy?",
+          "publisher": "Trefis",
+          "published_at": "Dec 24, 11:30 AM",
+          "published_timestamp": 1798129816,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-buy-163016069.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NFLX",
+          "title": "Netflix Has a New Monetization Opportunity That Could Reshape Its Long-Term Valuation",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 24, 7:17 AM",
+          "published_timestamp": 1798114631,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-monetization-opportunity-could-reshape-121711845.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "UNH": {
+      "ticker": "UNH",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
+      "publisher": "Zacks",
+      "published_at": "Dec 24, 10:27 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-vs-cvs-health-stock-152700494.html",
+      "items": [
+        {
+          "ticker": "UNH",
+          "title": "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
+          "publisher": "Zacks",
+          "published_at": "Dec 24, 10:27 AM",
+          "published_timestamp": 1798126020,
+          "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-vs-cvs-health-stock-152700494.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "UNH",
+          "title": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 23, 6:32 PM",
+          "published_timestamp": 1798068747,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-lost-17-hedge-233227648.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "UNH",
+          "title": "25% Upside for UnitedHealth? Raymond James Thinks So, and Here\u2019s How",
+          "publisher": "TIKR",
+          "published_at": "Dec 23, 1:32 AM",
+          "published_timestamp": 1798007530,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/25-upside-unitedhealth-raymond-james-063210559.html",
+          "score": 0.0
+        }
+      ]
+    }
+  },
+  "entry_news_signals": {
+    "CSCO": {
+      "ticker": "CSCO",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
+      "publisher": "24/7 Wall St.",
+      "published_at": "Dec 24, 12:47 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-surged-73-2026-174739107.html",
+      "items": [
+        {
+          "ticker": "CSCO",
+          "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 24, 12:47 PM",
+          "published_timestamp": 1798134459,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-surged-73-2026-174739107.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "CSCO",
+          "title": "Are You Looking for a Top Momentum Pick? Why Cisco Systems (CSCO) is a Great Choice",
+          "publisher": "Zacks",
+          "published_at": "Dec 24, 11:00 AM",
+          "published_timestamp": 1798128004,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/looking-top-momentum-pick-why-160004768.html",
+          "score": 0.0
+        }
+      ]
+    }
+  },
+  "selection_scores": {
+    "CRM": {
+      "price_score": -1.8773110513236606,
+      "news_score": 0.0,
+      "combined_score": -1.8773110513236606
+    },
+    "CSCO": {
+      "price_score": 2.636215912663667,
+      "news_score": 0.0,
+      "combined_score": 2.636215912663667
+    },
+    "ABNB": {
+      "price_score": -0.06698438388255262,
+      "news_score": 0.0,
+      "combined_score": -0.06698438388255262
+    },
+    "ADBE": {
+      "price_score": -0.2932996339935622,
+      "news_score": 0.0,
+      "combined_score": -0.2932996339935622
+    },
+    "SBUX": {
+      "price_score": 0.011722396175319422,
+      "news_score": 0.0,
+      "combined_score": 0.011722396175319422
+    },
+    "BAC": {
+      "price_score": -0.00237323864715161,
+      "news_score": 0.0,
+      "combined_score": -0.00237323864715161
+    },
+    "PG": {
+      "price_score": -0.04736318500358999,
+      "news_score": 0.0,
+      "combined_score": -0.04736318500358999
+    },
+    "MSFT": {
+      "price_score": 0.5077854417841868,
+      "news_score": 0.07229868856506722,
+      "combined_score": 0.5606721138893712
+    },
+    "GOOGL": {
+      "price_score": 0.718970837881416,
+      "news_score": 0.0,
+      "combined_score": 0.718970837881416
+    },
+    "WMT": {
+      "price_score": -0.15263567040655973,
+      "news_score": 0.0,
+      "combined_score": -0.15263567040655973
+    },
+    "LLY": {
+      "price_score": -0.4583481261034686,
+      "news_score": 0.0,
+      "combined_score": -0.4583481261034686
+    },
+    "TGT": {
+      "price_score": -1.5125179282735959,
+      "news_score": -0.03531717944628361,
+      "combined_score": -1.5383525336603114
+    },
+    "NVDA": {
+      "price_score": 0.4112009517612711,
+      "news_score": 0.0,
+      "combined_score": 0.4112009517612711
+    },
+    "UNH": {
+      "price_score": -0.3935487073917507,
+      "news_score": 0.0,
+      "combined_score": -0.3935487073917507
+    },
+    "MRK": {
+      "price_score": -0.48203936073582476,
+      "news_score": 0.0,
+      "combined_score": -0.48203936073582476
+    },
+    "QCOM": {
+      "price_score": -0.30785283809902503,
+      "news_score": 0.0,
+      "combined_score": -0.30785283809902503
+    },
+    "NFLX": {
+      "price_score": 1.5688577544754982,
+      "news_score": 0.0,
+      "combined_score": 1.5688577544754982
+    },
+    "COST": {
+      "price_score": -0.26047917088061734,
+      "news_score": -0.032124803416233846,
+      "combined_score": -0.28397854519068977
+    }
+  },
   "data_version": 5
 }
