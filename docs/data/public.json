@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T23:43:26.359378+00:00",
-  "status": "Today’s company picks are complete. The next automatic reroll is on the next trading day.",
-  "error": "",
+  "updated_at": "2026-12-25T19:15:45.232619+00:00",
+  "status": "Data update could not finish; last valid paper results were preserved.",
+  "error": "At least one company price is stale. Waiting for fresh market-day quotes.",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
   "goal_points": 100.0,
