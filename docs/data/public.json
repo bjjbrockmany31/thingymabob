@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-28T23:17:50.159511+00:00",
-  "status": "Market closed; cloud bot will check again on its next scheduled run.",
+  "updated_at": "2026-12-29T20:43:20.292840+00:00",
+  "status": "Daily auto-reroll complete: new fake company picks for today.",
   "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
   "goal_points": 100.0,
   "auto_reroll": true,
-  "last_reroll_market_date": "2026-12-24",
+  "last_reroll_market_date": "2026-12-29",
   "reroll_policy": "Every U.S. trading day, at the first successful scheduled market-data check after 9:35 a.m. Eastern. Previous day is settled first.",
   "banked_points": -5.119021,
   "display_points": -5.119021,
   "completed_balance": 18.85502,
   "display_balance": 18.85502,
   "completed_rounds": 58,
-  "current_strategy": null,
+  "current_strategy": "breakout",
   "strategy_scores": {
     "trend": -0.16002,
     "dip": -1.38672,
@@ -21,7 +21,48 @@
     "breakout": 0.15418
   },
   "news_learning_score": -0.04111,
-  "live": null,
+  "live": {
+    "points": 0.0,
+    "money_change": 0.0,
+    "cash": 18.85502,
+    "market_date": "2026-12-29",
+    "quote_time": "2026-12-29T20:43:20.275704+00:00",
+    "holdings": [
+      {
+        "ticker": "COP",
+        "weight": 0.387582,
+        "entry": 139.61,
+        "last_price": 139.61,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "How ConocoPhillips' Strong Cash Flow Fuels Upstream Growth Prospects",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/energy/articles/conocophillips-strong-cash-flow-fuels-135300909.html"
+      },
+      {
+        "ticker": "IBM",
+        "weight": 0.381559,
+        "entry": 284.91,
+        "last_price": 284.91,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans?",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/could-u-equity-stake-mean-231231223.html"
+      },
+      {
+        "ticker": "GE",
+        "weight": 0.230859,
+        "entry": 353.99,
+        "last_price": 353.99,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "A $14.46 Million Reason Why GE Aerospace Stock In Focus Tuesday",
+        "publisher": "GuruFocus.com",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/14-46-million-reason-why-182400857.html"
+      }
+    ]
+  },
   "daily": [
     {
       "market_date": "2026-08-05",
