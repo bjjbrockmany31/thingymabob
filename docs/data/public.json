@@ -1,65 +1,43 @@
 {
-  "updated_at": "2026-12-30T01:40:27.758710+00:00",
-  "status": "Market closed; cloud bot will check again on its next scheduled run.",
+  "updated_at": "2026-12-30T20:10:06.571681+00:00",
+  "status": "Daily auto-reroll complete: new fake company picks for today.",
   "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
   "goal_points": 100.0,
   "auto_reroll": true,
-  "last_reroll_market_date": "2026-12-29",
+  "last_reroll_market_date": "2026-12-30",
   "reroll_policy": "Every U.S. trading day, at the first successful scheduled market-data check after 9:35 a.m. Eastern. Previous day is settled first.",
-  "banked_points": -5.119021,
-  "display_points": -5.119021,
-  "completed_balance": 18.85502,
-  "display_balance": 18.85502,
-  "completed_rounds": 58,
+  "banked_points": -5.155166,
+  "display_points": -5.155166,
+  "completed_balance": 18.848205,
+  "display_balance": 18.848205,
+  "completed_rounds": 59,
   "current_strategy": "breakout",
   "strategy_scores": {
     "trend": -0.16002,
     "dip": -1.38672,
     "steady": -0.14517,
-    "breakout": 0.15418
+    "breakout": 0.11992
   },
   "news_learning_score": -0.04111,
   "live": {
     "points": 0.0,
     "money_change": 0.0,
-    "cash": 18.85502,
-    "market_date": "2026-12-29",
-    "quote_time": "2026-12-29T20:43:20.275704+00:00",
+    "cash": 18.848205,
+    "market_date": "2026-12-30",
+    "quote_time": "2026-12-30T20:10:06.553437+00:00",
     "holdings": [
       {
-        "ticker": "COP",
-        "weight": 0.387582,
-        "entry": 139.61,
-        "last_price": 139.61,
+        "ticker": "CSCO",
+        "weight": 1.0,
+        "entry": 136.69,
+        "last_price": 136.69,
         "points": 0.0,
         "money_change": 0.0,
-        "headline": "How ConocoPhillips' Strong Cash Flow Fuels Upstream Growth Prospects",
-        "publisher": "Zacks",
-        "link": "https://finance.yahoo.com/energy/articles/conocophillips-strong-cash-flow-fuels-135300909.html"
-      },
-      {
-        "ticker": "IBM",
-        "weight": 0.381559,
-        "entry": 284.91,
-        "last_price": 284.91,
-        "points": 0.0,
-        "money_change": 0.0,
-        "headline": "What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans?",
-        "publisher": "Simply Wall St.",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/could-u-equity-stake-mean-231231223.html"
-      },
-      {
-        "ticker": "GE",
-        "weight": 0.230859,
-        "entry": 353.99,
-        "last_price": 353.99,
-        "points": 0.0,
-        "money_change": 0.0,
-        "headline": "A $14.46 Million Reason Why GE Aerospace Stock In Focus Tuesday",
-        "publisher": "GuruFocus.com",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/14-46-million-reason-why-182400857.html"
+        "headline": "Cisco Stock Hits Record High – Is More Upside Ahead in 2027?",
+        "publisher": "TipRanks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html"
       }
     ]
   },
@@ -1088,6 +1066,26 @@
       "news_summaries": [
         "CSCO Neutral: Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%"
       ]
+    },
+    {
+      "market_date": "2026-12-29",
+      "point_change": -0.036145,
+      "banked_points": -5.155166,
+      "cash_before": 18.85502,
+      "cash_after": 18.848205,
+      "cash_change": -0.006814999999999571,
+      "rounds": 1,
+      "strategies": [
+        "breakout"
+      ],
+      "companies": [
+        "COP",
+        "IBM",
+        "GE"
+      ],
+      "news_summaries": [
+        "COP Neutral: How ConocoPhillips' Strong Cash Flow Fuels Upstream Growth Prospects | IBM Neutral: What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans? | GE Neutral: A $14.46 Million Reason Why GE Aerospace Stock In Focus Tuesday"
+      ]
     }
   ],
   "rounds": [
@@ -1786,6 +1784,18 @@
       "companies": "CSCO",
       "allocation": "{\"CSCO\": 1.0}",
       "news_summary": "CSCO Neutral: Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%"
+    },
+    {
+      "market_date": "2026-12-29",
+      "timestamp": "2026-12-30T20:10:05+00:00",
+      "strategy": "breakout",
+      "cash_before": "18.855020",
+      "cash_after": "18.848205",
+      "point_change": "-0.036145",
+      "banked_points": "-5.155166",
+      "companies": "COP, IBM, GE",
+      "allocation": "{\"COP\": 0.3875818626027197, \"GE\": 0.23085934863671465, \"IBM\": 0.38155878876056576}",
+      "news_summary": "COP Neutral: How ConocoPhillips' Strong Cash Flow Fuels Upstream Growth Prospects | IBM Neutral: What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans? | GE Neutral: A $14.46 Million Reason Why GE Aerospace Stock In Focus Tuesday"
     }
   ],
   "import_note": "Imported completed desktop rounds; the September 17 open INTC holding was not carried over because its price was stale at migration."
