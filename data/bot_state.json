@@ -1,6 +1,6 @@
 {
-  "cash_at_round_start": 18.848205163100662,
-  "banked_points": -5.155166420020275,
+  "cash_at_round_start": 18.94335004271725,
+  "banked_points": -4.650370983036956,
   "goal": 100.0,
   "tickers": [
     "AAPL",
@@ -64,198 +64,120 @@
     "trend": -0.16001962876137815,
     "dip": -1.3867196190184463,
     "steady": -0.14517191182927397,
-    "breakout": 0.11992444411348435
+    "breakout": 0.1892012228300545
   },
   "active_strategy": "breakout",
   "allocation": {
-    "CSCO": 1.0
+    "GM": 0.6735869316874957,
+    "F": 0.3264130683125043
   },
   "entry_prices": {
-    "CSCO": 136.69
+    "GM": 90.5,
+    "F": 12.43
   },
-  "round_market_date": "2026-12-30",
-  "round_started_at": "2026-12-30T20:10:06.552876+00:00",
-  "rounds_completed": 59,
+  "round_market_date": "2026-12-31",
+  "round_started_at": "2026-12-31T20:28:50.794338+00:00",
+  "rounds_completed": 60,
   "last_round_tickers": [
-    "COP",
-    "IBM",
-    "GE"
+    "CSCO"
   ],
-  "last_reroll_market_date": "2026-12-30",
+  "last_reroll_market_date": "2026-12-31",
   "candidate_pool_size": 18,
   "refresh_seconds": 60,
   "auto_refresh": true,
   "news_enabled": true,
   "news_learning_score": -0.04110553486618973,
-  "news_last_checked_at": "2026-12-30T20:10:06.553426+00:00",
+  "news_last_checked_at": "2026-12-31T20:28:50.794794+00:00",
   "news_signals": {
-    "AAPL": {
-      "ticker": "AAPL",
-      "score": -0.04022995069057179,
-      "label": "Neutral",
-      "headline_count": 3,
-      "top_headline": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
-      "publisher": "Yahoo Finance",
-      "published_at": "Dec 30, 12:49 PM",
-      "link": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html",
-      "items": [
-        {
-          "ticker": "AAPL",
-          "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
-          "publisher": "Yahoo Finance",
-          "published_at": "Dec 30, 12:49 PM",
-          "published_timestamp": 1798652947,
-          "link": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html",
-          "score": -0.11202778108923989
-        },
-        {
-          "ticker": "AAPL",
-          "title": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
-          "publisher": "Motley Fool",
-          "published_at": "Dec 30, 11:20 AM",
-          "published_timestamp": 1798647602,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-amazon-went-worst-first-162002387.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "AAPL",
-          "title": "Alphabet Is Down 11% in 2026 While Apple Is Up 26%: Which Is the Better Buy?",
-          "publisher": "TIKR",
-          "published_at": "Dec 30, 11:10 AM",
-          "published_timestamp": 1798647035,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-down-11-2026-while-161035179.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "AMZN": {
-      "ticker": "AMZN",
+    "GS": {
+      "ticker": "GS",
       "score": 0.0,
       "label": "Neutral",
-      "headline_count": 4,
-      "top_headline": "I Own Alphabet and Amazon Stock. Do I Really Need to Own Anthropic, Too?",
-      "publisher": "Motley Fool",
-      "published_at": "Dec 30, 1:35 PM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/own-alphabet-amazon-stock-really-183501296.html",
+      "headline_count": 5,
+      "top_headline": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes",
+      "publisher": "Stocktwits",
+      "published_at": "Dec 31, 9:06 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hood-stock-headed-first-annual-140628626.html",
       "items": [
         {
-          "ticker": "AMZN",
-          "title": "I Own Alphabet and Amazon Stock. Do I Really Need to Own Anthropic, Too?",
-          "publisher": "Motley Fool",
-          "published_at": "Dec 30, 1:35 PM",
-          "published_timestamp": 1798655701,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/own-alphabet-amazon-stock-really-183501296.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "AMZN",
-          "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
-          "publisher": "Benzinga Prediction Markets",
-          "published_at": "Dec 30, 1:23 PM",
-          "published_timestamp": 1798654999,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-4-other-tech-giants-182319512.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "AMZN",
-          "title": "ANT Stock Gets Price Target Hike At Rosenblatt: Firm Names Amazon, Xometry, Airbnb, Wayfair Top 2027 Picks",
+          "ticker": "GS",
+          "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes",
           "publisher": "Stocktwits",
-          "published_at": "Dec 30, 12:49 PM",
-          "published_timestamp": 1798652994,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ant-stock-gets-price-target-174954546.html",
+          "published_at": "Dec 31, 9:06 AM",
+          "published_timestamp": 1798725988,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/hood-stock-headed-first-annual-140628626.html",
           "score": 0.0
         },
         {
-          "ticker": "AMZN",
-          "title": "Wall Street Sees 40% Upside in Amazon. Here\u2019s Why.",
-          "publisher": "24/7 Wall St.",
-          "published_at": "Dec 30, 12:33 PM",
-          "published_timestamp": 1798651991,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-40-upside-173311513.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "TSLA": {
-      "ticker": "TSLA",
-      "score": 0.0,
-      "label": "Neutral",
-      "headline_count": 3,
-      "top_headline": "Elon Musk Says \u2018Tesla Owners Are the Happiest\u2019 After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets",
-      "publisher": "24/7 Wall St.",
-      "published_at": "Dec 30, 2:52 PM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-tesla-owners-195215196.html",
-      "items": [
-        {
-          "ticker": "TSLA",
-          "title": "Elon Musk Says \u2018Tesla Owners Are the Happiest\u2019 After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets",
-          "publisher": "24/7 Wall St.",
-          "published_at": "Dec 30, 2:52 PM",
-          "published_timestamp": 1798660335,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-tesla-owners-195215196.html",
+          "ticker": "GS",
+          "title": "Citigroup Adjusts Price Target on Goldman Sachs to $850 From $1,000",
+          "publisher": "MT Newswires",
+          "published_at": "Dec 31, 5:31 AM",
+          "published_timestamp": 1798713070,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/citigroup-adjusts-price-target-goldman-103110357.html",
           "score": 0.0
         },
         {
-          "ticker": "TSLA",
-          "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds\u2019 Top 30 Heading Into 2027",
-          "publisher": "Insider Monkey",
-          "published_at": "Dec 30, 2:47 PM",
-          "published_timestamp": 1798660058,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-meet-top-5-194738864.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "TSLA",
-          "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
-          "publisher": "Yahoo Finance",
-          "published_at": "Dec 30, 1:50 PM",
-          "published_timestamp": 1798656659,
-          "link": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "TXN": {
-      "ticker": "TXN",
-      "score": 0.0,
-      "label": "Neutral",
-      "headline_count": 3,
-      "top_headline": "Texas Instruments (TXN) Stock Looks Overvalued On Future Cash Flow",
-      "publisher": "Simply Wall St.",
-      "published_at": "Dec 30, 11:05 AM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-stock-looks-160531972.html",
-      "items": [
-        {
-          "ticker": "TXN",
-          "title": "Texas Instruments (TXN) Stock Looks Overvalued On Future Cash Flow",
-          "publisher": "Simply Wall St.",
-          "published_at": "Dec 30, 11:05 AM",
-          "published_timestamp": 1798646731,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-stock-looks-160531972.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "TXN",
-          "title": "The Worry For Texas Instruments Holders Is The Price",
-          "publisher": "Trefis",
-          "published_at": "Dec 30, 7:45 AM",
-          "published_timestamp": 1798634711,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/worry-texas-instruments-holders-price-124511845.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "TXN",
-          "title": "Here's Why Texas Instruments (TXN) Fell More Than Broader Market",
+          "ticker": "GS",
+          "title": "Buy These Goldman Sachs Mutual Funds for Solid Returns in 2027",
           "publisher": "Zacks",
-          "published_at": "Dec 29, 5:00 PM",
-          "published_timestamp": 1798581606,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-texas-instruments-txn-220006670.html",
+          "published_at": "Dec 31, 3:43 AM",
+          "published_timestamp": 1798706580,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/buy-goldman-sachs-mutual-funds-084300259.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GS",
+          "title": "Why Goldman Sachs (GS) Dipped More Than Broader Market Today",
+          "publisher": "Zacks",
+          "published_at": "Dec 30, 4:50 PM",
+          "published_timestamp": 1798667404,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-goldman-sachs-gs-dipped-215004742.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "GS",
+          "title": "Williams to Participate in Keynote Fireside Chat at the Goldman Sachs Energy, CleanTech & Utilities Conference 2027",
+          "publisher": "Business Wire",
+          "published_at": "Dec 30, 4:15 PM",
+          "published_timestamp": 1798665300,
+          "link": "https://finance.yahoo.com/energy/articles/williams-participate-keynote-fireside-chat-211500162.html",
           "score": 0.0
         }
       ]
     },
-    "GOOGL": {
-      "ticker": "GOOGL",
+    "ADBE": {
+      "ticker": "ADBE",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Accenture vs. Adobe: Which Tech Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 31, 2:07 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-vs-adobe-tech-stock-190701254.html",
+      "items": [
+        {
+          "ticker": "ADBE",
+          "title": "Accenture vs. Adobe: Which Tech Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 31, 2:07 PM",
+          "published_timestamp": 1798744021,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-vs-adobe-tech-stock-190701254.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ADBE",
+          "title": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials",
+          "publisher": "Zacks",
+          "published_at": "Dec 31, 1:45 AM",
+          "published_timestamp": 1798699500,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sanmina-064500557.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "GM": {
+      "ticker": "GM",
       "score": 0.0,
       "label": "No recent news",
       "headline_count": 0,
@@ -265,556 +187,289 @@
       "link": "",
       "items": []
     },
-    "BAC": {
-      "ticker": "BAC",
+    "MSFT": {
+      "ticker": "MSFT",
       "score": 0.0,
       "label": "Neutral",
-      "headline_count": 2,
-      "top_headline": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
-      "publisher": "TipRanks",
-      "published_at": "Dec 30, 2:15 PM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html",
+      "headline_count": 1,
+      "top_headline": "NexusTek Earns Microsoft Secure AI Productivity\u00a0Advanced Specialization",
+      "publisher": "GlobeNewswire",
+      "published_at": "Dec 31, 2:23 PM",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nexustek-earns-microsoft-secure-ai-192300307.html",
       "items": [
         {
-          "ticker": "BAC",
-          "title": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
-          "publisher": "TipRanks",
-          "published_at": "Dec 30, 2:15 PM",
-          "published_timestamp": 1798658127,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "BAC",
-          "title": "A Bank Of America Recovery Once Took 13 Years",
-          "publisher": "Trefis",
-          "published_at": "Dec 30, 1:45 PM",
-          "published_timestamp": 1798656305,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-recovery-once-took-184505135.html",
+          "ticker": "MSFT",
+          "title": "NexusTek Earns Microsoft Secure AI Productivity\u00a0Advanced Specialization",
+          "publisher": "GlobeNewswire",
+          "published_at": "Dec 31, 2:23 PM",
+          "published_timestamp": 1798744980,
+          "link": "https://finance.yahoo.com/technology/ai/articles/nexustek-earns-microsoft-secure-ai-192300307.html",
           "score": 0.0
         }
       ]
     },
-    "CAT": {
-      "ticker": "CAT",
+    "AMZN": {
+      "ticker": "AMZN",
       "score": 0.0,
       "label": "Neutral",
-      "headline_count": 2,
-      "top_headline": "Caterpillar Is Down 45% From Its June High. What Will It Take to Get Back to $1,050?",
+      "headline_count": 1,
+      "top_headline": "Amazon\u2019s Starlink rival is running late. Its next ride is a SpaceX rocket.",
+      "publisher": "Investing.com",
+      "published_at": "Dec 31, 2:46 PM",
+      "link": "https://finance.yahoo.com/technology/articles/amazon-starlink-rival-running-next-194617230.html",
+      "items": [
+        {
+          "ticker": "AMZN",
+          "title": "Amazon\u2019s Starlink rival is running late. Its next ride is a SpaceX rocket.",
+          "publisher": "Investing.com",
+          "published_at": "Dec 31, 2:46 PM",
+          "published_timestamp": 1798746377,
+          "link": "https://finance.yahoo.com/technology/articles/amazon-starlink-rival-running-next-194617230.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "ABBV": {
+      "ticker": "ABBV",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Pfizer Is Up 5% in 2026 and AbbVie 27%: Which Is the Better Buy?",
       "publisher": "TIKR",
-      "published_at": "Dec 29, 11:36 AM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-down-45-june-high-163656713.html",
+      "published_at": "Dec 30, 8:20 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pfizer-5-2026-abbvie-27-012023636.html",
       "items": [
         {
-          "ticker": "CAT",
-          "title": "Caterpillar Is Down 45% From Its June High. What Will It Take to Get Back to $1,050?",
+          "ticker": "ABBV",
+          "title": "Pfizer Is Up 5% in 2026 and AbbVie 27%: Which Is the Better Buy?",
           "publisher": "TIKR",
-          "published_at": "Dec 29, 11:36 AM",
-          "published_timestamp": 1798562216,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-down-45-june-high-163656713.html",
+          "published_at": "Dec 30, 8:20 PM",
+          "published_timestamp": 1798680023,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pfizer-5-2026-abbvie-27-012023636.html",
           "score": 0.0
         },
         {
-          "ticker": "CAT",
-          "title": "Why Caterpillar Is More Than A Data-Center Power Stock",
+          "ticker": "ABBV",
+          "title": "AbbVie vs. Bristol Myers Squibb: Which Pharma Giant's Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 30, 7:05 PM",
+          "published_timestamp": 1798675501,
+          "link": "https://finance.yahoo.com/healthcare/articles/abbvie-vs-bristol-myers-squibb-000501160.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "ABBV",
+          "title": "Should You Sell AbbVie Stock Or Hold It?",
           "publisher": "Trefis",
-          "published_at": "Dec 29, 8:10 AM",
-          "published_timestamp": 1798549816,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-caterpillar-more-data-center-131016679.html",
+          "published_at": "Dec 30, 9:30 AM",
+          "published_timestamp": 1798641038,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sell-abbvie-stock-hold-143038016.html",
           "score": 0.0
         }
       ]
     },
-    "INTC": {
-      "ticker": "INTC",
-      "score": 0.013146171708903405,
+    "IBM": {
+      "ticker": "IBM",
+      "score": 0.04032136396210449,
       "label": "Neutral",
-      "headline_count": 5,
-      "top_headline": "Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales",
-      "publisher": "Stocktwits",
-      "published_at": "Dec 30, 1:07 PM",
-      "link": "https://finance.yahoo.com/technology/articles/intel-reportedly-eyes-acquiring-chip-180709761.html",
+      "headline_count": 6,
+      "top_headline": "What IBM's Quantum Expansion Means For Shareholders",
+      "publisher": "Simply Wall St.",
+      "published_at": "Dec 30, 11:20 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ibms-quantum-expansion-means-shareholders-042047762.html",
       "items": [
         {
-          "ticker": "INTC",
-          "title": "Missed Intel (INTC)'s Run? What Holders Had To Believe",
+          "ticker": "IBM",
+          "title": "What Are IBM Stock Bears Missing?",
+          "publisher": "Trefis",
+          "published_at": "Dec 31, 11:10 AM",
+          "published_timestamp": 1798733404,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ibm-stock-bears-missing-161004123.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "IBM",
+          "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 31, 10:47 AM",
+          "published_timestamp": 1798732055,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/inflation-protected-treasuries-now-yield-154735679.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "IBM",
+          "title": "What IBM's Quantum Expansion Means For Shareholders",
           "publisher": "Simply Wall St.",
-          "published_at": "Dec 30, 1:07 PM",
-          "published_timestamp": 1798654068,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/missed-intel-intc-run-holders-180748663.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "INTC",
-          "title": "Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales",
-          "publisher": "Stocktwits",
-          "published_at": "Dec 30, 1:07 PM",
-          "published_timestamp": 1798654029,
-          "link": "https://finance.yahoo.com/technology/articles/intel-reportedly-eyes-acquiring-chip-180709761.html",
-          "score": 0.062418746747512514
-        },
-        {
-          "ticker": "INTC",
-          "title": "Hold Intel at $57: Even Warren Buffett Would Demand One Specific Cash-Flow Signal Before Turning This Turnaround Into a Core Position",
-          "publisher": "24/7 Wall St.",
-          "published_at": "Dec 30, 12:55 PM",
-          "published_timestamp": 1798653302,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/hold-intel-57-even-warren-175502222.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "INTC",
-          "title": "Intel Is Trapped at $57 With China Orders Piling Up\u2014Why 2027 Breaks the Lock",
-          "publisher": "24/7 Wall St.",
-          "published_at": "Dec 30, 10:47 AM",
-          "published_timestamp": 1798645640,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/intel-trapped-57-china-orders-154720251.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "INTC",
-          "title": "Market Chatter: Intel CEO Hints at Acquisition of Startup Chip Firm",
-          "publisher": "MT Newswires",
-          "published_at": "Dec 30, 10:09 AM",
-          "published_timestamp": 1798643354,
-          "link": "https://finance.yahoo.com/technology/articles/market-chatter-intel-ceo-hints-150914520.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "DIS": {
-      "ticker": "DIS",
-      "score": 0.02915775379871888,
-      "label": "Neutral",
-      "headline_count": 7,
-      "top_headline": "Can Disney's Strong Cash Flow Fuel Its Next Phase of Expansion?",
-      "publisher": "Zacks",
-      "published_at": "Dec 30, 8:36 AM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/disneys-strong-cash-flow-fuel-133600960.html",
-      "items": [
-        {
-          "ticker": "DIS",
-          "title": "Netflix Is Down 31% in 2026 While Disney Is Up 21%: Which Is the Better Buy?",
-          "publisher": "TIKR",
-          "published_at": "Dec 30, 9:51 AM",
-          "published_timestamp": 1798642300,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-down-31-2026-while-145140188.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "DIS",
-          "title": "Can Disney's Strong Cash Flow Fuel Its Next Phase of Expansion?",
-          "publisher": "Zacks",
-          "published_at": "Dec 30, 8:36 AM",
-          "published_timestamp": 1798637760,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/disneys-strong-cash-flow-fuel-133600960.html",
+          "published_at": "Dec 30, 11:20 PM",
+          "published_timestamp": 1798690847,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ibms-quantum-expansion-means-shareholders-042047762.html",
           "score": 0.1577621670251537
         },
         {
-          "ticker": "DIS",
-          "title": "Netflix, Disney Now Trade At Nearly Identical Forward Earnings Multiples After 2026 Role Reversal",
-          "publisher": "Stocktwits",
-          "published_at": "Dec 30, 7:50 AM",
-          "published_timestamp": 1798635011,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-disney-now-trade-nearly-125011096.html",
-          "score": 0.0
+          "ticker": "IBM",
+          "title": "Can IBM Accelerate Quantum Innovation Through Its California Deal?",
+          "publisher": "Zacks",
+          "published_at": "Dec 30, 8:54 AM",
+          "published_timestamp": 1798638840,
+          "link": "https://finance.yahoo.com/technology/ai/articles/ibm-accelerate-quantum-innovation-california-135400479.html",
+          "score": 0.0906594777770402
         },
         {
-          "ticker": "DIS",
-          "title": "Disney's Avengers Blockbuster Comes With a Surprising Catch",
-          "publisher": "GuruFocus.com",
-          "published_at": "Dec 30, 4:54 AM",
-          "published_timestamp": 1798624465,
-          "link": "https://finance.yahoo.com/media-advertising/articles/disneys-avengers-blockbuster-comes-surprising-095425290.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "DIS",
-          "title": "Walt Disney (DIS) Is Getting Fresh Attention, What Is Behind It?",
-          "publisher": "Simply Wall St.",
-          "published_at": "Dec 29, 9:09 PM",
-          "published_timestamp": 1798596589,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-getting-fresh-020949732.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "DIS",
-          "title": "Disney Just Crossed $6 Billion at the Global Box Office and Wall Street Has Another Reason to Pay Attention",
-          "publisher": "24/7 Wall St.",
-          "published_at": "Dec 29, 7:08 PM",
-          "published_timestamp": 1798589291,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/disney-just-crossed-6-billion-000811723.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "DIS",
-          "title": "Netflix vs. Disney: valuation comparison and pairs trade thesis",
-          "publisher": "Investing.com",
-          "published_at": "Dec 29, 4:22 PM",
-          "published_timestamp": 1798579338,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-disney-valuation-comparison-212218582.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "CRM": {
-      "ticker": "CRM",
-      "score": 0.25630449885093637,
-      "label": "Positive",
-      "headline_count": 5,
-      "top_headline": "Salesforce Posted Record Revenue and Is Down 38.5% in 2026. Time to Sell, or Load Up?",
-      "publisher": "TIKR",
-      "published_at": "Dec 30, 12:51 PM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-posted-record-revenue-down-175113864.html",
-      "items": [
-        {
-          "ticker": "CRM",
-          "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
-          "publisher": "Yahoo Finance",
-          "published_at": "Dec 30, 2:28 PM",
-          "published_timestamp": 1798658920,
-          "link": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "CRM",
-          "title": "Salesforce Posted Record Revenue and Is Down 38.5% in 2026. Time to Sell, or Load Up?",
-          "publisher": "TIKR",
-          "published_at": "Dec 30, 12:51 PM",
-          "published_timestamp": 1798653073,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-posted-record-revenue-down-175113864.html",
-          "score": 0.8053440335756383
-        },
-        {
-          "ticker": "CRM",
-          "title": "ServiceNow, Salesforce, and Datadog: three SaaS stocks to watch in 2027",
-          "publisher": "Investing.com",
-          "published_at": "Dec 30, 8:20 AM",
-          "published_timestamp": 1798636856,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-salesforce-datadog-three-saas-132056673.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "CRM",
-          "title": "Salesforce Is Down 21% in a Month. What Will It Take to Get CRM Stock Back to $195?",
-          "publisher": "TIKR",
-          "published_at": "Dec 30, 8:20 AM",
-          "published_timestamp": 1798636838,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-down-21-month-crm-132038471.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "CRM",
-          "title": "Salesforce (CRM) Faces AI Agent Pressure, Is It Still A Bargain?",
-          "publisher": "Simply Wall St.",
-          "published_at": "Dec 30, 8:09 AM",
-          "published_timestamp": 1798636179,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-faces-ai-agent-130939778.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "CSCO": {
-      "ticker": "CSCO",
-      "score": 0.047068662656575375,
-      "label": "Neutral",
-      "headline_count": 5,
-      "top_headline": "Cisco Stock Hits Record High \u2013 Is More Upside Ahead in 2027?",
-      "publisher": "TipRanks",
-      "published_at": "Dec 30, 1:29 PM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html",
-      "items": [
-        {
-          "ticker": "CSCO",
-          "title": "Cisco Stock Hits Record High \u2013 Is More Upside Ahead in 2027?",
-          "publisher": "TipRanks",
-          "published_at": "Dec 30, 1:29 PM",
-          "published_timestamp": 1798655340,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html",
-          "score": 0.20173975176639067
-        },
-        {
-          "ticker": "CSCO",
-          "title": "Cisco Earns Top Dow Stock of 2026 Status, By Far",
-          "publisher": "Schaeffer's Investment Research",
-          "published_at": "Dec 30, 1:07 PM",
-          "published_timestamp": 1798654052,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-earns-top-dow-stock-180732902.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "CSCO",
-          "title": "Cisco Systems Just Hit a New All-Time High. Is the Stock a Buy for 2027?",
-          "publisher": "Motley Fool",
-          "published_at": "Dec 30, 12:24 PM",
-          "published_timestamp": 1798651442,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-just-hit-time-172402580.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "CSCO",
-          "title": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
-          "publisher": "GuruFocus.com",
-          "published_at": "Dec 30, 10:32 AM",
-          "published_timestamp": 1798644752,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "CSCO",
-          "title": "Cisco Stock Finally Beat Its Dot-Com Peak\u2026 Sort Of",
-          "publisher": "24/7 Wall St.",
-          "published_at": "Dec 30, 10:08 AM",
-          "published_timestamp": 1798643300,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-finally-beat-dot-150820818.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "QCOM": {
-      "ticker": "QCOM",
-      "score": 0.0,
-      "label": "Neutral",
-      "headline_count": 6,
-      "top_headline": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
-      "publisher": "TIKR",
-      "published_at": "Dec 30, 9:56 AM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-down-6-2026-while-145616165.html",
-      "items": [
-        {
-          "ticker": "QCOM",
-          "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
-          "publisher": "TIKR",
-          "published_at": "Dec 30, 9:56 AM",
-          "published_timestamp": 1798642576,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-down-6-2026-while-145616165.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "QCOM",
-          "title": "How Does Qualcomm Stock Do In A Market Crash?",
+          "ticker": "IBM",
+          "title": "Own IBM? The Price Changed More Than The Company",
           "publisher": "Trefis",
-          "published_at": "Dec 30, 9:25 AM",
-          "published_timestamp": 1798640723,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/does-qualcomm-stock-market-crash-142523449.html",
+          "published_at": "Dec 30, 8:05 AM",
+          "published_timestamp": 1798635938,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/own-ibm-price-changed-more-130538700.html",
           "score": 0.0
         },
         {
-          "ticker": "QCOM",
-          "title": "Your Qualcomm Stock Is Cheaper, Not Safer",
-          "publisher": "Trefis",
-          "published_at": "Dec 30, 8:10 AM",
-          "published_timestamp": 1798636235,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-cheaper-not-safer-131035121.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "QCOM",
-          "title": "Qualcomm Stock Has a $5 Billion AI Goal to Offset Weaker Phones",
-          "publisher": "GuruFocus.com",
-          "published_at": "Dec 30, 6:24 AM",
-          "published_timestamp": 1798629884,
-          "link": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-5-billion-ai-112444700.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "QCOM",
-          "title": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
-          "publisher": "Barchart",
-          "published_at": "Dec 29, 2:31 PM",
-          "published_timestamp": 1798572705,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/dear-qualcomm-stock-fans-mark-193145425.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "QCOM",
-          "title": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
-          "publisher": "Trefis",
-          "published_at": "Dec 29, 2:22 PM",
-          "published_timestamp": 1798572155,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-looks-cheap-13x-until-192235922.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "LLY": {
-      "ticker": "LLY",
-      "score": 0.0,
-      "label": "Neutral",
-      "headline_count": 1,
-      "top_headline": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027",
-      "publisher": "Proactive",
-      "published_at": "Dec 30, 12:10 PM",
-      "link": "https://finance.yahoo.com/healthcare/articles/merck-lilly-teva-united-therapeutics-171000886.html",
-      "items": [
-        {
-          "ticker": "LLY",
-          "title": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027",
-          "publisher": "Proactive",
-          "published_at": "Dec 30, 12:10 PM",
-          "published_timestamp": 1798650600,
-          "link": "https://finance.yahoo.com/healthcare/articles/merck-lilly-teva-united-therapeutics-171000886.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "AMAT": {
-      "ticker": "AMAT",
-      "score": 0.0,
-      "label": "Neutral",
-      "headline_count": 1,
-      "top_headline": "What Could Lift Applied Materials Stock From Here?",
-      "publisher": "Trefis",
-      "published_at": "Dec 30, 9:20 AM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/could-lift-applied-materials-stock-142017634.html",
-      "items": [
-        {
-          "ticker": "AMAT",
-          "title": "What Could Lift Applied Materials Stock From Here?",
-          "publisher": "Trefis",
-          "published_at": "Dec 30, 9:20 AM",
-          "published_timestamp": 1798640417,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/could-lift-applied-materials-stock-142017634.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "CVX": {
-      "ticker": "CVX",
-      "score": 0.0,
-      "label": "Neutral",
-      "headline_count": 3,
-      "top_headline": "Better Dividend Stock: AT&T vs. Chevron",
-      "publisher": "TIKR",
-      "published_at": "Dec 30, 1:37 PM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-t-vs-183736826.html",
-      "items": [
-        {
-          "ticker": "CVX",
-          "title": "Better Dividend Stock: AT&T vs. Chevron",
-          "publisher": "TIKR",
-          "published_at": "Dec 30, 1:37 PM",
-          "published_timestamp": 1798655856,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-t-vs-183736826.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "CVX",
-          "title": "Company-Specific Catalysts Drive Chevron Corp. (CVX) Outperformance",
-          "publisher": "Insider Monkey",
-          "published_at": "Dec 30, 11:18 AM",
-          "published_timestamp": 1798647527,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/company-specific-catalysts-drive-chevron-161847616.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "CVX",
-          "title": "Chevron Stayed in Venezuela When Exxon Walked Away. History Shows How That Strategy Plays Out.",
-          "publisher": "24/7 Wall St.",
-          "published_at": "Dec 30, 9:05 AM",
-          "published_timestamp": 1798639538,
-          "link": "https://finance.yahoo.com/energy/articles/chevron-stayed-venezuela-exxon-walked-140538106.html",
-          "score": 0.0
-        }
-      ]
-    },
-    "JNJ": {
-      "ticker": "JNJ",
-      "score": 0.0,
-      "label": "Neutral",
-      "headline_count": 3,
-      "top_headline": "Johnson & Johnson Moves Ahead With $5.5 Billion Talc Settlement",
-      "publisher": "GuruFocus.com",
-      "published_at": "Dec 30, 10:40 AM",
-      "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-moves-ahead-5-154051588.html",
-      "items": [
-        {
-          "ticker": "JNJ",
-          "title": "Johnson & Johnson Moves Ahead With $5.5 Billion Talc Settlement",
-          "publisher": "GuruFocus.com",
-          "published_at": "Dec 30, 10:40 AM",
-          "published_timestamp": 1798645251,
-          "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-moves-ahead-5-154051588.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "JNJ",
-          "title": "JNJ vs PG: dividend comparison and valuation breakdown",
-          "publisher": "Investing.com",
-          "published_at": "Dec 30, 8:29 AM",
-          "published_timestamp": 1798637363,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/jnj-vs-pg-dividend-comparison-132923974.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "JNJ",
-          "title": "Johnson & Johnson (JNJ) is Attracting Investor Attention: Here is What You Should Know",
+          "ticker": "IBM",
+          "title": "International Business Machines Corporation (IBM) Is a Trending Stock: Facts to Know Before Betting on It",
           "publisher": "Zacks",
           "published_at": "Dec 30, 8:00 AM",
           "published_timestamp": 1798635606,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-attracting-investor-130006815.html",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-corporation-ibm-130006040.html",
           "score": 0.0
         }
       ]
     },
-    "XOM": {
-      "ticker": "XOM",
+    "C": {
+      "ticker": "C",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Citigroup Is Down 25% From Its June High. What Will It Take to Get Back to $145?",
+      "publisher": "TIKR",
+      "published_at": "Dec 30, 8:10 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/citigroup-down-25-june-high-011025847.html",
+      "items": [
+        {
+          "ticker": "C",
+          "title": "Citigroup Is Down 25% From Its June High. What Will It Take to Get Back to $145?",
+          "publisher": "TIKR",
+          "published_at": "Dec 30, 8:10 PM",
+          "published_timestamp": 1798679425,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/citigroup-down-25-june-high-011025847.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "C",
+          "title": "Citi\u2019s 30% Vendor Savings Could Be \u201ca Billion and a Half Dollars a Year.\u201d Citigroup\u2019s Margins Should Show It",
+          "publisher": "TIKR",
+          "published_at": "Dec 30, 12:38 AM",
+          "published_timestamp": 1798609137,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/citi-30-vendor-savings-could-053857526.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "NOW": {
+      "ticker": "NOW",
       "score": 0.0,
       "label": "Neutral",
       "headline_count": 4,
-      "top_headline": "ExxonMobil Holdings (XOM) Approves Final Investment Decision For Papua LNG",
-      "publisher": "Simply Wall St.",
-      "published_at": "Dec 30, 11:05 AM",
-      "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-approves-final-160537386.html",
+      "top_headline": "Arista Networks vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 31, 1:35 PM",
+      "link": "https://finance.yahoo.com/technology/articles/arista-networks-vs-servicenow-technology-183546388.html",
       "items": [
         {
-          "ticker": "XOM",
-          "title": "ExxonMobil Holdings (XOM) Approves Final Investment Decision For Papua LNG",
-          "publisher": "Simply Wall St.",
-          "published_at": "Dec 30, 11:05 AM",
-          "published_timestamp": 1798646737,
-          "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-approves-final-160537386.html",
+          "ticker": "NOW",
+          "title": "Arista Networks vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 31, 1:35 PM",
+          "published_timestamp": 1798742146,
+          "link": "https://finance.yahoo.com/technology/articles/arista-networks-vs-servicenow-technology-183546388.html",
           "score": 0.0
         },
         {
-          "ticker": "XOM",
-          "title": "Is ExxonMobil Holdings (XOM) Below Fair Value After Its Iraq Deals?",
-          "publisher": "Simply Wall St.",
-          "published_at": "Dec 30, 10:11 AM",
-          "published_timestamp": 1798643471,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-xom-below-fair-151111761.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "XOM",
-          "title": "Chevron Stayed in Venezuela When Exxon Walked Away. History Shows How That Strategy Plays Out.",
+          "ticker": "NOW",
+          "title": "ServiceNow Dropped Half Its Value While Locking In 20% More Contracted Cash. I\u2019m Still Buying",
           "publisher": "24/7 Wall St.",
-          "published_at": "Dec 30, 9:05 AM",
-          "published_timestamp": 1798639538,
-          "link": "https://finance.yahoo.com/energy/articles/chevron-stayed-venezuela-exxon-walked-140538106.html",
+          "published_at": "Dec 31, 10:45 AM",
+          "published_timestamp": 1798731902,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-dropped-half-value-while-154502736.html",
           "score": 0.0
         },
         {
-          "ticker": "XOM",
-          "title": "John D. Rockefeller Told a Priest to \u2018Buy Standard Oil\u2019 When the Supreme Court Broke Up His Company. A Quarter of Exxon Mobil\u2019s Dividend Is Now More Than $4 Billion a Year. Here\u2019s What 1,000 Shares Pay a 70-Year-Old",
+          "ticker": "NOW",
+          "title": "Did EY AI Rollout Just Shift ServiceNow (NOW) Stock Narrative?",
+          "publisher": "Simply Wall St.",
+          "published_at": "Dec 31, 10:09 AM",
+          "published_timestamp": 1798729749,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/did-ey-ai-rollout-just-150909593.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NOW",
+          "title": "ServiceNow Could Be Sitting on a Massive Opportunity as AI Moves Into Enterprise Workflows",
           "publisher": "24/7 Wall St.",
-          "published_at": "Dec 29, 9:47 PM",
-          "published_timestamp": 1798598820,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/john-d-rockefeller-told-priest-024700113.html",
+          "published_at": "Dec 31, 9:03 AM",
+          "published_timestamp": 1798725782,
+          "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-could-sitting-massive-opportunity-140302165.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "AAPL": {
+      "ticker": "AAPL",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
+      "publisher": "TIKR",
+      "published_at": "Dec 31, 12:07 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-reportedly-pay-samsung-30-170721040.html",
+      "items": [
+        {
+          "ticker": "AAPL",
+          "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
+          "publisher": "TIKR",
+          "published_at": "Dec 31, 12:07 PM",
+          "published_timestamp": 1798736841,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-reportedly-pay-samsung-30-170721040.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "AAPL",
+          "title": "Apple Near Its High: Too Late To Buy?",
+          "publisher": "Trefis",
+          "published_at": "Dec 31, 11:30 AM",
+          "published_timestamp": 1798734604,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-near-high-too-buy-163004120.html",
           "score": 0.0
         }
       ]
     },
     "PFE": {
       "ticker": "PFE",
-      "score": 0.09918029165765918,
+      "score": 0.0,
       "label": "Neutral",
-      "headline_count": 2,
-      "top_headline": "Should Expanded Cancer Drug Approval Require Action From Pfizer (PFE) Investors?",
-      "publisher": "Simply Wall St.",
-      "published_at": "Dec 29, 2:19 PM",
-      "link": "https://finance.yahoo.com/healthcare/articles/expanded-cancer-drug-approval-require-191939243.html",
+      "headline_count": 3,
+      "top_headline": "Is Pfizer's Dividend Safe in 2027?",
+      "publisher": "Motley Fool",
+      "published_at": "Dec 31, 8:20 AM",
+      "link": "https://finance.yahoo.com/healthcare/articles/pfizers-dividend-safe-2027-132002016.html",
       "items": [
+        {
+          "ticker": "PFE",
+          "title": "Is Pfizer's Dividend Safe in 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 31, 8:20 AM",
+          "published_timestamp": 1798723202,
+          "link": "https://finance.yahoo.com/healthcare/articles/pfizers-dividend-safe-2027-132002016.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "PFE",
+          "title": "Pfizer Is Up 5% in 2026 and AbbVie 27%: Which Is the Better Buy?",
+          "publisher": "TIKR",
+          "published_at": "Dec 30, 8:20 PM",
+          "published_timestamp": 1798680023,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pfizer-5-2026-abbvie-27-012023636.html",
+          "score": 0.0
+        },
         {
           "ticker": "PFE",
           "title": "How a Roth IRA Could Save Retirees $4,110 a Year in Taxes on Pfizer and AT&T Dividends",
@@ -823,168 +478,434 @@
           "published_timestamp": 1798643850,
           "link": "https://finance.yahoo.com/markets/stocks/articles/roth-ira-could-save-retirees-151730617.html",
           "score": 0.0
+        }
+      ]
+    },
+    "BA": {
+      "ticker": "BA",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Boeing vs Airbus: valuation risks and 2027 outlook compared",
+      "publisher": "Investing.com",
+      "published_at": "Dec 31, 8:26 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-vs-airbus-valuation-risks-132624832.html",
+      "items": [
+        {
+          "ticker": "BA",
+          "title": "Boeing vs Airbus: valuation risks and 2027 outlook compared",
+          "publisher": "Investing.com",
+          "published_at": "Dec 31, 8:26 AM",
+          "published_timestamp": 1798723584,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-vs-airbus-valuation-risks-132624832.html",
+          "score": 0.0
         },
         {
-          "ticker": "PFE",
-          "title": "Should Expanded Cancer Drug Approval Require Action From Pfizer (PFE) Investors?",
+          "ticker": "BA",
+          "title": "Is Boeing Stock Still Worth Holding? $100,000 Became $79,000",
+          "publisher": "Trefis",
+          "published_at": "Dec 30, 9:25 AM",
+          "published_timestamp": 1798640724,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-stock-still-worth-holding-142524527.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
+      "publisher": "Investing.com",
+      "published_at": "Dec 31, 3:12 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/beyond-nvidia-anthropic-6-stocks-201228939.html",
+      "items": [
+        {
+          "ticker": "NVDA",
+          "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
+          "publisher": "Investing.com",
+          "published_at": "Dec 31, 3:12 PM",
+          "published_timestamp": 1798747948,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/beyond-nvidia-anthropic-6-stocks-201228939.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "NVDA",
+          "title": "NVIDIA & D-Wave: 2 Explosive Tech Stocks to Buy in 2027",
+          "publisher": "Zacks",
+          "published_at": "Dec 31, 2:05 PM",
+          "published_timestamp": 1798743900,
+          "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-d-wave-2-explosive-190500184.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "SBUX": {
+      "ticker": "SBUX",
+      "score": 0.03462835667697236,
+      "label": "Neutral",
+      "headline_count": 6,
+      "top_headline": "Starbucks and 2 Other Restaurant Stocks That Pay Investors While They Wait for Growth",
+      "publisher": "24/7 Wall St.",
+      "published_at": "Dec 31, 11:17 AM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-2-other-restaurant-stocks-161724338.html",
+      "items": [
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks and 2 Other Restaurant Stocks That Pay Investors While They Wait for Growth",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 31, 11:17 AM",
+          "published_timestamp": 1798733844,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-2-other-restaurant-stocks-161724338.html",
+          "score": 0.1577621670251537
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks Owners Need Time: $100,000 Once Fell To $18,000",
+          "publisher": "Trefis",
+          "published_at": "Dec 31, 6:00 AM",
+          "published_timestamp": 1798714820,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-owners-time-100-000-110020447.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks makes a New Year's decision coffee drinkers will want to know",
+          "publisher": "TheStreet",
+          "published_at": "Dec 31, 5:30 AM",
+          "published_timestamp": 1798713000,
+          "link": "https://finance.yahoo.com/small-business/articles/starbucks-makes-years-decision-coffee-103000970.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks Declares Quarterly Cash Dividend",
+          "publisher": "Business Wire",
+          "published_at": "Dec 30, 4:05 PM",
+          "published_timestamp": 1798664700,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-declares-quarterly-cash-dividend-210500315.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks plans massive menu overhaul",
+          "publisher": "TheStreet",
+          "published_at": "Dec 30, 9:03 AM",
+          "published_timestamp": 1798639380,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/beloved-coffee-chain-makes-major-140300715.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "SBUX",
+          "title": "Starbucks Looks to Grow Its $11 Billion Afternoon Business",
+          "publisher": "GuruFocus.com",
+          "published_at": "Dec 30, 8:35 AM",
+          "published_timestamp": 1798637731,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-looks-grow-11-billion-133531122.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "F": {
+      "ticker": "F",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
+      "publisher": "Stocktwits",
+      "published_at": "Dec 31, 12:34 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ford-cut-recalls-2026-still-173447651.html",
+      "items": [
+        {
+          "ticker": "F",
+          "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 31, 12:34 PM",
+          "published_timestamp": 1798738487,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ford-cut-recalls-2026-still-173447651.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "F",
+          "title": "Ford's Biggest Headache Could Become a Little Less Painful",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 31, 12:05 PM",
+          "published_timestamp": 1798736701,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fords-biggest-headache-could-become-170501313.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "F",
+          "title": "Slate Builds a $24,950 Truck as the Cybertruck Winds Down. That\u2019s Bad News for Ford",
+          "publisher": "TIKR",
+          "published_at": "Dec 31, 10:38 AM",
+          "published_timestamp": 1798731533,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/slate-builds-24-950-truck-153853307.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "WMT": {
+      "ticker": "WMT",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 3,
+      "top_headline": "What Is Walmart (WMT) Doing With AI To Predict Your Next Shopping Trip?",
+      "publisher": "Simply Wall St.",
+      "published_at": "Dec 31, 1:07 PM",
+      "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-doing-ai-predict-180702789.html",
+      "items": [
+        {
+          "ticker": "WMT",
+          "title": "What Is Walmart (WMT) Doing With AI To Predict Your Next Shopping Trip?",
           "publisher": "Simply Wall St.",
-          "published_at": "Dec 29, 2:19 PM",
-          "published_timestamp": 1798571979,
-          "link": "https://finance.yahoo.com/healthcare/articles/expanded-cancer-drug-approval-require-191939243.html",
-          "score": 0.24491866240370913
+          "published_at": "Dec 31, 1:07 PM",
+          "published_timestamp": 1798740422,
+          "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-doing-ai-predict-180702789.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "WMT",
+          "title": "What Could Still Send Walmart Stock Higher?",
+          "publisher": "Trefis",
+          "published_at": "Dec 31, 8:00 AM",
+          "published_timestamp": 1798722031,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/could-still-send-walmart-stock-130031718.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "WMT",
+          "title": "Walmart has a secret advantage in the AI race, and it's sitting in your shopping cart",
+          "publisher": "Yahoo Finance",
+          "published_at": "Dec 31, 7:56 AM",
+          "published_timestamp": 1798721773,
+          "link": "https://finance.yahoo.com/markets/article/walmart-has-a-secret-advantage-in-the-ai-race-and-its-sitting-in-your-shopping-cart-125613469.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "HD": {
+      "ticker": "HD",
+      "score": -0.02814114091955425,
+      "label": "Neutral",
+      "headline_count": 4,
+      "top_headline": "Home Depot (HD) Falls More Steeply Than Broader Market: What Investors Need to Know",
+      "publisher": "Zacks",
+      "published_at": "Dec 30, 4:45 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-falls-more-214504887.html",
+      "items": [
+        {
+          "ticker": "HD",
+          "title": "Home Depot vs. Target: Which Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 31, 7:50 AM",
+          "published_timestamp": 1798721402,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-target-stock-125002076.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "HD",
+          "title": "Home Depot (HD) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "publisher": "Zacks",
+          "published_at": "Dec 30, 4:45 PM",
+          "published_timestamp": 1798667104,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-falls-more-214504887.html",
+          "score": -0.11314973979462131
+        },
+        {
+          "ticker": "HD",
+          "title": "Home Depot (HD) Detracted in Q3 Amid Frozen Housing Market Conditions",
+          "publisher": "Insider Monkey",
+          "published_at": "Dec 30, 11:22 AM",
+          "published_timestamp": 1798647752,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-detracted-q3-162232107.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "HD",
+          "title": "The Home Depot Has Fallen 4% This Year: TD Cowen Says 27% Gains to Come in 2027",
+          "publisher": "24/7 Wall St.",
+          "published_at": "Dec 30, 7:31 AM",
+          "published_timestamp": 1798633883,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-fallen-4-td-123123530.html",
+          "score": 0.0
+        }
+      ]
+    },
+    "KO": {
+      "ticker": "KO",
+      "score": 0.0,
+      "label": "Neutral",
+      "headline_count": 2,
+      "top_headline": "Better Dividend Stock: Clorox vs. Coca-Cola",
+      "publisher": "TIKR",
+      "published_at": "Dec 31, 2:07 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-clorox-vs-190759264.html",
+      "items": [
+        {
+          "ticker": "KO",
+          "title": "Better Dividend Stock: Clorox vs. Coca-Cola",
+          "publisher": "TIKR",
+          "published_at": "Dec 31, 2:07 PM",
+          "published_timestamp": 1798744079,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-clorox-vs-190759264.html",
+          "score": 0.0
+        },
+        {
+          "ticker": "KO",
+          "title": "If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate Over 10 Years",
+          "publisher": "Motley Fool",
+          "published_at": "Dec 31, 6:22 AM",
+          "published_timestamp": 1798716122,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/invest-200-per-month-coca-112202161.html",
+          "score": 0.0
         }
       ]
     }
   },
   "entry_news_signals": {
-    "CSCO": {
-      "ticker": "CSCO",
-      "score": 0.047068662656575375,
+    "GM": {
+      "ticker": "GM",
+      "score": 0.0,
+      "label": "No recent news",
+      "headline_count": 0,
+      "top_headline": "No company-specific headline found from today or yesterday.",
+      "publisher": "\u2014",
+      "published_at": "\u2014",
+      "link": "",
+      "items": []
+    },
+    "F": {
+      "ticker": "F",
+      "score": 0.0,
       "label": "Neutral",
-      "headline_count": 5,
-      "top_headline": "Cisco Stock Hits Record High \u2013 Is More Upside Ahead in 2027?",
-      "publisher": "TipRanks",
-      "published_at": "Dec 30, 1:29 PM",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html",
+      "headline_count": 3,
+      "top_headline": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
+      "publisher": "Stocktwits",
+      "published_at": "Dec 31, 12:34 PM",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ford-cut-recalls-2026-still-173447651.html",
       "items": [
         {
-          "ticker": "CSCO",
-          "title": "Cisco Stock Hits Record High \u2013 Is More Upside Ahead in 2027?",
-          "publisher": "TipRanks",
-          "published_at": "Dec 30, 1:29 PM",
-          "published_timestamp": 1798655340,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html",
-          "score": 0.20173975176639067
-        },
-        {
-          "ticker": "CSCO",
-          "title": "Cisco Earns Top Dow Stock of 2026 Status, By Far",
-          "publisher": "Schaeffer's Investment Research",
-          "published_at": "Dec 30, 1:07 PM",
-          "published_timestamp": 1798654052,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-earns-top-dow-stock-180732902.html",
+          "ticker": "F",
+          "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
+          "publisher": "Stocktwits",
+          "published_at": "Dec 31, 12:34 PM",
+          "published_timestamp": 1798738487,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ford-cut-recalls-2026-still-173447651.html",
           "score": 0.0
         },
         {
-          "ticker": "CSCO",
-          "title": "Cisco Systems Just Hit a New All-Time High. Is the Stock a Buy for 2027?",
+          "ticker": "F",
+          "title": "Ford's Biggest Headache Could Become a Little Less Painful",
           "publisher": "Motley Fool",
-          "published_at": "Dec 30, 12:24 PM",
-          "published_timestamp": 1798651442,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-just-hit-time-172402580.html",
+          "published_at": "Dec 31, 12:05 PM",
+          "published_timestamp": 1798736701,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fords-biggest-headache-could-become-170501313.html",
           "score": 0.0
         },
         {
-          "ticker": "CSCO",
-          "title": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
-          "publisher": "GuruFocus.com",
-          "published_at": "Dec 30, 10:32 AM",
-          "published_timestamp": 1798644752,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html",
-          "score": 0.0
-        },
-        {
-          "ticker": "CSCO",
-          "title": "Cisco Stock Finally Beat Its Dot-Com Peak\u2026 Sort Of",
-          "publisher": "24/7 Wall St.",
-          "published_at": "Dec 30, 10:08 AM",
-          "published_timestamp": 1798643300,
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-finally-beat-dot-150820818.html",
+          "ticker": "F",
+          "title": "Slate Builds a $24,950 Truck as the Cybertruck Winds Down. That\u2019s Bad News for Ford",
+          "publisher": "TIKR",
+          "published_at": "Dec 31, 10:38 AM",
+          "published_timestamp": 1798731533,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/slate-builds-24-950-truck-153853307.html",
           "score": 0.0
         }
       ]
     }
   },
   "selection_scores": {
+    "ABBV": {
+      "price_score": 0.3147207501517242,
+      "news_score": 0.0,
+      "combined_score": 0.3147207501517242
+    },
+    "C": {
+      "price_score": -0.5630628345951543,
+      "news_score": 0.0,
+      "combined_score": -0.5630628345951543
+    },
+    "MSFT": {
+      "price_score": 0.3084902896041492,
+      "news_score": 0.0,
+      "combined_score": 0.3084902896041492
+    },
+    "GS": {
+      "price_score": -0.6124365193540123,
+      "news_score": 0.0,
+      "combined_score": -0.6124365193540123
+    },
+    "GM": {
+      "price_score": 1.7141118313121062,
+      "news_score": 0.0,
+      "combined_score": 1.7141118313121062
+    },
+    "ADBE": {
+      "price_score": -0.7390372689377207,
+      "news_score": 0.0,
+      "combined_score": -0.7390372689377207
+    },
     "AMZN": {
-      "price_score": 0.306427357457502,
+      "price_score": 0.7047350109932515,
       "news_score": 0.0,
-      "combined_score": 0.306427357457502
+      "combined_score": 0.7047350109932515
     },
-    "TSLA": {
-      "price_score": -0.3374431618588007,
+    "WMT": {
+      "price_score": 0.01904415873509746,
       "news_score": 0.0,
-      "combined_score": -0.3374431618588007
+      "combined_score": 0.01904415873509746
     },
-    "TXN": {
-      "price_score": -0.2765422605526243,
+    "NOW": {
+      "price_score": 0.9428924215417169,
       "news_score": 0.0,
-      "combined_score": -0.2765422605526243
+      "combined_score": 0.9428924215417169
+    },
+    "IBM": {
+      "price_score": 0.970060297300162,
+      "news_score": 0.04032136396210449,
+      "combined_score": 0.9995554762172518
+    },
+    "HD": {
+      "price_score": -1.9615892617171087,
+      "news_score": -0.02814114091955425,
+      "combined_score": -1.982174576914615
     },
     "AAPL": {
-      "price_score": -0.3427314573542727,
-      "news_score": -0.04022995069057179,
-      "combined_score": -0.37215976723385213
-    },
-    "GOOGL": {
-      "price_score": -0.6875454198685099,
+      "price_score": -0.43190559042066184,
       "news_score": 0.0,
-      "combined_score": -0.6875454198685099
-    },
-    "BAC": {
-      "price_score": 0.009972221797789949,
-      "news_score": 0.0,
-      "combined_score": 0.009972221797789949
-    },
-    "CAT": {
-      "price_score": 0.07930526913676897,
-      "news_score": 0.0,
-      "combined_score": 0.07930526913676897
-    },
-    "DIS": {
-      "price_score": 0.5898070324067406,
-      "news_score": 0.02915775379871888,
-      "combined_score": 0.6111360024763529
-    },
-    "CRM": {
-      "price_score": -1.4991076503851215,
-      "news_score": 0.25630449885093637,
-      "combined_score": -1.3116202663281644
-    },
-    "INTC": {
-      "price_score": -0.1946029333031592,
-      "news_score": 0.013146171708903405,
-      "combined_score": -0.1849864757102734
-    },
-    "CVX": {
-      "price_score": 0.7534630622787947,
-      "news_score": 0.0,
-      "combined_score": 0.7534630622787947
-    },
-    "CSCO": {
-      "price_score": 2.9827351782241798,
-      "news_score": 0.047068662656575375,
-      "combined_score": 3.0171660230673405
-    },
-    "QCOM": {
-      "price_score": -0.19884178332304142,
-      "news_score": 0.0,
-      "combined_score": -0.19884178332304142
-    },
-    "AMAT": {
-      "price_score": -1.539350783315606,
-      "news_score": 0.0,
-      "combined_score": -1.539350783315606
-    },
-    "LLY": {
-      "price_score": -0.059113165355457756,
-      "news_score": 0.0,
-      "combined_score": -0.059113165355457756
-    },
-    "JNJ": {
-      "price_score": 0.045165475151183285,
-      "news_score": 0.0,
-      "combined_score": 0.045165475151183285
+      "combined_score": -0.43190559042066184
     },
     "PFE": {
-      "price_score": -0.2279749887778368,
-      "news_score": 0.09918029165765918,
-      "combined_score": -0.15542435655614018
-    },
-    "XOM": {
-      "price_score": 0.5963780076414713,
+      "price_score": -0.6816748117507011,
       "news_score": 0.0,
-      "combined_score": 0.5963780076414713
+      "combined_score": -0.6816748117507011
+    },
+    "BA": {
+      "price_score": -0.3789828960545638,
+      "news_score": 0.0,
+      "combined_score": -0.3789828960545638
+    },
+    "F": {
+      "price_score": 1.098326439588423,
+      "news_score": 0.0,
+      "combined_score": 1.098326439588423
+    },
+    "NVDA": {
+      "price_score": -0.6527164724828416,
+      "news_score": 0.0,
+      "combined_score": -0.6527164724828416
+    },
+    "SBUX": {
+      "price_score": 0.08099223733480629,
+      "news_score": 0.03462835667697236,
+      "combined_score": 0.10632296713730069
+    },
+    "KO": {
+      "price_score": -0.13196778124867223,
+      "news_score": 0.0,
+      "combined_score": -0.13196778124867223
     }
   },
   "data_version": 5

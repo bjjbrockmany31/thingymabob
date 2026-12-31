@@ -1,43 +1,54 @@
 {
-  "updated_at": "2026-12-31T01:07:31.674486+00:00",
-  "status": "Market closed; cloud bot will check again on its next scheduled run.",
+  "updated_at": "2026-12-31T20:28:50.818680+00:00",
+  "status": "Daily auto-reroll complete: new fake company picks for today.",
   "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
   "goal_points": 100.0,
   "auto_reroll": true,
-  "last_reroll_market_date": "2026-12-30",
+  "last_reroll_market_date": "2026-12-31",
   "reroll_policy": "Every U.S. trading day, at the first successful scheduled market-data check after 9:35 a.m. Eastern. Previous day is settled first.",
-  "banked_points": -5.155166,
-  "display_points": -5.155166,
-  "completed_balance": 18.848205,
-  "display_balance": 18.848205,
-  "completed_rounds": 59,
+  "banked_points": -4.650371,
+  "display_points": -4.650371,
+  "completed_balance": 18.94335,
+  "display_balance": 18.94335,
+  "completed_rounds": 60,
   "current_strategy": "breakout",
   "strategy_scores": {
     "trend": -0.16002,
     "dip": -1.38672,
     "steady": -0.14517,
-    "breakout": 0.11992
+    "breakout": 0.1892
   },
   "news_learning_score": -0.04111,
   "live": {
     "points": 0.0,
     "money_change": 0.0,
-    "cash": 18.848205,
-    "market_date": "2026-12-30",
-    "quote_time": "2026-12-30T20:10:06.553437+00:00",
+    "cash": 18.94335,
+    "market_date": "2026-12-31",
+    "quote_time": "2026-12-31T20:28:50.794803+00:00",
     "holdings": [
       {
-        "ticker": "CSCO",
-        "weight": 1.0,
-        "entry": 136.69,
-        "last_price": 136.69,
+        "ticker": "GM",
+        "weight": 0.673587,
+        "entry": 90.5,
+        "last_price": 90.5,
         "points": 0.0,
         "money_change": 0.0,
-        "headline": "Cisco Stock Hits Record High – Is More Upside Ahead in 2027?",
-        "publisher": "TipRanks",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html"
+        "headline": "No company-specific headline found from today or yesterday.",
+        "publisher": "—",
+        "link": ""
+      },
+      {
+        "ticker": "F",
+        "weight": 0.326413,
+        "entry": 12.43,
+        "last_price": 12.43,
+        "points": 0.0,
+        "money_change": 0.0,
+        "headline": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
+        "publisher": "Stocktwits",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/ford-cut-recalls-2026-still-173447651.html"
       }
     ]
   },
@@ -1086,6 +1097,24 @@
       "news_summaries": [
         "COP Neutral: How ConocoPhillips' Strong Cash Flow Fuels Upstream Growth Prospects | IBM Neutral: What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans? | GE Neutral: A $14.46 Million Reason Why GE Aerospace Stock In Focus Tuesday"
       ]
+    },
+    {
+      "market_date": "2026-12-30",
+      "point_change": 0.504795,
+      "banked_points": -4.650371,
+      "cash_before": 18.848205,
+      "cash_after": 18.94335,
+      "cash_change": 0.0951449999999987,
+      "rounds": 1,
+      "strategies": [
+        "breakout"
+      ],
+      "companies": [
+        "CSCO"
+      ],
+      "news_summaries": [
+        "CSCO Neutral: Cisco Stock Hits Record High – Is More Upside Ahead in 2027?"
+      ]
     }
   ],
   "rounds": [
@@ -1796,6 +1825,18 @@
       "companies": "COP, IBM, GE",
       "allocation": "{\"COP\": 0.3875818626027197, \"GE\": 0.23085934863671465, \"IBM\": 0.38155878876056576}",
       "news_summary": "COP Neutral: How ConocoPhillips' Strong Cash Flow Fuels Upstream Growth Prospects | IBM Neutral: What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans? | GE Neutral: A $14.46 Million Reason Why GE Aerospace Stock In Focus Tuesday"
+    },
+    {
+      "market_date": "2026-12-30",
+      "timestamp": "2026-12-31T20:28:49+00:00",
+      "strategy": "breakout",
+      "cash_before": "18.848205",
+      "cash_after": "18.943350",
+      "point_change": "0.504795",
+      "banked_points": "-4.650371",
+      "companies": "CSCO",
+      "allocation": "{\"CSCO\": 1.0}",
+      "news_summary": "CSCO Neutral: Cisco Stock Hits Record High – Is More Upside Ahead in 2027?"
     }
   ],
   "import_note": "Imported completed desktop rounds; the September 17 open INTC holding was not carried over because its price was stale at migration."
