@@ -1,57 +1,27 @@
 {
-  "updated_at": "2027-01-01T01:35:29.784804+00:00",
-  "status": "Market closed; cloud bot will check again on its next scheduled run.",
-  "error": "",
+  "updated_at": "2027-01-01T20:47:35.433677+00:00",
+  "status": "Data update could not finish; last valid paper results were preserved.",
+  "error": "At least one company price is stale. Waiting for fresh market-day quotes.",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
   "goal_points": 100.0,
   "auto_reroll": true,
   "last_reroll_market_date": "2026-12-31",
   "reroll_policy": "Every U.S. trading day, at the first successful scheduled market-data check after 9:35 a.m. Eastern. Previous day is settled first.",
-  "banked_points": -4.650371,
-  "display_points": -4.650371,
-  "completed_balance": 18.94335,
-  "display_balance": 18.94335,
-  "completed_rounds": 60,
-  "current_strategy": "breakout",
+  "banked_points": -4.896828,
+  "display_points": -4.896828,
+  "completed_balance": 18.896663,
+  "display_balance": 18.896663,
+  "completed_rounds": 61,
+  "current_strategy": null,
   "strategy_scores": {
     "trend": -0.16002,
     "dip": -1.38672,
     "steady": -0.14517,
-    "breakout": 0.1892
+    "breakout": 0.11078
   },
   "news_learning_score": -0.04111,
-  "live": {
-    "points": 0.0,
-    "money_change": 0.0,
-    "cash": 18.94335,
-    "market_date": "2026-12-31",
-    "quote_time": "2026-12-31T20:28:50.794803+00:00",
-    "holdings": [
-      {
-        "ticker": "GM",
-        "weight": 0.673587,
-        "entry": 90.5,
-        "last_price": 90.5,
-        "points": 0.0,
-        "money_change": 0.0,
-        "headline": "No company-specific headline found from today or yesterday.",
-        "publisher": "—",
-        "link": ""
-      },
-      {
-        "ticker": "F",
-        "weight": 0.326413,
-        "entry": 12.43,
-        "last_price": 12.43,
-        "points": 0.0,
-        "money_change": 0.0,
-        "headline": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
-        "publisher": "Stocktwits",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/ford-cut-recalls-2026-still-173447651.html"
-      }
-    ]
-  },
+  "live": null,
   "daily": [
     {
       "market_date": "2026-08-05",
@@ -1115,6 +1085,25 @@
       "news_summaries": [
         "CSCO Neutral: Cisco Stock Hits Record High – Is More Upside Ahead in 2027?"
       ]
+    },
+    {
+      "market_date": "2026-12-31",
+      "point_change": -0.246457,
+      "banked_points": -4.896828,
+      "cash_before": 18.94335,
+      "cash_after": 18.896663,
+      "cash_change": -0.04668699999999859,
+      "rounds": 1,
+      "strategies": [
+        "breakout"
+      ],
+      "companies": [
+        "GM",
+        "F"
+      ],
+      "news_summaries": [
+        "GM: no recent headline | F Neutral: Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker"
+      ]
     }
   ],
   "rounds": [
@@ -1837,6 +1826,18 @@
       "companies": "CSCO",
       "allocation": "{\"CSCO\": 1.0}",
       "news_summary": "CSCO Neutral: Cisco Stock Hits Record High – Is More Upside Ahead in 2027?"
+    },
+    {
+      "market_date": "2026-12-31",
+      "timestamp": "2027-01-01T20:47:33+00:00",
+      "strategy": "breakout",
+      "cash_before": "18.943350",
+      "cash_after": "18.896663",
+      "point_change": "-0.246457",
+      "banked_points": "-4.896828",
+      "companies": "GM, F",
+      "allocation": "{\"F\": 0.3264130683125043, \"GM\": 0.6735869316874957}",
+      "news_summary": "GM: no recent headline | F Neutral: Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker"
     }
   ],
   "import_note": "Imported completed desktop rounds; the September 17 open INTC holding was not carried over because its price was stale at migration."
