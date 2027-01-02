@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T20:47:35.433677+00:00",
-  "status": "Data update could not finish; last valid paper results were preserved.",
-  "error": "At least one company price is stale. Waiting for fresh market-day quotes.",
+  "updated_at": "2027-01-02T01:43:13.026151+00:00",
+  "status": "Market closed; cloud bot will check again on its next scheduled run.",
+  "error": "",
   "market_data_note": "Prices may be delayed or unavailable; updates are scheduled, not streaming.",
   "starting_cash": 20.0,
   "goal_points": 100.0,
